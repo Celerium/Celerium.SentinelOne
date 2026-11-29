@@ -1,0 +1,195 @@
+---
+document type: cmdlet
+external help file: Celerium.SentinelOne-Help.xml
+grand_parent: Policies
+HelpUri: https://celerium.github.io/Celerium.SentinelOne/site/Policies/Set-SentinelOneSitesPolicy.html
+Locale: en-US
+Module Name: Celerium.SentinelOne
+parent: PUT
+PlatyPS schema version: 2024-05-01
+title: Set-SentinelOneSitesPolicy
+---
+
+# Set-SentinelOneSitesPolicy
+
+## SYNOPSIS
+
+Update Site Policy
+
+## SYNTAX
+
+### __AllParameterSets
+
+```
+Set-SentinelOneSitesPolicy [-SiteId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+```
+
+## ALIASES
+
+This cmdlet has the following aliases,
+  - Set-S1SitesPolicy
+
+## DESCRIPTION
+
+The Set-SentinelOneSitesPolicy cmdlet invokes the PUT method of the /web/api/v2.1/sites/{site_id}/policy endpoint (Update Site Policy)
+
+Change the policy for the Site given by ID.
+Best practice: Get the policy of the Site before you attempt to change it.
+See also: Get Policy.
+
+This is a write function.
+It changes data in SentinelOne.
+Use -WhatIf to see the request without sending it
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+```powershell
+Set-SentinelOneSitesPolicy -SiteId '1234567890' -WhatIf
+```
+
+Shows the PUT request to the /web/api/v2.1/sites/{site_id}/policy endpoint without sending it
+
+## PARAMETERS
+
+### -Confirm
+
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- cf
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Data
+
+Defines the request body.
+Accepts a hashtable, an object, or a JSON string
+
+Body properties:
+- data (object) - Data
+    Properties: agentLoggingOn, agentNotification, agentUi, agentUiOn, allowRemoteShell, allowUnprotectByApprovedProcess, antiTamperingOn, autoDecommissionDays, autoDecommissionOn, autoFileUpload, autoImmuneOn, autoMitigationAction, cloudValidationOn, createdAt, driftDetectionDelayTime, driverBlocking, dvAttributesPerEventType, engines, forensicsAutoTriggering, identityConfigurationSettings, identityEndpointReporting, identityOn, identityReportInterval, identityThrottlingInterval, identityUpdateInterval, ...
+
+```yaml
+Type: System.Object
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Raw
+
+Returns the full API response (data, pagination, & errors) instead of only the data
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: False
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SiteId
+
+Site ID.
+Example: "225494730938493804".
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- id
+- site_id
+ParameterSets:
+- Name: (All)
+  Position: 0
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: true
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -WhatIf
+
+Runs the command in a mode that only reports what would happen without performing the actions.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- wi
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+### System.String
+
+{{ Fill in the Description }}
+
+## OUTPUTS
+
+## NOTES
+
+Endpoint : PUT /web/api/v2.1/sites/{site_id}/policy
+Required permissions : Policy.edit
+Optional permissions : Remote Ops Forensics.view
+
+
+## RELATED LINKS
+
+- [](https://celerium.github.io/Celerium.SentinelOne/site/Policies/Set-SentinelOneSitesPolicy.html)

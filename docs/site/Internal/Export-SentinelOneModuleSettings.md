@@ -1,0 +1,134 @@
+---
+document type: cmdlet
+external help file: Celerium.SentinelOne-Help.xml
+grand_parent: Internal
+HelpUri: https://celerium.github.io/Celerium.SentinelOne/site/Internal/Export-SentinelOneModuleSettings.html
+Locale: en-US
+Module Name: Celerium.SentinelOne
+parent: PUT
+PlatyPS schema version: 2024-05-01
+title: Export-SentinelOneModuleSettings
+---
+
+# Export-SentinelOneModuleSettings
+
+## SYNOPSIS
+
+Exports the SentinelOne BaseURI, API, & JSON configuration information to file
+
+## SYNTAX
+
+### Set (Default)
+
+```
+Export-SentinelOneModuleSettings [[-SentinelOneConfigPath] <string>]
+ [[-SentinelOneConfigFile] <string>]
+```
+
+## ALIASES
+
+This cmdlet has the following aliases,
+  - Export-S1ModuleSettings
+
+## DESCRIPTION
+
+The Export-SentinelOneModuleSettings cmdlet exports the SentinelOne BaseURI, API, & JSON configuration information to file
+
+Making use of PowerShell's System.Security.SecureString type, exporting module settings encrypts your API token in a format
+that can only be unencrypted with the your Windows account as this encryption is tied to your user principal
+This means that you cannot copy your configuration file to another computer or user account and expect it to work
+
+On Linux & macOS the SecureString is NOT encrypted, it is recommended to use the SENTINELONE_BASE_URI &
+SENTINELONE_API_KEY environment variables or a secret store instead
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+```powershell
+Export-SentinelOneModuleSettings
+```
+
+Validates that the BaseURI, API, and JSON depth are set then exports their values
+to the current user's SentinelOne configuration file located at:
+    $env:USERPROFILE\Celerium.SentinelOne\config.psd1
+
+### EXAMPLE 2
+
+```powershell
+Export-SentinelOneModuleSettings -SentinelOneConfigPath C:\Celerium.SentinelOne -SentinelOneConfigFile MyConfig.psd1
+```
+
+Validates that the BaseURI, API, and JSON depth are set then exports their values
+to the current user's SentinelOne configuration file located at:
+    C:\Celerium.SentinelOne\MyConfig.psd1
+
+## PARAMETERS
+
+### -SentinelOneConfigFile
+
+Define the name of the SentinelOne configuration file
+
+By default the configuration file is named:
+    config.psd1
+
+```yaml
+Type: System.String
+DefaultValue: config.psd1
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 1
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SentinelOneConfigPath
+
+Define the location to store the SentinelOne configuration file
+
+By default the configuration file is stored in the following location:
+    $env:USERPROFILE\Celerium.SentinelOne
+
+```yaml
+Type: System.String
+DefaultValue: $(Join-Path -Path $Home -ChildPath $(if ($IsWindows -or $PSEdition -eq 'Desktop') {"Celerium.SentinelOne"}else{".Celerium.SentinelOne"}) )
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 0
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+N/A
+
+
+## RELATED LINKS
+
+- [](https://celerium.github.io/Celerium.SentinelOne/site/Internal/Export-SentinelOneModuleSettings.html)

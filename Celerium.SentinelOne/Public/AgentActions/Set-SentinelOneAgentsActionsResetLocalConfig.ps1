@@ -1,0 +1,85 @@
+function Set-SentinelOneAgentsActionsResetLocalConfig {
+<#
+    .SYNOPSIS
+        Reset Local Config
+
+    .DESCRIPTION
+        The Set-SentinelOneAgentsActionsResetLocalConfig cmdlet invokes the POST method of the /web/api/v2.1/agents/actions/reset-local-config endpoint (Reset Local Config)
+
+        SentinelCtl is the CLI for Agents. It runs commands directly on one Agent at a time. You can use this command to clear the SentinelCtl changes from all Agents that match the filter. Specific SentinelCtl settings are not cleared:
+        On Windows: proxy address and Management token.
+        On macOC: Management server address and server site key.
+
+        This is a write function. It changes data in SentinelOne. Use -WhatIf to see the request without sending it
+
+    .PARAMETER Data
+        Defines the request body. Accepts a hashtable, an object, or a JSON string
+
+        Body properties:
+        - data (object) - Data
+        - filter (object) - Applied filter - only matched Agents will be affected by the requested action. Leave empty to apply the action on all applicable Agents.
+            Properties: accountIds, activeProtection, activeThreats, activeThreats__gt, adComputerMember__contains, adComputerName__contains, adComputerQuery__contains, adQuery, adQuery__contains, adUserMember__contains, adUserName__contains, adUserQuery__contains, agentNamespace__contains, agentOperatingMode__contains, agentOperatingModes, agentOperatingModesNin, agentPodName__contains, agentVersion__between, agentVersion__gt, agentVersion__gte, agentVersion__lt, agentVersion__lte, agentVersions, agentVersionsNin, appsVulnerabilityStatuses, ...
+
+    .PARAMETER Raw
+        Returns the full API response (data, pagination, & errors) instead of only the data
+
+    .EXAMPLE
+        Set-SentinelOneAgentsActionsResetLocalConfig -WhatIf
+
+        Shows the POST request to the /web/api/v2.1/agents/actions/reset-local-config endpoint without sending it
+
+    .NOTES
+        Endpoint : POST /web/api/v2.1/agents/actions/reset-local-config
+        Required permissions : Endpoints.resetLocalConfiguration
+
+    .LINK
+        https://celerium.github.io/Celerium.SentinelOne/site/AgentActions/Set-SentinelOneAgentsActionsResetLocalConfig.html
+#>
+
+    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'High')]
+    [Alias('Set-S1AgentsActionsResetLocalConfig')]
+    param (
+        [Parameter(Mandatory = $false)]
+        [object]$Data,
+
+        [Parameter(Mandatory = $false)]
+        [switch]$Raw
+    )
+
+    begin {
+
+        $FunctionName   = $MyInvocation.InvocationName
+        $ParameterName  = $FunctionName + '_Parameters' -replace '-','_'
+
+    }
+
+    process {
+
+        Write-Verbose "[ $FunctionName ] - Running the [ $($PSCmdlet.ParameterSetName) ] parameterSet"
+
+        $HasData = $false
+        $RequestData = $null
+
+        $ResourceUri = "/web/api/v2.1/agents/actions/reset-local-config"
+        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters -Exclude 'Data'
+        if ($PSBoundParameters.ContainsKey('Data')) { $HasData = $true; $RequestData = $Data }
+
+        $InvokeParams = @{
+            Method      = 'POST'
+            ResourceURI = $ResourceUri
+            UriFilter   = $UriParameters
+            Raw         = $Raw
+        }
+        if ($HasData) { $InvokeParams.Data = $RequestData }
+
+        Set-Variable -Name $ParameterName -Value $InvokeParams -Scope Global -Force -Confirm:$false -WhatIf:$false
+
+        if ($PSCmdlet.ShouldProcess($ResourceUri, "$FunctionName (POST)")) {
+            return Invoke-SentinelOneRequest @InvokeParams
+        }
+
+    }
+
+    end {}
+
+}

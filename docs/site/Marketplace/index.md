@@ -1,0 +1,19 @@
+---
+title: Marketplace
+has_children: true
+---
+
+## Marketplace - endpoint help & documentation
+
+{: .highlight }
+Some functions will handle more than one endpoint and the numbers below show the total endpoints **not** the total functions. Write endpoints (POST, PUT, PATCH, DELETE) change data in SentinelOne, use `-WhatIf` to preview a request
+
+| **Method** | **Implemented** | **Total** |
+|------------|-----------------|-----------|
+| GET        | 5           | 5       |
+| POST       | 2           | 2       |
+| PUT        | 1           | 1       |
+| PATCH      | 0           | 0       |
+| DELETE     | 1           | 1       |
+
+Have a look around and if you would like to contribute please read over the [Contributing guide](https://github.com/Celerium/Celerium.SentinelOne/blob/main/.github/CONTRIBUTING.md)

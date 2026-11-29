@@ -1,0 +1,167 @@
+---
+document type: cmdlet
+external help file: Celerium.SentinelOne-Help.xml
+grand_parent: SavedSearches
+HelpUri: https://celerium.github.io/Celerium.SentinelOne/site/SavedSearches/Set-SentinelOneSdlSavedSearchesBatchDelete.html
+Locale: en-US
+Module Name: Celerium.SentinelOne
+parent: POST
+PlatyPS schema version: 2024-05-01
+title: Set-SentinelOneSdlSavedSearchesBatchDelete
+---
+
+# Set-SentinelOneSdlSavedSearchesBatchDelete
+
+## SYNOPSIS
+
+Delete saved searches
+
+## SYNTAX
+
+### __AllParameterSets
+
+```
+Set-SentinelOneSdlSavedSearchesBatchDelete [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+```
+
+## ALIASES
+
+This cmdlet has the following aliases,
+  - Set-S1SdlSavedSearchesBatchDelete
+
+## DESCRIPTION
+
+The Set-SentinelOneSdlSavedSearchesBatchDelete cmdlet invokes the POST method of the /sdl/v2/api/saved-searches/batch-delete endpoint (Delete saved searches)
+
+Delete multiple saved searches in a single request.
+You can delete up to 100 searches at once by providing their names and types.
+Each search name must be unique within its type (PRIVATE or SHARED) and scope.
+Use the 'S1-Scope' header to target SHARED searches in specific scopes.
+
+This is a write function.
+It changes data in SentinelOne.
+Use -WhatIf to see the request without sending it
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+```powershell
+Set-SentinelOneSdlSavedSearchesBatchDelete -Data @{ data = @{} } -WhatIf
+```
+
+Shows the POST request to the /sdl/v2/api/saved-searches/batch-delete endpoint without sending it
+
+## PARAMETERS
+
+### -Confirm
+
+Prompts you for confirmation before running the cmdlet.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- cf
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Data
+
+Defines the request body.
+Accepts a hashtable, an object, or a JSON string
+
+Body properties:
+- searches (array) - List of saved searches to delete, identified by name and type.
+Maximum 100 searches per request.
+
+```yaml
+Type: System.Object
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 0
+  IsRequired: true
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Raw
+
+Returns the full API response (data, pagination, & errors) instead of only the data
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: False
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -WhatIf
+
+Runs the command in a mode that only reports what would happen without performing the actions.
+
+```yaml
+Type: System.Management.Automation.SwitchParameter
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- wi
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### CommonParameters
+
+This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable,
+-InformationAction, -InformationVariable, -OutBuffer, -OutVariable, -PipelineVariable,
+-ProgressAction, -Verbose, -WarningAction, and -WarningVariable. For more information, see
+[about_CommonParameters](https://go.microsoft.com/fwlink/?LinkID=113216).
+
+## INPUTS
+
+## OUTPUTS
+
+## NOTES
+
+Endpoint : POST /sdl/v2/api/saved-searches/batch-delete
+Required permissions : SDL Search (Previously Skylight).create, SDL Search (Previously Skylight).edit, SDL Search (Previously Skylight).delete
+
+
+## RELATED LINKS
+
+- [](https://celerium.github.io/Celerium.SentinelOne/site/SavedSearches/Set-SentinelOneSdlSavedSearchesBatchDelete.html)

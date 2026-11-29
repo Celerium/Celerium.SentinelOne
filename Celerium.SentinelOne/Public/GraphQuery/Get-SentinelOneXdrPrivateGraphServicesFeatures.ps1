@@ -1,0 +1,86 @@
+function Get-SentinelOneXdrPrivateGraphServicesFeatures {
+<#
+    .SYNOPSIS
+        Get all of the feature toggles for graph services
+
+    .DESCRIPTION
+        The Get-SentinelOneXdrPrivateGraphServicesFeatures cmdlet invokes the GET method of the /web/api/v2.1/xdr/private/graph-services-features endpoint (Get all of the feature toggles for graph services)
+
+        Get all of the feature toggles for graph services
+
+    .PARAMETER AccountIds
+        List of Account IDs to filter by
+
+    .PARAMETER SiteIds
+        List of Site IDs to filter by
+
+    .PARAMETER GroupIds
+        List of Group IDs to filter by
+
+    .PARAMETER Raw
+        Returns the full API response (data, pagination, & errors) instead of only the data
+
+    .EXAMPLE
+        Get-SentinelOneXdrPrivateGraphServicesFeatures
+
+        Returns the result of the /web/api/v2.1/xdr/private/graph-services-features endpoint
+
+    .EXAMPLE
+        Get-SentinelOneXdrPrivateGraphServicesFeatures -AccountIds '1234567890'
+
+        Returns the result of the /web/api/v2.1/xdr/private/graph-services-features endpoint limited to the defined AccountIds scope
+
+    .NOTES
+        Endpoint : GET /web/api/v2.1/xdr/private/graph-services-features
+        Required permissions : XDR Inventory.view
+
+    .LINK
+        https://celerium.github.io/Celerium.SentinelOne/site/GraphQuery/Get-SentinelOneXdrPrivateGraphServicesFeatures.html
+#>
+
+    [CmdletBinding()]
+    [Alias('Get-S1XdrPrivateGraphServicesFeatures')]
+    param (
+        [Parameter(Mandatory = $false)]
+        [string[]]$AccountIds,
+
+        [Parameter(Mandatory = $false)]
+        [string[]]$SiteIds,
+
+        [Parameter(Mandatory = $false)]
+        [string[]]$GroupIds,
+
+        [Parameter(Mandatory = $false)]
+        [switch]$Raw
+    )
+
+    begin {
+
+        $FunctionName   = $MyInvocation.InvocationName
+        $ParameterName  = $FunctionName + '_Parameters' -replace '-','_'
+
+    }
+
+    process {
+
+        Write-Verbose "[ $FunctionName ] - Running the [ $($PSCmdlet.ParameterSetName) ] parameterSet"
+
+        $ResourceUri = "/web/api/v2.1/xdr/private/graph-services-features"
+        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters
+
+        $InvokeParams = @{
+            Method      = 'GET'
+            ResourceURI = $ResourceUri
+            UriFilter   = $UriParameters
+            Raw         = $Raw
+        }
+
+        Set-Variable -Name $ParameterName -Value $InvokeParams -Scope Global -Force -Confirm:$false -WhatIf:$false
+
+        return Invoke-SentinelOneRequest @InvokeParams
+
+    }
+
+    end {}
+
+}
