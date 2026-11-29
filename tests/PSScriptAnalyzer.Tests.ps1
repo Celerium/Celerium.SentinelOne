@@ -101,7 +101,35 @@ param (
             ExcludeRule = 'PSUseSingularNouns', 'PSAvoidUsingConvertToSecureStringWithPlainText', 'PSAvoidUsingPlainTextForPassword', 'PSAvoidUsingUsernameAndPasswordParams'
             Severity    = 'Warning', 'Error'
         }
-        $AnalyzerResults = @(Invoke-ScriptAnalyzer @AnalyzerParams)
+
+        # Invoke-ScriptAnalyzer intermittently throws "Collection was modified; enumeration operation may not execute."
+        # when analyzing a large folder in one call (race inside PSScriptAnalyzer). Retry the run, then fall back
+        # to analyzing the files one at a time (each with its own retries) if the folder-wide run keeps failing.
+        function Invoke-AnalyzerWithRetry {
+            param ([hashtable]$Parameters, [int]$MaxAttempts = 3)
+
+            for ($Attempt = 1; $Attempt -le $MaxAttempts; $Attempt++) {
+                try     { return @(Invoke-ScriptAnalyzer @Parameters -ErrorAction Stop) }
+                catch   {
+                    if ($Attempt -eq $MaxAttempts) { throw }
+                    Start-Sleep -Milliseconds (250 * $Attempt)
+                }
+            }
+        }
+
+        try { $AnalyzerResults = @(Invoke-AnalyzerWithRetry -Parameters $AnalyzerParams) }
+        catch {
+            Write-Warning "Folder-wide PSScriptAnalyzer run failed ($($_.Exception.Message)); analyzing files individually"
+
+            $AnalyzerResults = @(
+                foreach ($File in Get-ChildItem -Path $ModulePath -Include *.ps1, *.psm1, *.psd1 -Recurse -File) {
+                    $FileParams = $AnalyzerParams.Clone()
+                    $FileParams['Path'] = $File.FullName
+                    $FileParams.Remove('Recurse')
+                    Invoke-AnalyzerWithRetry -Parameters $FileParams -MaxAttempts 5
+                }
+            )
+        }
 
     }
 
