@@ -22,6 +22,7 @@ Fetch Logs
 
 ```
 Set-SentinelOneAgentsActionsFetchLogs [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

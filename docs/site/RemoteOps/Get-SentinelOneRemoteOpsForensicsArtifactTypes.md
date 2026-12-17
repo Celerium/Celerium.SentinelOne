@@ -21,7 +21,7 @@ Get list of supported artifact types
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRemoteOpsForensicsArtifactTypes [-Raw]
+Get-SentinelOneRemoteOpsForensicsArtifactTypes [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

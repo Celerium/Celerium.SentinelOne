@@ -22,7 +22,7 @@ Export Cloud Tags to CSV or JSON
 
 ```
 Get-SentinelOneXdrAssetsCloudTagsExport [-ExportFormat] <string> [[-GroupIds] <string[]>]
- [[-AccountIds] <string[]>] [[-Id] <string[]>] [[-SiteIds] <string[]>] [-Raw]
+ [[-AccountIds] <string[]>] [[-Id] <string[]>] [[-SiteIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

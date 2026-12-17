@@ -25,7 +25,7 @@ Get-SentinelOneRemoteScripts [[-SkipCount] <bool>] [[-AccountIds] <string[]>]
  [[-GroupIds] <string[]>] [[-Skip] <long>] [[-Limit] <long>] [[-SiteIds] <string[]>]
  [[-IsAvailableForArs] <bool>] [[-Query] <string>] [[-ScriptType] <string[]>] [[-Ids] <string[]>]
  [[-SortBy] <string>] [[-Cursor] <string>] [[-SortOrder] <string>] [[-OsTypes] <string[]>]
- [[-CountOnly] <bool>] [-AllResults] [-Raw]
+ [[-CountOnly] <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

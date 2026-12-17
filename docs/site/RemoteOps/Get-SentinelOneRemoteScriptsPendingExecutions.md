@@ -24,7 +24,7 @@ Get paginated pending executions
 Get-SentinelOneRemoteScriptsPendingExecutions [[-SkipCount] <bool>] [[-AccountIds] <string[]>]
  [[-GroupIds] <string[]>] [[-Skip] <long>] [[-Limit] <long>] [[-SiteIds] <string[]>]
  [[-SortBy] <string>] [[-Cursor] <string>] [[-SortOrder] <string>] [[-CountOnly] <bool>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

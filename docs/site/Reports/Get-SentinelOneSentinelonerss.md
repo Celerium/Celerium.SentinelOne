@@ -21,7 +21,7 @@ S1 RSS Feed
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSentinelonerss [-Raw]
+Get-SentinelOneSentinelonerss [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

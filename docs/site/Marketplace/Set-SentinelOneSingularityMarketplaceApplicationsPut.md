@@ -22,6 +22,7 @@ Update Application Configuration
 
 ```
 Set-SentinelOneSingularityMarketplaceApplicationsPut [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Update Threat Note
 
 ```
 Set-SentinelOneThreatsNotesById [-ThreatId] <string> [-NoteId] <string> [-Data <Object>] [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

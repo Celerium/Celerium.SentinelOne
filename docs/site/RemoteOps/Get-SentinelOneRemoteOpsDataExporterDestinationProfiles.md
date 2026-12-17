@@ -22,14 +22,14 @@ Get available Destination profiles / Get Destination profile by ID
 
 ```
 Get-SentinelOneRemoteOpsDataExporterDestinationProfiles [-ScopeLevel <string>] [-ScopeId <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Get-SentinelOneRemoteOpsDataExporterDestinationProfiles [-ProfileId] <string> [-ScopeLevel <string>]
- [-ScopeId <string>] [-Raw]
+ [-ScopeId <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

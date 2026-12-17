@@ -22,6 +22,7 @@ Update Group
 
 ```
 Set-SentinelOneGroupsById [-GroupId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

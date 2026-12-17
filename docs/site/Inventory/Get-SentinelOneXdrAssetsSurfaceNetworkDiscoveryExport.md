@@ -59,6 +59,7 @@ Get-SentinelOneXdrAssetsSurfaceNetworkDiscoveryExport [-ExportFormat] <string>
  [[-EppUnsupportedUnknownNin] <string[]>] [[-DomainNin] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AllTagsKeyExists] <string[]>] [[-Domain] <string[]>] [[-OsFamilyNin] <string[]>]
  [[-InfectionStatusNin] <string[]>] [[-OsNameVersion] <string[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

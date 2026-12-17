@@ -21,13 +21,14 @@ Delete Config Overrides / Delete Config Override
 ### List (Default)
 
 ```
-Remove-SentinelOneConfigOverride [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneConfigOverride [-Data <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Remove-SentinelOneConfigOverride [-OverrideId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

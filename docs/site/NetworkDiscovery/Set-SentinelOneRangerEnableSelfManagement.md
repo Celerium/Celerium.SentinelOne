@@ -22,6 +22,7 @@ Change the Self-Enablement for Accounts
 
 ```
 Set-SentinelOneRangerEnableSelfManagement [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

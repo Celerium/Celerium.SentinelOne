@@ -21,7 +21,7 @@ Import Blocklist Items
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRestrictionsImport [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRestrictionsImport [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

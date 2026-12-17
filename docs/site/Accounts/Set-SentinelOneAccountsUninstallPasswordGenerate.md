@@ -22,7 +22,7 @@ Generate/Regenerate Uninstall Password
 
 ```
 Set-SentinelOneAccountsUninstallPasswordGenerate [-AccountId] <string> [-Data <Object>] [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

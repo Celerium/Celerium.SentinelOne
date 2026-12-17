@@ -22,6 +22,7 @@ Get Network Discovery Settings
 
 ```
 Get-SentinelOneRangerSettings [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

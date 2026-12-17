@@ -22,6 +22,7 @@ Get Assessment Status
 
 ```
 Get-SentinelOneRangerAdAssessmentStatus [[-SiteIds] <string>] [[-AccountIds] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

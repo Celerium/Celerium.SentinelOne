@@ -22,6 +22,7 @@ Get Applications
 
 ```
 Set-SentinelOneAgentsActionsFetchInstalledApps [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

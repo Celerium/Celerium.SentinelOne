@@ -21,7 +21,7 @@ Set Syslog Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSettingsSyslog [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSettingsSyslog [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

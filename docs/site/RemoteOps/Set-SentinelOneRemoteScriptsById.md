@@ -22,6 +22,7 @@ Update a Script
 
 ```
 Set-SentinelOneRemoteScriptsById [-ScriptId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

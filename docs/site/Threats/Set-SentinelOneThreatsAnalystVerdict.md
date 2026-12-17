@@ -22,6 +22,7 @@ Update Threat Analyst Verdict
 
 ```
 Set-SentinelOneThreatsAnalystVerdict [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

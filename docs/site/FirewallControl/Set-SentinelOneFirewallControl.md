@@ -21,7 +21,7 @@ Create Firewall Rule
 ### __AllParameterSets
 
 ```
-Set-SentinelOneFirewallControl [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneFirewallControl [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

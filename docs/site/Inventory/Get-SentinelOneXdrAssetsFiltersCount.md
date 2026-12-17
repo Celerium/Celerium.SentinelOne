@@ -53,6 +53,7 @@ Get-SentinelOneXdrAssetsFiltersCount [[-TagsKeyContains] <string[]>]
  [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AgentAgentVersion] <string[]>] [[-AllTagsKeyExists] <string[]>]
  [[-InfectionStatusNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

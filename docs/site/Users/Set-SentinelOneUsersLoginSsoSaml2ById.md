@@ -22,6 +22,7 @@ Auth by SSO
 
 ```
 Set-SentinelOneUsersLoginSsoSaml2ById [-ScopeId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Resync VCS Integration Repositories
 
 ```
 Set-SentinelOneCnappVcsIntegrationReposResync [-VcsIntegrationId] <string> -ScopeType <string>
- -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm]
+ -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

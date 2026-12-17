@@ -22,6 +22,7 @@ Enable Agent
 
 ```
 Set-SentinelOneAgentsActionsEnableAgent [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

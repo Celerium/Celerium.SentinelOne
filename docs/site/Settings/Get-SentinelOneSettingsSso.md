@@ -22,6 +22,7 @@ Get SSO Settings
 
 ```
 Get-SentinelOneSettingsSso [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

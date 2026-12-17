@@ -27,7 +27,7 @@ Get-SentinelOneExportActivities [[-SiteIds] <string[]>] [[-AccountIds] <string[]
  [[-ActivityTypes] <string[]>] [[-IncludeHidden] <bool>] [[-ThreatIds] <string[]>]
  [[-AgentIds] <string[]>] [[-Ids] <string[]>] [[-ActivityUuids] <string[]>] [[-UserIds] <string[]>]
  [[-UserEmails] <string[]>] [[-RuleIds] <string[]>] [[-AlertIds] <string[]>]
- [[-RelatedIds] <string[]>] [[-RowsLimit] <long>] [-Raw]
+ [[-RelatedIds] <string[]>] [[-RowsLimit] <long>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -90,7 +90,7 @@ Select a code from the drop-down, or see the id field from the Get activity type
 .
 Example: "52,53,71,72".
 
-Allowed values: 766 values are accepted, use tab completion to view them
+Allowed values: 810 values are accepted, use tab completion to view them
 
 ```yaml
 Type: System.String[]

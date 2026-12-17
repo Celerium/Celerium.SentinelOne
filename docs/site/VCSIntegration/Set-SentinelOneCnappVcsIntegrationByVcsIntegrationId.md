@@ -22,7 +22,7 @@ Update a VCS integration
 
 ```
 Set-SentinelOneCnappVcsIntegrationByVcsIntegrationId [-VcsIntegrationId] <string> -Data <Object>
- -ScopeType <string> -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm]
+ -ScopeType <string> -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Revert Policy Inheritance
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceRevertInheritance [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

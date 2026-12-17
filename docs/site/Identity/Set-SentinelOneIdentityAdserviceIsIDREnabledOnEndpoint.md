@@ -22,6 +22,7 @@ Check if IDR is enabled on endpoint
 
 ```
 Set-SentinelOneIdentityAdserviceIsIDREnabledOnEndpoint [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

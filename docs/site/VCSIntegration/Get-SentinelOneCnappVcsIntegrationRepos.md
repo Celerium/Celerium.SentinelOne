@@ -23,6 +23,7 @@ List VCS integration repositories
 ```
 Get-SentinelOneCnappVcsIntegrationRepos [-VcsIntegrationId] <string> [-ScopeType <string>]
  [-ScopeIds <string>] [-Limit <string>] [-Cursor <string>] [-Skip <string>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

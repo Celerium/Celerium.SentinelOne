@@ -21,7 +21,7 @@ Update Unprotected Endpoints Discovery Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRoguesSettings [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRoguesSettings [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

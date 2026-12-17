@@ -28,7 +28,7 @@ Get-SentinelOneRemoteOpsScheduledTasks [[-Cursor] <string>] [[-ScopeNameContains
  [[-Query] <string>] [[-Limit] <long>] [[-ScheduledTimeBetween] <string>]
  [[-TargetScope] <string[]>] [[-IdContains] <string[]>] [[-SortOrder] <string>]
  [[-SiteIds] <string[]>] [[-SortBy] <string>] [[-Skip] <long>] [[-CountOnly] <bool>]
- [[-SkipCount] <bool>] [[-NameContains] <string[]>] [-AllResults] [-Raw]
+ [[-SkipCount] <bool>] [[-NameContains] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

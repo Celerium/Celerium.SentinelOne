@@ -27,7 +27,7 @@ Get-SentinelOneMobileIntegrationDevices [[-PrivilegesIn] <string[]>] [[-SiteIds]
  [[-UserContains] <string>] [[-TrackingId2Contains] <string>] [[-Cursor] <string>]
  [[-PlatformIn] <string[]>] [[-Tenant] <bool>] [[-SortOrder] <string>] [[-AppVersionIn] <string[]>]
  [[-HealthStateIn] <string[]>] [[-Skip] <long>] [[-SkipCount] <bool>] [[-Limit] <long>]
- [[-SortBy] <string>] [[-DeviceIdContains] <string>] [-AllResults] [-Raw]
+ [[-SortBy] <string>] [[-DeviceIdContains] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

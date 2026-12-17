@@ -22,6 +22,7 @@ Update Account Policy
 
 ```
 Set-SentinelOneAccountsPolicy [-AccountId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

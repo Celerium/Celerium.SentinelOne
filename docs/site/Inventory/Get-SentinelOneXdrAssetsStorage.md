@@ -62,6 +62,7 @@ Get-SentinelOneXdrAssetsStorage [[-TagsKeyContains] <string[]>] [[-AssetCritical
  [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AllTagsKeyExists] <string[]>] [[-DataClassificationStatusNin] <string[]>] [[-Cursor] <string>]
  [[-ScanStatus] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

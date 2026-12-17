@@ -21,7 +21,7 @@ title: Set-SentinelOneDvCancelQuery
 ### __AllParameterSets
 
 ```
-Set-SentinelOneDvCancelQuery [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneDvCancelQuery [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

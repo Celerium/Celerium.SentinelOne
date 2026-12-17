@@ -22,6 +22,7 @@ Get Configuration Fields For Installed Application
 
 ```
 Get-SentinelOneSingularityMarketplaceApplicationsConfig [-ApplicationId] <string> [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

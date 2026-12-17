@@ -21,7 +21,7 @@ Get Uninstall Password Metadata
 ### __AllParameterSets
 
 ```
-Get-SentinelOneAccountsUninstallPasswordMetadata [-AccountId] <string> [-Raw]
+Get-SentinelOneAccountsUninstallPasswordMetadata [-AccountId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

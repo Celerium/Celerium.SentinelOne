@@ -22,6 +22,7 @@ Mark as Threat (Deep Visibility)
 
 ```
 Set-SentinelOneThreatsDvMarkAsThreat [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

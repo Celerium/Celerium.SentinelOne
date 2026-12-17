@@ -31,7 +31,7 @@ function Get-SentinelOneDetectionLibraryRules {
         The column to sort the results by. Example: "id".
 
         Allowed values:
-        'name', 'status', 'severity', 'description', 'category', 'generatedAlerts', 'raisedIssues', 'lastAlertTime', 'attackSurfaces', 'labels', 'activeResponse', 'createdAt', 'updatedAt'
+        'name', 'status', 'statusReason', 'severity', 'description', 'category', 'generatedAlerts', 'raisedIssues', 'lastAlertTime', 'attackSurfaces', 'labels', 'activeResponse', 'createdAt', 'updatedAt', 'mdrCoverage'
 
     .PARAMETER SortOrder
         Sort direction. Example: "asc".
@@ -68,6 +68,9 @@ function Get-SentinelOneDetectionLibraryRules {
 
         Allowed values:
         'Activating', 'Active', 'Disabling', 'Disabled'
+
+    .PARAMETER StatusReasons
+        To filter by the rule status reason (matches rules whose status reason is any of the given values).
 
     .PARAMETER MitreTactics
         To filter by sources associated with the rule.
@@ -113,6 +116,12 @@ function Get-SentinelOneDetectionLibraryRules {
 
     .PARAMETER ActiveResponse
         The active response status for the rule.
+
+    .PARAMETER MdrCoverage
+        To filter by MDR coverage labels.
+
+        Allowed values:
+        'noMdrCoverage', 'vigilanceMdr', 'singularityWayfinderMdr'
 
     .PARAMETER Query
         Free-text filter by All fields(name, description, query content). You can enter multiple values, separated by commas. Example: "Service Pack 1".
@@ -174,7 +183,7 @@ function Get-SentinelOneDetectionLibraryRules {
         [bool]$SkipCount,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('name', 'status', 'severity', 'description', 'category', 'generatedAlerts', 'raisedIssues', 'lastAlertTime', 'attackSurfaces', 'labels', 'activeResponse', 'createdAt', 'updatedAt')]
+        [ValidateSet('name', 'status', 'statusReason', 'severity', 'description', 'category', 'generatedAlerts', 'raisedIssues', 'lastAlertTime', 'attackSurfaces', 'labels', 'activeResponse', 'createdAt', 'updatedAt', 'mdrCoverage')]
         [string]$SortBy,
 
         [Parameter(Mandatory = $false)]
@@ -206,6 +215,9 @@ function Get-SentinelOneDetectionLibraryRules {
         [Parameter(Mandatory = $false)]
         [ValidateSet('Activating', 'Active', 'Disabling', 'Disabled')]
         [string[]]$Statuses,
+
+        [Parameter(Mandatory = $false)]
+        [string[]]$StatusReasons,
 
         [Parameter(Mandatory = $false)]
         [string[]]$MitreTactics,
@@ -254,6 +266,10 @@ function Get-SentinelOneDetectionLibraryRules {
 
         [Parameter(Mandatory = $false)]
         [bool]$ActiveResponse,
+
+        [Parameter(Mandatory = $false)]
+        [ValidateSet('noMdrCoverage', 'vigilanceMdr', 'singularityWayfinderMdr')]
+        [string[]]$MdrCoverage,
 
         [Parameter(Mandatory = $false)]
         [string[]]$Query,

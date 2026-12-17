@@ -22,6 +22,7 @@ Move rules
 
 ```
 Set-SentinelOneDeviceControlMoveRules [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

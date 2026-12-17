@@ -22,6 +22,7 @@ Install Applications
 
 ```
 Set-SentinelOneSingularityMarketplaceApplicationsPost [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

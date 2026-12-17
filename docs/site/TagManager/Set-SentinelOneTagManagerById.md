@@ -22,6 +22,7 @@ Edit an existing tag
 
 ```
 Set-SentinelOneTagManagerById [-TagId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Get AD Settings
 
 ```
 Get-SentinelOneSettingsActiveDirectory [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

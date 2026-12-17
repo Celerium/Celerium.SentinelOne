@@ -22,6 +22,7 @@ Create new Collection profile
 
 ```
 Set-SentinelOneRemoteOpsForensicsCollectionProfiles [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

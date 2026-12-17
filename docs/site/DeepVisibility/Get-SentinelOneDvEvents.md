@@ -23,6 +23,7 @@ title: Get-SentinelOneDvEvents
 ```
 Get-SentinelOneDvEvents -QueryId <string> [-Skip <long>] [-Limit <long>] [-Cursor <string>]
  [-SubQuery <string>] [-SortBy <string>] [-SortOrder <string>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ### ById
@@ -30,6 +31,7 @@ Get-SentinelOneDvEvents -QueryId <string> [-Skip <long>] [-Limit <long>] [-Curso
 ```
 Get-SentinelOneDvEvents [-EventType] <string> -QueryId <string> [-Skip <long>] [-Limit <long>]
  [-Cursor <string>] [-SubQuery <string>] [-SortBy <string>] [-SortOrder <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Clear Pending Emails
 
 ```
 Set-SentinelOneSettingsNotificationsCancelPendingEmails [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

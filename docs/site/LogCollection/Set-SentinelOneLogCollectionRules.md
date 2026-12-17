@@ -22,6 +22,7 @@ Create a log collection rule
 
 ```
 Set-SentinelOneLogCollectionRules [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

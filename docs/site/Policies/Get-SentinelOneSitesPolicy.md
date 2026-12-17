@@ -21,7 +21,7 @@ Site Policy
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSitesPolicy [-SiteId] <string> [-Raw]
+Get-SentinelOneSitesPolicy [-SiteId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

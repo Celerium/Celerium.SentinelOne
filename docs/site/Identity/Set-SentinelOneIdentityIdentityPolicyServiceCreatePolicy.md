@@ -22,7 +22,7 @@ Create Policy
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceCreatePolicy [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

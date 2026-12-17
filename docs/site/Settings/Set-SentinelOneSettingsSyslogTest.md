@@ -22,6 +22,7 @@ Test Syslog Settings
 
 ```
 Set-SentinelOneSettingsSyslogTest [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

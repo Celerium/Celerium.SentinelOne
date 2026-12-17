@@ -22,6 +22,7 @@ Update Software
 
 ```
 Set-SentinelOneAgentsActionsUpdateSoftware [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

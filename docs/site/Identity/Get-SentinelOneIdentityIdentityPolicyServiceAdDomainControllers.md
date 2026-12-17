@@ -22,7 +22,7 @@ Get Domain Controllers
 
 ```
 Get-SentinelOneIdentityIdentityPolicyServiceAdDomainControllers [-Domains] <string[]>
- [[-AccountIds] <string>] [[-SiteIds] <string>] [[-GroupIds] <string>] [-Raw]
+ [[-AccountIds] <string>] [[-SiteIds] <string>] [[-GroupIds] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

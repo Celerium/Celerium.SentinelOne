@@ -22,6 +22,7 @@ Get Endpoint Apps
 
 ```
 Get-SentinelOneApplicationManagementInventoryApplications [-Ids] <string[]> [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

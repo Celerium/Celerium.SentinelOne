@@ -22,7 +22,7 @@ Get graph query counts by type
 
 ```
 Get-SentinelOneXdrGraphExplorerQueryManagementQueryTypeCounts [[-AccountIds] <string[]>]
- [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [-Raw]
+ [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

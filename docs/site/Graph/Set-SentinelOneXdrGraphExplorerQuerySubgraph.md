@@ -22,7 +22,7 @@ Query the sub graph of an asset type and id
 
 ```
 Set-SentinelOneXdrGraphExplorerQuerySubgraph [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-GroupIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

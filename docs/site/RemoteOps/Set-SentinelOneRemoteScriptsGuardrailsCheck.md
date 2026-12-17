@@ -22,6 +22,7 @@ Check whether guardrail applies to an execution
 
 ```
 Set-SentinelOneRemoteScriptsGuardrailsCheck [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

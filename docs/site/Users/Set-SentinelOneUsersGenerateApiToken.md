@@ -22,6 +22,7 @@ Generate API Token
 
 ```
 Set-SentinelOneUsersGenerateApiToken [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

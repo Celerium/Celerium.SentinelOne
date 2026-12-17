@@ -22,7 +22,7 @@ Create a VCS and CICD scanner policy
 
 ```
 Set-SentinelOneCnappVcsScannerPolicy [-Data] <Object> [-ScopeType] <string> [-ScopeIds] <string>
- [-Raw] [-WhatIf] [-Confirm]
+ [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

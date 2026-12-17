@@ -22,6 +22,7 @@ Update Exclusions
 
 ```
 Set-SentinelOneUnifiedExclusionsPut [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -154,6 +155,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 Endpoint : PUT /web/api/v2.1/unified-exclusions
 Required permissions : Exclusions.edit
+Optional permissions : Exclusions.create
 
 
 ## RELATED LINKS

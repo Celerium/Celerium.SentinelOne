@@ -39,7 +39,7 @@ Get-SentinelOneRangerTableView [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <st
  [[-MacAddressContains] <string[]>] [[-GatewayMacAddressContains] <string[]>]
  [[-TcpPortsContains] <long[]>] [[-UdpPortsContains] <long[]>] [[-HostnamesContains] <string[]>]
  [[-NetworkNameContains] <string[]>] [[-DeviceFunctionContains] <string[]>]
- [[-TagNameContains] <string[]>] [[-Query] <string>] [-AllResults] [-Raw]
+ [[-TagNameContains] <string[]>] [[-Query] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

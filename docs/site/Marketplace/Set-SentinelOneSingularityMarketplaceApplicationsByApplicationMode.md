@@ -22,7 +22,7 @@ Enable Or Disable Application
 
 ```
 Set-SentinelOneSingularityMarketplaceApplicationsByApplicationMode [-ApplicationMode] <string>
- -Data <Object> [-Raw] [-WhatIf] [-Confirm]
+ -Data <Object> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

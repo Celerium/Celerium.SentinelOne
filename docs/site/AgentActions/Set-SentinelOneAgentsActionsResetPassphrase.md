@@ -22,6 +22,7 @@ Reset Passphrases
 
 ```
 Set-SentinelOneAgentsActionsResetPassphrase [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Add to Blocklist
 
 ```
 Set-SentinelOneThreatsAddToBlacklist [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

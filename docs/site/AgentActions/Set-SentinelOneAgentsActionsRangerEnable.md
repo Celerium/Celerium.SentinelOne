@@ -22,6 +22,7 @@ Enable Network Discovery
 
 ```
 Set-SentinelOneAgentsActionsRangerEnable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

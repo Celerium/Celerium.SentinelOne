@@ -22,6 +22,7 @@ Converts uri filter parameters into a query string
 
 ```
 ConvertTo-SentinelOneQueryString [[-UriFilter] <hashtable>] [[-MultiValueParameter] <string[]>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

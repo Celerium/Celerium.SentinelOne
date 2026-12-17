@@ -22,6 +22,7 @@ Reset Local Config
 
 ```
 Set-SentinelOneAgentsActionsResetLocalConfig [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

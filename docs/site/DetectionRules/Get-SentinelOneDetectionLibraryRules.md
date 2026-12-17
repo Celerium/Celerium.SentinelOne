@@ -25,12 +25,13 @@ Get-SentinelOneDetectionLibraryRules [[-Skip] <long>] [[-Limit] <long>] [[-Curso
  [[-CountOnly] <bool>] [[-SkipCount] <bool>] [[-SortBy] <string>] [[-SortOrder] <string>]
  [[-AccountIds] <string>] [[-SiteIds] <string>] [[-PlatformRuleIds] <string[]>]
  [[-CustomRuleIds] <string[]>] [[-Severities] <string[]>] [[-AttackSurfaces] <string[]>]
- [[-Sources] <string[]>] [[-Statuses] <string[]>] [[-MitreTactics] <string[]>]
- [[-DescriptionContains] <string>] [[-S1qlContains] <string>] [[-NameContains] <string>]
- [[-HideQuery] <string>] [[-Categories] <string[]>] [[-Tags] <string[]>] [[-Labels] <string[]>]
- [[-CreatedAtGte] <string>] [[-CreatedAtLte] <string>] [[-UpdatedAtGte] <string>]
- [[-UpdatedAtLte] <string>] [[-ActiveResponse] <bool>] [[-Query] <string[]>] [[-UseLabels] <bool>]
- [-AllResults] [-Raw]
+ [[-Sources] <string[]>] [[-Statuses] <string[]>] [[-StatusReasons] <string[]>]
+ [[-MitreTactics] <string[]>] [[-DescriptionContains] <string>] [[-S1qlContains] <string>]
+ [[-NameContains] <string>] [[-HideQuery] <string>] [[-Categories] <string[]>] [[-Tags] <string[]>]
+ [[-Labels] <string[]>] [[-CreatedAtGte] <string>] [[-CreatedAtLte] <string>]
+ [[-UpdatedAtGte] <string>] [[-UpdatedAtLte] <string>] [[-ActiveResponse] <bool>]
+ [[-MdrCoverage] <string[]>] [[-Query] <string[]>] [[-UseLabels] <bool>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -105,7 +106,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 27
+  Position: 28
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -174,7 +175,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 20
+  Position: 21
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -220,7 +221,7 @@ Aliases:
 - createdAt__gte
 ParameterSets:
 - Name: (All)
-  Position: 23
+  Position: 24
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -243,7 +244,7 @@ Aliases:
 - createdAt__lte
 ParameterSets:
 - Name: (All)
-  Position: 24
+  Position: 25
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -310,7 +311,7 @@ Aliases:
 - description__contains
 ParameterSets:
 - Name: (All)
-  Position: 16
+  Position: 17
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -335,7 +336,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 19
+  Position: 20
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -356,7 +357,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 22
+  Position: 23
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -390,6 +391,30 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -MdrCoverage
+
+To filter by MDR coverage labels.
+
+Allowed values:
+'noMdrCoverage', 'vigilanceMdr', 'singularityWayfinderMdr'
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 29
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -MitreTactics
 
 To filter by sources associated with the rule.
@@ -401,7 +426,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 15
+  Position: 16
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -423,7 +448,7 @@ Aliases:
 - name__contains
 ParameterSets:
 - Name: (All)
-  Position: 18
+  Position: 19
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -468,7 +493,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 28
+  Position: 30
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -511,7 +536,7 @@ Aliases:
 - s1ql__contains
 ParameterSets:
 - Name: (All)
-  Position: 17
+  Position: 18
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -618,7 +643,7 @@ The column to sort the results by.
 Example: "id".
 
 Allowed values:
-'name', 'status', 'severity', 'description', 'category', 'generatedAlerts', 'raisedIssues', 'lastAlertTime', 'attackSurfaces', 'labels', 'activeResponse', 'createdAt', 'updatedAt'
+'name', 'status', 'statusReason', 'severity', 'description', 'category', 'generatedAlerts', 'raisedIssues', 'lastAlertTime', 'attackSurfaces', 'labels', 'activeResponse', 'createdAt', 'updatedAt', 'mdrCoverage'
 
 ```yaml
 Type: System.String
@@ -708,6 +733,27 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -StatusReasons
+
+To filter by the rule status reason (matches rules whose status reason is any of the given values).
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 15
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -Tags
 
 To filter by tags.
@@ -719,7 +765,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 21
+  Position: 22
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -742,7 +788,7 @@ Aliases:
 - updatedAt__gte
 ParameterSets:
 - Name: (All)
-  Position: 25
+  Position: 26
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -765,7 +811,7 @@ Aliases:
 - updatedAt__lte
 ParameterSets:
 - Name: (All)
-  Position: 26
+  Position: 27
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -788,7 +834,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 29
+  Position: 31
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false

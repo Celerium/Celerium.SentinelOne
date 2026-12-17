@@ -32,7 +32,7 @@ Get-SentinelOneDeviceControl [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <stri
  [[-Versions] <string[]>] [[-MinorClasses] <string[]>] [[-AccessPermissions] <string[]>]
  [[-BluetoothAddresses] <string[]>] [[-GattServices] <string[]>] [[-ManufacturerNames] <string[]>]
  [[-DeviceNames] <string[]>] [[-DeviceInformationServiceInfoKeys] <string[]>]
- [[-DeviceIds] <string[]>] [[-DisablePagination] <bool>] [-AllResults] [-Raw]
+ [[-DeviceIds] <string[]>] [[-DisablePagination] <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -529,7 +529,7 @@ Return device rules with the filtered interface.
 Example: "USB".
 
 Allowed values:
-'USB', 'Bluetooth', 'Thunderbolt', 'SDCard'
+'USB', 'Bluetooth', 'Thunderbolt', 'SDCard', 'DiskDrive'
 
 ```yaml
 Type: System.String[]

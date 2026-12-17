@@ -21,7 +21,7 @@ Get a CSV file of local upgrade/downgrade Site authorization data
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSitesLocalUpgradeApprovedAgentsCsv [-SiteId] <string> [-Raw]
+Get-SentinelOneSitesLocalUpgradeApprovedAgentsCsv [-SiteId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

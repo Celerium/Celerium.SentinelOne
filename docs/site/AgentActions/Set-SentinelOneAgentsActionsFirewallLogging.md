@@ -22,6 +22,7 @@ Fetch Firewall Logs
 
 ```
 Set-SentinelOneAgentsActionsFirewallLogging [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

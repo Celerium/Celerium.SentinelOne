@@ -22,6 +22,7 @@ Email Verification
 
 ```
 Set-SentinelOneUsersOnboardingVerify [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

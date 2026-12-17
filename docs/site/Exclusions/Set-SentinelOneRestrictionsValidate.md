@@ -22,6 +22,7 @@ Validate Blocklist Item
 
 ```
 Set-SentinelOneRestrictionsValidate [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Start Remote Shell
 
 ```
 Set-SentinelOneAgentsActionsStartRemoteShell [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Delete Access Token
 
 ```
 Remove-SentinelOneAgentArtifactsToken [[-ScopeLevel] <string>] [[-ScopeId] <long>]
- [[-TokenId] <long>] [-Raw] [-WhatIf] [-Confirm]
+ [[-TokenId] <long>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

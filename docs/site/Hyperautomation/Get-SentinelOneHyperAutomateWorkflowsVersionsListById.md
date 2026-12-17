@@ -22,7 +22,7 @@ List workflow versions
 
 ```
 Get-SentinelOneHyperAutomateWorkflowsVersionsListById [-WorkflowId] <string> [-GroupIds <string>]
- [-SiteIds <string>] [-AccountIds <string>] [-Cicdschema <string>] [-Raw]
+ [-SiteIds <string>] [-AccountIds <string>] [-Cicdschema <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

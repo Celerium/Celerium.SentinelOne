@@ -22,7 +22,7 @@ Delete query
 
 ```
 Remove-SentinelOneSdlQueriesById [-Id] <string> -XDatasetQueryForwardTag <string> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Get Windows Unified Agents
 
 ```
 Get-SentinelOneIdentityAdserviceWindowsUnifiedAgents [-FilterInput] <string>
- [[-AccountIds] <string>] [[-SiteIds] <string>] [[-RequestId] <string>] [-Raw]
+ [[-AccountIds] <string>] [[-SiteIds] <string>] [[-RequestId] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

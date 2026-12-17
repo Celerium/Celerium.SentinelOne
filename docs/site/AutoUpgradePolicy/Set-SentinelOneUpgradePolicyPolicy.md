@@ -21,7 +21,7 @@ Create Policy
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUpgradePolicyPolicy [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUpgradePolicyPolicy [-Data] <Object> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

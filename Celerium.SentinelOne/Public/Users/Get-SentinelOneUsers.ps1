@@ -215,7 +215,7 @@ function Get-SentinelOneUsers {
         [string]$UserId,
 
         [Parameter(Mandatory = $false, ParameterSetName = 'List')]
-        [ValidateRange(0, 1000)]
+        [ValidateRange(0, 100000)]
         [int64]$Skip,
 
         [Parameter(Mandatory = $false, ParameterSetName = 'List')]

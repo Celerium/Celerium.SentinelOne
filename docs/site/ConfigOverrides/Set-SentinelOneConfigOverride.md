@@ -21,7 +21,7 @@ Create Config Override
 ### __AllParameterSets
 
 ```
-Set-SentinelOneConfigOverride [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneConfigOverride [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -23,6 +23,7 @@ Update graph query
 ```
 Set-SentinelOneXdrGraphExplorerQueryManagementQueryById [-QueryId] <string> [-AccountIds <string[]>]
  [-SiteIds <string[]>] [-GroupIds <string[]>] [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

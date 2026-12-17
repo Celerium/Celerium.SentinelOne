@@ -21,7 +21,7 @@ Update Exclusions
 ### __AllParameterSets
 
 ```
-Set-SentinelOneExclusionsPut [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneExclusionsPut [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

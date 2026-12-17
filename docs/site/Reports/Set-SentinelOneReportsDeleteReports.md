@@ -22,6 +22,7 @@ Delete Default Reports
 
 ```
 Set-SentinelOneReportsDeleteReports [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Enable Agent PNA for Hyperautomation
 
 ```
 Set-SentinelOneAgentsEnableHyperAutomationPna [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

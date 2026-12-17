@@ -22,6 +22,7 @@ Check if collection file exists for given storyline
 
 ```
 Get-SentinelOneRemoteOpsForensicsIsCollectionFile [-Storyline] <string> [-AgentId] <string> [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

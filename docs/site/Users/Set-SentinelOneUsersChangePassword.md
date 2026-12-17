@@ -22,6 +22,7 @@ Change Password
 
 ```
 Set-SentinelOneUsersChangePassword [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

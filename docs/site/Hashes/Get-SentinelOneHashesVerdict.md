@@ -21,7 +21,7 @@ Hash Reputation verdict
 ### __AllParameterSets
 
 ```
-Get-SentinelOneHashesVerdict [-Hash] <string> [-Raw]
+Get-SentinelOneHashesVerdict [-Hash] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

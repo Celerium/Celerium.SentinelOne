@@ -32,7 +32,7 @@ Get-SentinelOneUpdateAgentPackages [[-Skip] <long>] [[-Limit] <long>] [[-Cursor]
  [[-FileExtensions] <string[]>] [[-Version] <string>] [[-MajorVersions] <string[]>]
  [[-MinorVersions] <string[]>] [[-MinorVersion] <string>] [[-Sha1] <string>]
  [[-RangerVersion] <string>] [[-PackageType] <string>] [[-PackageTypes] <string[]>]
- [[-OsRevision] <string>] [-AllResults] [-Raw]
+ [[-OsRevision] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -440,10 +440,10 @@ HelpMessage: ''
 ### -OsTypes
 
 Os type in.
-Example: "linux_k8s".
+Example: "audit_log_collector_netapp".
 
 Allowed values:
-'linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3'
+'audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp'
 
 ```yaml
 Type: System.String[]
@@ -515,10 +515,10 @@ HelpMessage: ''
 ### -PlatformType
 
 Platform type.
-Example: "linux_k8s".
+Example: "audit_log_collector_netapp".
 
 Allowed values:
-'linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3'
+'audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp'
 
 ```yaml
 Type: System.String
@@ -540,10 +540,10 @@ HelpMessage: ''
 ### -PlatformTypes
 
 Platform type in.
-Example: "linux_k8s".
+Example: "audit_log_collector_netapp".
 
 Allowed values:
-'linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3'
+'audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp'
 
 ```yaml
 Type: System.String[]
@@ -833,10 +833,10 @@ HelpMessage: ''
 ### -Status
 
 Status in.
-Example: "ea".
+Example: "other".
 
 Allowed values:
-'ea', 'ga', 'beta', 'other'
+'other', 'ga', 'ea', 'beta'
 
 ```yaml
 Type: System.String[]

@@ -22,6 +22,7 @@ Update Configuration
 
 ```
 Set-SentinelOneFirewallControlConfiguration [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Change Network Discovery or Unprotected Endpoints Discovery Features
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRangerEnablement [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRangerEnablement [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

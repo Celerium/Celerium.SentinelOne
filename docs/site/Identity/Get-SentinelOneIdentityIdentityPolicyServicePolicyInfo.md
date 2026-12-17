@@ -22,7 +22,7 @@ Get Policy Info for Agent
 
 ```
 Get-SentinelOneIdentityIdentityPolicyServicePolicyInfo [-Uuid] <string> [[-AccountIds] <string>]
- [[-SiteIds] <string>] [[-GroupIds] <string>] [-Raw]
+ [[-SiteIds] <string>] [[-GroupIds] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

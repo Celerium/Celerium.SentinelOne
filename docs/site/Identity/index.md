@@ -10,8 +10,8 @@ Some functions will handle more than one endpoint and the numbers below show the
 
 | **Method** | **Implemented** | **Total** |
 |------------|-----------------|-----------|
-| GET        | 17          | 17      |
-| POST       | 14          | 14      |
+| GET        | 16          | 16      |
+| POST       | 15          | 15      |
 | PUT        | 0           | 0       |
 | PATCH      | 0           | 0       |
 | DELETE     | 0           | 0       |

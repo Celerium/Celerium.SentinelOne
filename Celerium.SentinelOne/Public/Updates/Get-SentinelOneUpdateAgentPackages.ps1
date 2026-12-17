@@ -74,28 +74,28 @@ function Get-SentinelOneUpdateAgentPackages {
         Package ID list. Example: "225494730938493804,225494730938493915".
 
     .PARAMETER OsTypes
-        Os type in. Example: "linux_k8s".
+        Os type in. Example: "audit_log_collector_netapp".
 
         Allowed values:
-        'linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3'
+        'audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp'
 
     .PARAMETER PlatformType
-        Platform type. Example: "linux_k8s".
+        Platform type. Example: "audit_log_collector_netapp".
 
         Allowed values:
-        'linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3'
+        'audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp'
 
     .PARAMETER PlatformTypes
-        Platform type in. Example: "linux_k8s".
+        Platform type in. Example: "audit_log_collector_netapp".
 
         Allowed values:
-        'linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3'
+        'audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp'
 
     .PARAMETER Status
-        Status in. Example: "ea".
+        Status in. Example: "other".
 
         Allowed values:
-        'ea', 'ga', 'beta', 'other'
+        'other', 'ga', 'ea', 'beta'
 
     .PARAMETER OsArches
         Package OS architecture (32/64 bit), applicable to Windows packages only. Example: "64 bit".
@@ -248,19 +248,19 @@ function Get-SentinelOneUpdateAgentPackages {
         [string[]]$Ids,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3')]
+        [ValidateSet('audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3')]
+        [ValidateSet('audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp')]
         [string]$PlatformType,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux_k8s', 'threat_detection_netapp', 'windows_legacy', 'sdk', 'linux', 'macos', 'threat_detection_dell_cava', 'windows', 'threat_detection_s3')]
+        [ValidateSet('audit_log_collector_netapp', 'windows_legacy', 'macos', 'linux_k8s', 'windows', 'sdk', 'linux', 'threat_detection_s3', 'threat_detection_dell_cava', 'threat_detection_netapp')]
         [string[]]$PlatformTypes,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('ea', 'ga', 'beta', 'other')]
+        [ValidateSet('other', 'ga', 'ea', 'beta')]
         [string[]]$Status,
 
         [Parameter(Mandatory = $false)]

@@ -21,7 +21,7 @@ Add Note to Multiple
 ### __AllParameterSets
 
 ```
-Set-SentinelOneThreatsNotes [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneThreatsNotes [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

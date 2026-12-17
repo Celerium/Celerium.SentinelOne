@@ -22,7 +22,7 @@ User by token
 
 ```
 Get-SentinelOneUser [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [[-GroupIds] <string[]>]
- [[-Tenant] <bool>] [-Raw]
+ [[-Tenant] <bool>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

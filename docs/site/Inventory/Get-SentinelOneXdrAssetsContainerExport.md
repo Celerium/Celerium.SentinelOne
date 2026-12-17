@@ -116,7 +116,7 @@ Get-SentinelOneXdrAssetsContainerExport [-ExportFormat] <string> [[-TagsKeyConta
  [[-AgentDiskMetricsFreePercentageGte] <double>] [[-AgentAgentVersionContains] <string[]>]
  [[-Domain] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-AgentDiskEncryption] <bool[]>] [[-InfectionStatusNin] <string[]>]
- [[-CloudProviderProjectIdContains] <string[]>] [-AllResults] [-Raw]
+ [[-CloudProviderProjectIdContains] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

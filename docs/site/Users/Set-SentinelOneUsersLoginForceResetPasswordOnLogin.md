@@ -22,6 +22,7 @@ Reset password on next login
 
 ```
 Set-SentinelOneUsersLoginForceResetPasswordOnLogin [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

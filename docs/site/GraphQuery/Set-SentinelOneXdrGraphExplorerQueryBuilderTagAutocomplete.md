@@ -24,7 +24,7 @@ Tag Auto Complete
 Set-SentinelOneXdrGraphExplorerQueryBuilderTagAutocomplete [-Field] <string> [[-Ids] <string[]>]
  [[-GroupIds] <string[]>] [[-AccountIds] <string[]>] [[-Version] <string>] [[-Value] <string>]
  [[-Limit] <long>] [[-SubCategoriesIds] <string[]>] [[-CategoryIds] <string[]>]
- [[-SiteIds] <string[]>] [-Raw] [-WhatIf] [-Confirm]
+ [[-SiteIds] <string[]>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Change Feature Defaults for New Sites
 
 ```
 Set-SentinelOneRangerEnablementDefaults [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

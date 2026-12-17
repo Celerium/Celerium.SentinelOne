@@ -22,6 +22,7 @@ Bulk Delete Service Users
 
 ```
 Set-SentinelOneServiceUsersDeleteServiceUsers [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

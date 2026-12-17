@@ -31,10 +31,14 @@ Get-SentinelOneCloudDetectionRules [[-Skip] <long>] [[-Limit] <long>] [[-Cursor]
  [[-Tags] <string[]>] [[-Categories] <string[]>] [[-HideQuery] <string>] [[-Labels] <string[]>]
  [[-ActiveResponse] <bool>] [[-Ids] <string[]>] [[-Scopes] <string[]>] [[-Status] <string[]>]
  [[-Severity] <string[]>] [[-ExpirationMode] <string>] [[-Expired] <bool>] [[-ReachedLimit] <bool>]
- [[-QueryType] <string[]>] [[-NameContains] <string[]>] [[-DescriptionContains] <string[]>]
- [[-CreatorContains] <string[]>] [[-S1qlContains] <string[]>] [[-Query] <string[]>]
- [[-FilterBy] <string>] [[-DisablePagination] <bool>] [[-IsLegacy] <bool>]
- [[-IncludeHiddenLogicRules] <bool>] [[-IncludeScheduledRules] <bool>] [-AllResults] [-Raw]
+ [[-QueryType] <string[]>] [[-QueryLang] <string[]>] [[-ExclusionIds] <string[]>]
+ [[-NameContains] <string[]>] [[-DescriptionContains] <string[]>] [[-CreatorContains] <string[]>]
+ [[-UpdaterContains] <string[]>] [[-ScopeNameContains] <string[]>] [[-S1qlContains] <string[]>]
+ [[-Query] <string[]>] [[-CreatedAtGte] <string>] [[-CreatedAtLte] <string>]
+ [[-UpdatedAtGte] <string>] [[-UpdatedAtLte] <string>] [[-FilterBy] <string>]
+ [[-DisablePagination] <bool>] [[-IsLegacy] <bool>] [[-IncludeHiddenLogicRules] <bool>]
+ [[-PlatformRuleId] <string[]>] [[-RuleOrigin] <string>] [[-ScopeInclusion] <string>]
+ [[-IncludeScheduledRules] <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -215,6 +219,52 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -CreatedAtGte
+
+Filter by created-at greater than or equal to a datetime.
+Example: "2018-02-27T04:49:26.257525Z".
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- createdAt__gte
+ParameterSets:
+- Name: (All)
+  Position: 44
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -CreatedAtLte
+
+Filter by created-at less than or equal to a datetime.
+Example: "2018-02-27T04:49:26.257525Z".
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- createdAt__lte
+ParameterSets:
+- Name: (All)
+  Position: 45
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -CreatorContains
 
 Free-text filter by rule creator.
@@ -229,7 +279,7 @@ Aliases:
 - creator__contains
 ParameterSets:
 - Name: (All)
-  Position: 37
+  Position: 39
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -276,7 +326,7 @@ Aliases:
 - description__contains
 ParameterSets:
 - Name: (All)
-  Position: 36
+  Position: 38
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -319,7 +369,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 41
+  Position: 49
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -342,6 +392,29 @@ Aliases: []
 ParameterSets:
 - Name: (All)
   Position: 11
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ExclusionIds
+
+Filter by attached Detection Exclusion IDs.
+Returns rules attached to any of the specified exclusions.
+Example: "225494730938493804,225494730938493915".
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 36
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -413,7 +486,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 40
+  Position: 48
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -507,7 +580,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 43
+  Position: 51
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -529,7 +602,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 44
+  Position: 55
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -552,7 +625,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 42
+  Position: 50
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -644,7 +717,7 @@ Aliases:
 - name__contains
 ParameterSets:
 - Name: (All)
-  Position: 35
+  Position: 37
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -667,6 +740,28 @@ Aliases: []
 ParameterSets:
 - Name: (All)
   Position: 21
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -PlatformRuleId
+
+To filter by the platform rule the rules were created from, enter one or more platform rule IDs, separated by commas.
+Example: "225494730938493804,225494730938493915".
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 52
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -711,7 +806,33 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 39
+  Position: 43
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -QueryLang
+
+To filter by query language, enter one or more values (e.g.
+1.0, 2.0), separated by commas.
+Example: "1.0".
+
+Allowed values:
+'1.0', '2.0'
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 35
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -788,6 +909,32 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -RuleOrigin
+
+The origin of the rules: "custom" for rules created by the user, "platform" for rules created from a Detection Library (platform) rule.
+When omitted, only custom rules are returned.
+Example: "custom".
+
+Allowed values:
+'custom', 'platform'
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 53
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -S1qlContains
 
 Free-text filter by S1 query.
@@ -802,7 +949,7 @@ Aliases:
 - s1ql__contains
 ParameterSets:
 - Name: (All)
-  Position: 38
+  Position: 42
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -857,13 +1004,39 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -ScopeInclusion
+
+Which scopes to return rules from, relative to the requested scope: "all" returns the requested scope and everything above and below it, "selfAndDescendants" returns the requested scope and every level below it.
+When omitted, behaves as "all".
+Example: "all".
+
+Allowed values:
+'all', 'selfAndDescendants'
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 54
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -ScopeLevel
 
 To filter by scope, enter one or more scopes, separated by commas.
-Example: "group".
+Example: "site".
 
 Allowed values:
-'group', 'global', 'site', 'account'
+'site', 'account', 'group', 'global'
 
 ```yaml
 Type: System.String
@@ -882,13 +1055,37 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -ScopeNameContains
+
+Free-text filter by scope name.
+You can enter multiple values, separated by commas.
+Example: "my-account".
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- scopeName__contains
+ParameterSets:
+- Name: (All)
+  Position: 41
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -Scopes
 
 To filter by scope, enter one or more scopes, separated by commas.
-Example: "group".
+Example: "site".
 
 Allowed values:
-'group', 'global', 'site', 'account'
+'site', 'account', 'group', 'global'
 
 ```yaml
 Type: System.String[]
@@ -1160,6 +1357,76 @@ Aliases: []
 ParameterSets:
 - Name: (All)
   Position: 22
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -UpdatedAtGte
+
+Filter by last-modified greater than or equal to a datetime.
+Example: "2018-02-27T04:49:26.257525Z".
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- updatedAt__gte
+ParameterSets:
+- Name: (All)
+  Position: 46
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -UpdatedAtLte
+
+Filter by last-modified less than or equal to a datetime.
+Example: "2018-02-27T04:49:26.257525Z".
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- updatedAt__lte
+ParameterSets:
+- Name: (All)
+  Position: 47
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -UpdaterContains
+
+Free-text filter by last modifier.
+You can enter multiple values, separated by commas.
+Example: "john@example.com".
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- updater__contains
+ParameterSets:
+- Name: (All)
+  Position: 40
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false

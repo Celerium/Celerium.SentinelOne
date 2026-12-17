@@ -22,7 +22,7 @@ Deletes a specific guardrails configuration
 
 ```
 Remove-SentinelOneRemoteScriptsGuardrailsConfiguration [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

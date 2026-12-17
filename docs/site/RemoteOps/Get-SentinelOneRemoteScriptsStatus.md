@@ -30,7 +30,7 @@ Get-SentinelOneRemoteScriptsStatus [[-Skip] <long>] [[-Limit] <long>] [[-Cursor]
  [[-Types] <string[]>] [[-Type] <string>] [[-ComputerNameContains] <string[]>]
  [[-UuidContains] <string[]>] [[-InitiatedByContains] <string[]>]
  [[-DetailedStatusContains] <string[]>] [[-DescriptionContains] <string[]>]
- [[-ParentTaskIdIn] <string[]>] [[-ParentTaskId] <string>] [-AllResults] [-Raw]
+ [[-ParentTaskIdIn] <string[]>] [[-ParentTaskId] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

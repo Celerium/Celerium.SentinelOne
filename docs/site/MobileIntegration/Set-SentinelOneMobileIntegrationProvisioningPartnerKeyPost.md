@@ -22,7 +22,7 @@ Provision - Persist MSSP partner key
 
 ```
 Set-SentinelOneMobileIntegrationProvisioningPartnerKeyPost [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

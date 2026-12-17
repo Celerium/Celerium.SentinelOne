@@ -28,6 +28,7 @@ Get-SentinelOneLocations [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <string>]
  [[-DescriptionContains] <string[]>] [[-CreatorContains] <string[]>]
  [[-ScopeNameContains] <string[]>] [[-HostnameContains] <string[]>]
  [[-IpAddressContains] <string[]>] [[-RegistryKeyContains] <string[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Get Severities
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDetectionLibrarySeverities [-Raw]
+Get-SentinelOneDetectionLibrarySeverities [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

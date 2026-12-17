@@ -22,6 +22,7 @@ Post onboarding cloud funnel
 
 ```
 Set-SentinelOneCloudFunnelOnboarding [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

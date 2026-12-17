@@ -32,6 +32,7 @@ Get-SentinelOneApplicationManagementRisksAggregatedApplications [[-SiteIds] <str
  [[-CountOnly] <bool>] [[-EndpointNameContains] <string[]>] [[-CveIdContains] <string[]>]
  [[-EndpointTypes] <string[]>] [[-VendorContains] <string[]>] [[-NameContains] <string[]>]
  [[-GroupIds] <string[]>] [[-OsTypes] <string[]>] [[-DaysFromDetection] <long>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

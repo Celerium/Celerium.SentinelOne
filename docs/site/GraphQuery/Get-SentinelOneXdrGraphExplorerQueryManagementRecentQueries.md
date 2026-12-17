@@ -22,7 +22,7 @@ Get graph recent query list
 
 ```
 Get-SentinelOneXdrGraphExplorerQueryManagementRecentQueries [[-AccountIds] <string[]>]
- [[-SiteIds] <string[]>] [[-Limit] <long>] [[-GroupIds] <string[]>] [-Raw]
+ [[-SiteIds] <string[]>] [[-Limit] <long>] [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

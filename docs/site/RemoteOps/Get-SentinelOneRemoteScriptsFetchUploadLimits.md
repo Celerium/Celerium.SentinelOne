@@ -21,7 +21,7 @@ Get upload limit for Package
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRemoteScriptsFetchUploadLimits [-Raw]
+Get-SentinelOneRemoteScriptsFetchUploadLimits [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

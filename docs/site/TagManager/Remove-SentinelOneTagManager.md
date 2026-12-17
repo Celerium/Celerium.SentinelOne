@@ -21,7 +21,7 @@ Delete tags
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneTagManager [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneTagManager [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

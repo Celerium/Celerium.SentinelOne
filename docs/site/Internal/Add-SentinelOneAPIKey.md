@@ -21,13 +21,13 @@ Sets your API token used to authenticate all API calls
 ### AsPlainText (Default)
 
 ```
-Add-SentinelOneAPIKey [-ApiKey <string>]
+Add-SentinelOneAPIKey [-ApiKey <string>] [<CommonParameters>]
 ```
 
 ### AsSecureString
 
 ```
-Add-SentinelOneAPIKey -ApiKeySecureString <securestring>
+Add-SentinelOneAPIKey -ApiKeySecureString <securestring> [<CommonParameters>]
 ```
 
 ## ALIASES

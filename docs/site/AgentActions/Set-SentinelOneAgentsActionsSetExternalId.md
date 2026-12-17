@@ -22,6 +22,7 @@ Set External ID
 
 ```
 Set-SentinelOneAgentsActionsSetExternalId [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Update Group Policy
 
 ```
 Set-SentinelOneGroupsPolicy [-GroupId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

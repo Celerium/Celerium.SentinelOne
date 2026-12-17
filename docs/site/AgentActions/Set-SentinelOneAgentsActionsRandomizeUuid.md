@@ -22,6 +22,7 @@ Randomize UUID
 
 ```
 Set-SentinelOneAgentsActionsRandomizeUuid [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Get AWS assume role external ID
 
 ```
 Get-SentinelOneCloudFunnelAssumeRoleExternalId [[-AccountId] <string>] [[-SiteId] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

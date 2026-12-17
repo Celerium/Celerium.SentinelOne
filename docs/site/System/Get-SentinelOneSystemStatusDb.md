@@ -21,7 +21,7 @@ Database Status
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSystemStatusDb [-Raw]
+Get-SentinelOneSystemStatusDb [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

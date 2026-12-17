@@ -21,7 +21,7 @@ title: Get-SentinelOneDvEventsPqPing
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDvEventsPqPing [[-QueryId] <string>] [-Raw]
+Get-SentinelOneDvEventsPqPing [[-QueryId] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Regenerate Site Key
 
 ```
 Set-SentinelOneSitesRegenerateKey [-SiteId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

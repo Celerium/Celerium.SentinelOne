@@ -22,7 +22,7 @@ Get workflow execution output
 
 ```
 Get-SentinelOneHyperAutomateWorkflowExecutionOutputRaw [-ExecutionId] <string> [-GroupIds <string>]
- [-SiteIds <string>] [-AccountIds <string>] [-Cicdschema <string>] [-Raw]
+ [-SiteIds <string>] [-AccountIds <string>] [-Cicdschema <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

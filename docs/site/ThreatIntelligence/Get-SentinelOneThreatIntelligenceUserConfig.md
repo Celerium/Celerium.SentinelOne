@@ -22,7 +22,7 @@ Get Threat Intelligence user config
 
 ```
 Get-SentinelOneThreatIntelligenceUserConfig [[-SiteIds] <string[]>] [[-AccountIds] <string[]>]
- [[-Tenant] <bool>] [-Raw]
+ [[-Tenant] <bool>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

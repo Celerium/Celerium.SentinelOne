@@ -31,7 +31,7 @@ Get-SentinelOneRbacRoles [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <string>]
  [[-Creator] <string>] [[-CreatorId] <string>] [[-UpdatedBy] <string>] [[-UpdatedById] <string>]
  [[-CreatedAt] <string>] [[-UpdatedAt] <string>] [[-Description] <string>] [[-AccountName] <string>]
  [[-SiteName] <string>] [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>]
- [[-PredefinedRole] <bool>] [-AllResults] [-Raw]
+ [[-PredefinedRole] <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

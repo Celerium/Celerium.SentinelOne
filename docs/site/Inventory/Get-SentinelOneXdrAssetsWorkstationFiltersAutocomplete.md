@@ -97,7 +97,7 @@ Get-SentinelOneXdrAssetsWorkstationFiltersAutocomplete [-Key] <string> [-Text] <
  [[-AgentDiskMetricsFreePercentageGte] <double>] [[-AgentAgentVersionContains] <string[]>]
  [[-Domain] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-AgentDiskEncryption] <bool[]>] [[-InfectionStatusNin] <string[]>] [[-OsNameVersion] <string[]>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

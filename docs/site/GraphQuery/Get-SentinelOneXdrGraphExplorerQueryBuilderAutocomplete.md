@@ -24,7 +24,7 @@ Auto Complete
 Get-SentinelOneXdrGraphExplorerQueryBuilderAutocomplete [-Key] <string> [[-Ids] <string[]>]
  [[-GroupIds] <string[]>] [[-AccountIds] <string[]>] [[-Text] <string>] [[-Version] <string>]
  [[-Limit] <long>] [[-SubCategoriesIds] <string[]>] [[-CategoryIds] <string[]>]
- [[-SiteIds] <string[]>] [-Raw]
+ [[-SiteIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

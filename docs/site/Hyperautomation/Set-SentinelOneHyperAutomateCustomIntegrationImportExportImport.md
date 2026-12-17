@@ -23,7 +23,7 @@ Import custom integration
 ```
 Set-SentinelOneHyperAutomateCustomIntegrationImportExportImport [-Data] <Object>
  [[-GroupIds] <string>] [[-SiteIds] <string>] [[-AccountIds] <string>] [[-Cicdschema] <string>]
- [-Raw] [-WhatIf] [-Confirm]
+ [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

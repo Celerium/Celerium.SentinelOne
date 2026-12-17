@@ -29,7 +29,7 @@ Get-SentinelOneFirewallControlExport [[-AccountIds] <string[]>] [[-SiteIds] <str
  [[-CreatedAtGte] <string>] [[-CreatedAtBetween] <string>] [[-Ids] <string[]>]
  [[-LocationIds] <string[]>] [[-TagIds] <string[]>] [[-NameContains] <string[]>]
  [[-TagNameContains] <string[]>] [[-ApplicationContains] <string[]>]
- [[-ProtocolContains] <string[]>] [[-ServiceContains] <string[]>] [-Raw]
+ [[-ProtocolContains] <string[]>] [[-ServiceContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -406,10 +406,10 @@ HelpMessage: ''
 ### -OsTypes
 
 Return firewall rules with the filtered os_type.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]

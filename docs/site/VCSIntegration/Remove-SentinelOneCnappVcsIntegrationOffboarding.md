@@ -22,7 +22,7 @@ Delete a VCS Integration
 
 ```
 Remove-SentinelOneCnappVcsIntegrationOffboarding [-IntegrationId] <string> -ScopeType <string>
- -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm]
+ -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

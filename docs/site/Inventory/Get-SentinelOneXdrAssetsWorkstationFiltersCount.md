@@ -95,7 +95,7 @@ Get-SentinelOneXdrAssetsWorkstationFiltersCount [[-TagsKeyContains] <string[]>]
  [[-AgentDiskMetricsFreePercentageGte] <double>] [[-AgentAgentVersionContains] <string[]>]
  [[-Domain] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-AgentDiskEncryption] <bool[]>] [[-InfectionStatusNin] <string[]>] [[-OsNameVersion] <string[]>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

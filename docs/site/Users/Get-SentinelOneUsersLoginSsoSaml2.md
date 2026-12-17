@@ -22,6 +22,7 @@ Redirect to SSO
 
 ```
 Get-SentinelOneUsersLoginSsoSaml2 [[-Email] <string>] [[-ScopeId] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

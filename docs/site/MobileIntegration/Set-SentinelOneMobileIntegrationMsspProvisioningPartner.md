@@ -22,7 +22,7 @@ Provision - Provision MSSP partner with admin user
 
 ```
 Set-SentinelOneMobileIntegrationMsspProvisioningPartner [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

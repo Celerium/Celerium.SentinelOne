@@ -1,9 +1,9 @@
 ---
 document type: module
 Help Version: 1.0.0.0
-HelpInfoUri: 
+HelpInfoUri: ''
 Locale: en-US
-Module Guid: c12f2a20-3350-46d5-ae20-68db5d56dcf2
+Module Guid: 00000000-0000-0000-0000-000000000000
 Module Name: Celerium.SentinelOne
 PlatyPS schema version: 2024-05-01
 title: Celerium.SentinelOne Module
@@ -14,7 +14,7 @@ parent: Home
 
 ## Description
 
-This module provides a PowerShell wrapper for the SentinelOne Management Console REST API (v2.1). Every endpoint has a function: GET = Get-SentinelOne*, POST, PUT, & PATCH = Set-SentinelOne*, DELETE = Remove-SentinelOne*, & every function has a short S1 alias (Get-S1*). Read (GET) requests work as normal. Write (POST, PUT, PATCH, DELETE) functions support -WhatIf & ask for confirmation before a request is sent
+{{ Add module description here. }}
 
 ## Celerium.SentinelOne
 
@@ -198,6 +198,10 @@ Get Rules
 
 Get Entity Mapping Options
 
+### [Get-SentinelOneCloudDetectionRulesExportVcs](site/DetectionRules/Get-SentinelOneCloudDetectionRulesExportVcs.md)
+
+Export Rules as DAC YAML
+
 ### [Get-SentinelOneCloudFunnelAssumeRoleExternalId](site/Cloud/Get-SentinelOneCloudFunnelAssumeRoleExternalId.md)
 
 Get AWS assume role external ID
@@ -321,6 +325,14 @@ Download source process file
 ### [Get-SentinelOneDvQueryStatus](site/DeepVisibility/Get-SentinelOneDvQueryStatus.md)
 
 [DEPRECATED] Get Query Status
+
+### [Get-SentinelOneExclusionHits](site/ExclusionHits/Get-SentinelOneExclusionHits.md)
+
+Get agent exclusion hit details
+
+### [Get-SentinelOneExclusionHitsSummary](site/ExclusionHits/Get-SentinelOneExclusionHitsSummary.md)
+
+Get aggregated exclusion hit summary
 
 ### [Get-SentinelOneExclusions](site/Exclusions/Get-SentinelOneExclusions.md)
 
@@ -482,7 +494,7 @@ Get AD configuration features
 
 Get AD configurations
 
-### [Get-SentinelOneIdentityAdserviceAdDomains](site/Identity/Get-SentinelOneIdentityAdserviceAdDomains.md)
+### [Get-SentinelOneIdentityAdserviceAdDomains](site/_Unique/Get-SentinelOneIdentityAdserviceAdDomains.md)
 
 Get AD domains
 
@@ -606,35 +618,35 @@ Provision - Get tenant with users
 
 Gets the saved SentinelOne configuration settings
 
-### [Get-SentinelOneNacConfigNacCsvExportSample](site/ApplicationControl/Get-SentinelOneNacConfigNacCsvExportSample.md)
+### [Get-SentinelOneNacConfigNacCsvExportSample](site/_Unique/Get-SentinelOneNacConfigNacCsvExportSample.md)
 
 Download sample CSV file
 
-### [Get-SentinelOneNacConfigNacCsvExportStatusByFileOperationId](site/ApplicationControl/Get-SentinelOneNacConfigNacCsvExportStatusByFileOperationId.md)
+### [Get-SentinelOneNacConfigNacCsvExportStatusByFileOperationId](site/_Unique/Get-SentinelOneNacConfigNacCsvExportStatusByFileOperationId.md)
 
 Get CSV export status
 
-### [Get-SentinelOneNacConfigNacCsvStatusByFileOperationId](site/ApplicationControl/Get-SentinelOneNacConfigNacCsvStatusByFileOperationId.md)
+### [Get-SentinelOneNacConfigNacCsvStatusByFileOperationId](site/_Unique/Get-SentinelOneNacConfigNacCsvStatusByFileOperationId.md)
 
 Get CSV processing status
 
-### [Get-SentinelOneNacConfigNacLabels](site/ApplicationControl/Get-SentinelOneNacConfigNacLabels.md)
+### [Get-SentinelOneNacConfigNacLabels](site/_Unique/Get-SentinelOneNacConfigNacLabels.md)
 
 Get all NAC labels
 
-### [Get-SentinelOneNacConfigNacRulesById](site/ApplicationControl/Get-SentinelOneNacConfigNacRulesById.md)
+### [Get-SentinelOneNacConfigNacRulesById](site/_Unique/Get-SentinelOneNacConfigNacRulesById.md)
 
 Get a single NAC rule
 
-### [Get-SentinelOneNacConfigNacRulesChangelog](site/ApplicationControl/Get-SentinelOneNacConfigNacRulesChangelog.md)
+### [Get-SentinelOneNacConfigNacRulesChangelog](site/_Unique/Get-SentinelOneNacConfigNacRulesChangelog.md)
 
 Get rule change log
 
-### [Get-SentinelOneNacConfigNacRulesMetadataColumns](site/ApplicationControl/Get-SentinelOneNacConfigNacRulesMetadataColumns.md)
+### [Get-SentinelOneNacConfigNacRulesMetadataColumns](site/_Unique/Get-SentinelOneNacConfigNacRulesMetadataColumns.md)
 
 Get column metadata
 
-### [Get-SentinelOneNacConfigNacSettings](site/ApplicationControl/Get-SentinelOneNacConfigNacSettings.md)
+### [Get-SentinelOneNacConfigNacSettings](site/_Unique/Get-SentinelOneNacConfigNacSettings.md)
 
 Get NAC settings
 
@@ -790,6 +802,18 @@ Get Unprotected Endpoints Discovery Settings
 
 Get Unprotected Endpoints Discovery Table
 
+### [Get-SentinelOneSdlDatatables](site/Datatables/Get-SentinelOneSdlDatatables.md)
+
+List datatables / Get datatable
+
+### [Get-SentinelOneSdlDatatablesAccountQuota](site/Datatables/Get-SentinelOneSdlDatatablesAccountQuota.md)
+
+Get datatables account quota
+
+### [Get-SentinelOneSdlDatatablesContent](site/Datatables/Get-SentinelOneSdlDatatablesContent.md)
+
+Download datatable content
+
 ### [Get-SentinelOneSdlQueriesById](site/LongRunningQuery/Get-SentinelOneSdlQueriesById.md)
 
 Poll query
@@ -929,6 +953,10 @@ Get Child Scope Task Configuration
 ### [Get-SentinelOneTasksConfigurationFlexible](site/Tasks/Get-SentinelOneTasksConfigurationFlexible.md)
 
 Get Task Configuration (Flexible MW)
+
+### [Get-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById](site/RuleMaintenanceWindows/Get-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById.md)
+
+Get Rule Maintenance Window
 
 ### [Get-SentinelOneTasksConfigurationHasExplicitSubscope](site/Tasks/Get-SentinelOneTasksConfigurationHasExplicitSubscope.md)
 
@@ -1662,7 +1690,7 @@ Deletes MSSP partner key by client ID
 
 Removes the stored SentinelOne configuration folder
 
-### [Remove-SentinelOneNacConfigNacRules](site/ApplicationControl/Remove-SentinelOneNacConfigNacRules.md)
+### [Remove-SentinelOneNacConfigNacRules](site/_Unique/Remove-SentinelOneNacConfigNacRules.md)
 
 Delete NAC rules
 
@@ -1702,6 +1730,10 @@ Deletes a specific guardrails configuration
 
 Delete Blocklist Item
 
+### [Remove-SentinelOneSdlDatatablesById](site/Datatables/Remove-SentinelOneSdlDatatablesById.md)
+
+Delete datatable
+
 ### [Remove-SentinelOneSdlQueriesById](site/LongRunningQuery/Remove-SentinelOneSdlQueriesById.md)
 
 Delete query
@@ -1729,6 +1761,10 @@ Delete tags
 ### [Remove-SentinelOneTags](site/Tags/Remove-SentinelOneTags.md)
 
 Delete Tags / Delete Tag by ID
+
+### [Remove-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById](site/RuleMaintenanceWindows/Remove-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById.md)
+
+Delete Rule Maintenance Window
 
 ### [Remove-SentinelOneThreatIntelligenceIocs](site/ThreatIntelligence/Remove-SentinelOneThreatIntelligenceIocs.md)
 
@@ -1997,6 +2033,10 @@ Disable Rules
 ### [Set-SentinelOneCloudDetectionRulesEnable](site/DetectionRules/Set-SentinelOneCloudDetectionRulesEnable.md)
 
 Activate Rules
+
+### [Set-SentinelOneCloudDetectionRulesParseVcs](site/DetectionRules/Set-SentinelOneCloudDetectionRulesParseVcs.md)
+
+Parse VCS Rules and Calculate Diff
 
 ### [Set-SentinelOneCloudFunnelEstimator](site/Cloud/Set-SentinelOneCloudFunnelEstimator.md)
 
@@ -2314,6 +2354,10 @@ Fetch unified actions
 
 Perform unified action
 
+### [Set-SentinelOneIdentityAdserviceAddAdConnector](site/Identity/Set-SentinelOneIdentityAdserviceAddAdConnector.md)
+
+Add AD Connector
+
 ### [Set-SentinelOneIdentityAdserviceAddCompleteAdConfiguration](site/Identity/Set-SentinelOneIdentityAdserviceAddCompleteAdConfiguration.md)
 
 Add complete AD configuration
@@ -2322,11 +2366,15 @@ Add complete AD configuration
 
 Delete AD configuration
 
+### [Set-SentinelOneIdentityAdserviceEnableWebsocketOnAgent](site/Identity/Set-SentinelOneIdentityAdserviceEnableWebsocketOnAgent.md)
+
+Enable websocket on agent
+
 ### [Set-SentinelOneIdentityAdserviceIsIDREnabledOnEndpoint](site/Identity/Set-SentinelOneIdentityAdserviceIsIDREnabledOnEndpoint.md)
 
 Check if IDR is enabled on endpoint
 
-### [Set-SentinelOneIdentityAdserviceReplaceAdConnector](site/Identity/Set-SentinelOneIdentityAdserviceReplaceAdConnector.md)
+### [Set-SentinelOneIdentityAdserviceReplaceAdConnector](site/_Unique/Set-SentinelOneIdentityAdserviceReplaceAdConnector.md)
 
 Replace AD Connector
 
@@ -2402,31 +2450,31 @@ Provision - Update MSSP partner key
 
 Provision - Provision tenant with admin user
 
-### [Set-SentinelOneNacConfigNacCsvExport](site/ApplicationControl/Set-SentinelOneNacConfigNacCsvExport.md)
+### [Set-SentinelOneNacConfigNacCsvExport](site/_Unique/Set-SentinelOneNacConfigNacCsvExport.md)
 
 Export NAC rules to CSV
 
-### [Set-SentinelOneNacConfigNacCsvImport](site/ApplicationControl/Set-SentinelOneNacConfigNacCsvImport.md)
+### [Set-SentinelOneNacConfigNacCsvImport](site/_Unique/Set-SentinelOneNacConfigNacCsvImport.md)
 
 Import CSV file uploaded
 
-### [Set-SentinelOneNacConfigNacCsvUploadUrl](site/ApplicationControl/Set-SentinelOneNacConfigNacCsvUploadUrl.md)
+### [Set-SentinelOneNacConfigNacCsvUploadUrl](site/_Unique/Set-SentinelOneNacConfigNacCsvUploadUrl.md)
 
 Create presigned CSV upload URL
 
-### [Set-SentinelOneNacConfigNacRules](site/ApplicationControl/Set-SentinelOneNacConfigNacRules.md)
+### [Set-SentinelOneNacConfigNacRules](site/_Unique/Set-SentinelOneNacConfigNacRules.md)
 
 Create or update NAC rule
 
-### [Set-SentinelOneNacConfigNacRulesById](site/ApplicationControl/Set-SentinelOneNacConfigNacRulesById.md)
+### [Set-SentinelOneNacConfigNacRulesById](site/_Unique/Set-SentinelOneNacConfigNacRulesById.md)
 
 Update NAC rule
 
-### [Set-SentinelOneNacConfigNacRulesQuery](site/ApplicationControl/Set-SentinelOneNacConfigNacRulesQuery.md)
+### [Set-SentinelOneNacConfigNacRulesQuery](site/_Unique/Set-SentinelOneNacConfigNacRulesQuery.md)
 
 Get paginated NAC rules
 
-### [Set-SentinelOneNacConfigNacSettings](site/ApplicationControl/Set-SentinelOneNacConfigNacSettings.md)
+### [Set-SentinelOneNacConfigNacSettings](site/_Unique/Set-SentinelOneNacConfigNacSettings.md)
 
 Update NAC settings
 
@@ -2610,6 +2658,18 @@ Validate Blocklist Item
 
 Update Unprotected Endpoints Discovery Settings
 
+### [Set-SentinelOneSdlDatatables](site/Datatables/Set-SentinelOneSdlDatatables.md)
+
+Create datatable
+
+### [Set-SentinelOneSdlDatatablesById](site/Datatables/Set-SentinelOneSdlDatatablesById.md)
+
+Update datatable description
+
+### [Set-SentinelOneSdlDatatablesContent](site/Datatables/Set-SentinelOneSdlDatatablesContent.md)
+
+Update datatable content
+
 ### [Set-SentinelOneSdlQueries](site/LongRunningQuery/Set-SentinelOneSdlQueries.md)
 
 Launch a query
@@ -2781,6 +2841,14 @@ Create Task
 ### [Set-SentinelOneTasksConfigurationFlexible](site/Tasks/Set-SentinelOneTasksConfigurationFlexible.md)
 
 Update Task Configuration (Flexible MW)
+
+### [Set-SentinelOneTasksConfigurationFlexibleMaintenanceWindows](site/RuleMaintenanceWindows/Set-SentinelOneTasksConfigurationFlexibleMaintenanceWindows.md)
+
+Create Rule Maintenance Window
+
+### [Set-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById](site/RuleMaintenanceWindows/Set-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById.md)
+
+Update Rule Maintenance Window
 
 ### [Set-SentinelOneTenantPolicy](site/Policies/Set-SentinelOneTenantPolicy.md)
 

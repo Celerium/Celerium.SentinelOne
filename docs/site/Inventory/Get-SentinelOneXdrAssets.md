@@ -55,7 +55,7 @@ Get-SentinelOneXdrAssets [[-TagsKeyContains] <string[]>] [[-AssetCriticalityNin]
  [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AgentAgentVersion] <string[]>] [[-AllTagsKeyExists] <string[]>] [[-Cursor] <string>]
  [[-InfectionStatusNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

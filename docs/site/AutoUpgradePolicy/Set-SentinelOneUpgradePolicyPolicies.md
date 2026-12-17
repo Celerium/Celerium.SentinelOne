@@ -22,7 +22,7 @@ Deactivate Policies
 
 ```
 Set-SentinelOneUpgradePolicyPolicies [-ScopeLevel] <string> [-OsType] <string> [[-ScopeId] <string>]
- [-Raw] [-WhatIf] [-Confirm]
+ [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Get Inheritance Status
 
 ```
 Get-SentinelOneIdentityIdentityPolicyServiceInheritanceStatus [[-AccountIds] <string>]
- [[-SiteIds] <string>] [[-GroupIds] <string>] [-Raw]
+ [[-SiteIds] <string>] [[-GroupIds] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

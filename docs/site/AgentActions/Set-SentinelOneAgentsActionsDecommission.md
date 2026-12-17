@@ -22,6 +22,7 @@ Decommission
 
 ```
 Set-SentinelOneAgentsActionsDecommission [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

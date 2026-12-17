@@ -22,6 +22,7 @@ Get cloud funnel rule
 
 ```
 Get-SentinelOneCloudFunnelOnboarding [[-AccountId] <string>] [[-SiteId] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

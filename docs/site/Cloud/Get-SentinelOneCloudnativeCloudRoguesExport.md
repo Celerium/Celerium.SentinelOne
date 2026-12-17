@@ -29,7 +29,7 @@ Get-SentinelOneCloudnativeCloudRoguesExport [[-CloudProviderAccountName] <string
  [[-IdContains] <string[]>] [[-SiteIds] <string[]>] [[-SkipCount] <bool>]
  [[-CloudProviderAccountIdContains] <string[]>] [[-Limit] <long>] [[-CountOnly] <bool>]
  [[-ExportFormat] <string>] [[-CloudProviderAccountNameContains] <string[]>] [[-Skip] <long>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

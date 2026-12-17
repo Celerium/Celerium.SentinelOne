@@ -21,7 +21,7 @@ Download source process file
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDvFetchFile [-DownloadToken] <string> [-Raw]
+Get-SentinelOneDvFetchFile [-DownloadToken] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

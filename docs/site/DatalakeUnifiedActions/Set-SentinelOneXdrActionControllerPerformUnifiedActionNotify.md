@@ -23,6 +23,7 @@ Internal api only to notify action was triggered without actually performing it
 ```
 Set-SentinelOneXdrActionControllerPerformUnifiedActionNotify [[-AccountIds] <string[]>]
  [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

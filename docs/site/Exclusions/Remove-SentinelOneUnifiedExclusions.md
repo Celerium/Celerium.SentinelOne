@@ -22,6 +22,7 @@ Delete Exclusions
 
 ```
 Remove-SentinelOneUnifiedExclusions [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

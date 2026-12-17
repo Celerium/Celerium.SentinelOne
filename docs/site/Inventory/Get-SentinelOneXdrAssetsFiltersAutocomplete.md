@@ -54,6 +54,7 @@ Get-SentinelOneXdrAssetsFiltersAutocomplete [-Key] <string> [-Text] <string>
  [[-AssetStatus] <string[]>] [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AgentAgentVersion] <string[]>] [[-AllTagsKeyExists] <string[]>]
  [[-InfectionStatusNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

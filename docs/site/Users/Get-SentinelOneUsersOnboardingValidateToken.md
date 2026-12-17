@@ -22,6 +22,7 @@ Validate Verification Token
 
 ```
 Get-SentinelOneUsersOnboardingValidateToken [-Token] <string> [[-ResetPasswordFlow] <bool>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

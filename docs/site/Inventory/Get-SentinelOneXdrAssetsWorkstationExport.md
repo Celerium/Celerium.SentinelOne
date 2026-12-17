@@ -98,7 +98,7 @@ Get-SentinelOneXdrAssetsWorkstationExport [-ExportFormat] <string> [[-TagsKeyCon
  [[-AgentDiskMetricsFreePercentageGte] <double>] [[-AgentAgentVersionContains] <string[]>]
  [[-Domain] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-AgentDiskEncryption] <bool[]>] [[-InfectionStatusNin] <string[]>] [[-OsNameVersion] <string[]>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

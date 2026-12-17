@@ -21,7 +21,7 @@ Create or update saved searches
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSdlSavedSearches [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSdlSavedSearches [-Data] <Object> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

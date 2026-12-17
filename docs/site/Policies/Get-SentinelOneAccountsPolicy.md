@@ -21,7 +21,7 @@ Account Policy
 ### __AllParameterSets
 
 ```
-Get-SentinelOneAccountsPolicy [-AccountId] <string> [-Raw]
+Get-SentinelOneAccountsPolicy [-AccountId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

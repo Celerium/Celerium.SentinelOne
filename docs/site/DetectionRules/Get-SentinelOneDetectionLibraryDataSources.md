@@ -21,7 +21,7 @@ Get Data Sources
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDetectionLibraryDataSources [-Raw]
+Get-SentinelOneDetectionLibraryDataSources [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

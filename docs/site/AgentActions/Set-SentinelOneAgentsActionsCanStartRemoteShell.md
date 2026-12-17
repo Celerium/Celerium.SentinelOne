@@ -22,6 +22,7 @@ Can run Remote Shell
 
 ```
 Set-SentinelOneAgentsActionsCanStartRemoteShell [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

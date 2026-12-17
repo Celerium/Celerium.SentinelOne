@@ -22,6 +22,7 @@ Update Configuration
 
 ```
 Set-SentinelOneDeviceControlConfiguration [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

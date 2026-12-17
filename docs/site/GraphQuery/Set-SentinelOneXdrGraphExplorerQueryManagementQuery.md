@@ -23,6 +23,7 @@ Save graph query
 ```
 Set-SentinelOneXdrGraphExplorerQueryManagementQuery [[-AccountIds] <string[]>]
  [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

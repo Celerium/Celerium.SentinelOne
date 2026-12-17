@@ -22,7 +22,7 @@ Get settings for Managed Detection Rules
 
 ```
 Get-SentinelOneDetectionLibraryPlatformRulesSettings [-ScopeLevel] <string> [[-ScopeId] <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -41,7 +41,7 @@ Get settings for Managed Detection Rules for the given scope
 ### EXAMPLE 1
 
 ```powershell
-Get-SentinelOneDetectionLibraryPlatformRulesSettings -ScopeLevel 'group'
+Get-SentinelOneDetectionLibraryPlatformRulesSettings -ScopeLevel 'site'
 ```
 
 Returns the result of the /web/api/v2.1/detection-library/platform-rules/settings endpoint
@@ -95,10 +95,10 @@ HelpMessage: ''
 ### -ScopeLevel
 
 Scope level.
-Example: "group".
+Example: "site".
 
 Allowed values:
-'group', 'global', 'site', 'account'
+'site', 'account', 'group', 'global'
 
 ```yaml
 Type: System.String

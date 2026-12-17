@@ -62,6 +62,7 @@ Set-SentinelOneXdrAssetsStorageAction [[-TagsKeyContains] <string[]>]
  [[-TagsKeyValueNin] <string[]>] [[-AllTagsKeyExists] <string[]>]
  [[-DataClassificationStatusNin] <string[]>] [[-ScanStatus] <string[]>]
  [[-CloudProviderProjectIdContains] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

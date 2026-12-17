@@ -27,7 +27,7 @@ Get-SentinelOneApplicationManagementInventory [[-SiteIds] <string[]>] [[-SortOrd
  [[-Vendors] <string[]>] [[-SkipCount] <bool>] [[-CountOnly] <bool>]
  [[-OsVersionContains] <string[]>] [[-EndpointNameContains] <string[]>] [[-NameContains] <string[]>]
  [[-VendorContains] <string[]>] [[-OsArchitectures] <string[]>] [[-GroupIds] <string[]>]
- [[-OsTypes] <string[]>] [-AllResults] [-Raw]
+ [[-OsTypes] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

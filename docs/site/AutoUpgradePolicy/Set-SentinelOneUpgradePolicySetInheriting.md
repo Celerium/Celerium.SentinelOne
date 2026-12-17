@@ -22,6 +22,7 @@ Set Scope Inheriting
 
 ```
 Set-SentinelOneUpgradePolicySetInheriting [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

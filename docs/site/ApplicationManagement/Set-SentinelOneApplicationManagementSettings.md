@@ -22,6 +22,7 @@ Update Application Management Settings
 
 ```
 Set-SentinelOneApplicationManagementSettings [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

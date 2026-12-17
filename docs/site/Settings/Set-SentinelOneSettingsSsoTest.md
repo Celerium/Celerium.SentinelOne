@@ -21,7 +21,7 @@ Test SSO Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSettingsSsoTest [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSettingsSsoTest [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

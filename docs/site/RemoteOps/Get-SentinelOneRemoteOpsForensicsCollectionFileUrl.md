@@ -23,6 +23,7 @@ Returns collection file download pre-signed url
 ```
 Get-SentinelOneRemoteOpsForensicsCollectionFileUrl [-SiteId] <string> [-AgentId] <string>
  [-Signature] <string> [-SignatureType] <string> [-UploadedTimestamp] <string> [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

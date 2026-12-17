@@ -21,7 +21,7 @@ Get Entity Mapping Options
 ### __AllParameterSets
 
 ```
-Get-SentinelOneCloudDetectionRulesEntityMappingOptions [-Raw]
+Get-SentinelOneCloudDetectionRulesEntityMappingOptions [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -34,7 +34,7 @@ This cmdlet has the following aliases,
 The Get-SentinelOneCloudDetectionRulesEntityMappingOptions cmdlet invokes the GET method of the /web/api/v2.1/cloud-detection/rules/entity-mapping-options endpoint (Get Entity Mapping Options)
 
 Get available entity mapping options.
-Returns valid asset surfaces, their properties, and limits.
+Returns valid identifier types for asset lookup routing.
 
 ## EXAMPLES
 

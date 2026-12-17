@@ -23,7 +23,7 @@ Export workflow
 ```
 Get-SentinelOneHyperAutomateWorkflowImportExportExportById [-WorkflowId] <string>
  [-VersionId] <string> [-GroupIds <string>] [-SiteIds <string>] [-AccountIds <string>]
- [-Cicdschema <string>] [-Raw]
+ [-Cicdschema <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

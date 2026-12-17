@@ -26,7 +26,7 @@ Get-SentinelOneExportAccounts [[-Ids] <string[]>] [[-AccountIds] <string[]>] [[-
  [[-TotalLicenses] <long>] [[-ActiveLicenses] <long>] [[-Sku] <string>] [[-Module] <string>]
  [[-CreatedAt] <string>] [[-UpdatedAt] <string>] [[-State] <string>] [[-States] <string[]>]
  [[-StatesNin] <string[]>] [[-Features] <string[]>] [[-UsageType] <string>]
- [[-BillingMode] <string>] [[-NameContains] <string[]>] [-Raw]
+ [[-BillingMode] <string>] [[-NameContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

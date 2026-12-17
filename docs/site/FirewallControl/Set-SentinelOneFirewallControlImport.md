@@ -21,7 +21,7 @@ Import Rules
 ### __AllParameterSets
 
 ```
-Set-SentinelOneFirewallControlImport [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneFirewallControlImport [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

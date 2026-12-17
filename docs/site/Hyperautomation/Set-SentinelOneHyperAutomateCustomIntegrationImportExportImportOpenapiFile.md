@@ -22,7 +22,7 @@ Import custom integration from OpenAPI/Swagger spec file
 
 ```
 Set-SentinelOneHyperAutomateCustomIntegrationImportExportImportOpenapiFile [-Data] <Object>
- [[-Cicdschema] <string>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Cicdschema] <string>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

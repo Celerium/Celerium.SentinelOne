@@ -31,7 +31,8 @@ Get-SentinelOneCloudDetectionAlerts [[-Skip] <long>] [[-Limit] <long>] [[-Cursor
  [[-OrigAgentVersionContains] <string[]>] [[-OrigAgentUuidContains] <string[]>]
  [[-OrigAgentNameContains] <string[]>] [[-SourceProcessNameContains] <string[]>]
  [[-RuleNameContains] <string[]>] [[-SourceProcessStorylineContains] <string[]>]
- [[-SourceProcessCommandlineContains] <string[]>] [[-SourceProcessFileHashSha1Contains] <string[]>]
+ [[-SourceProcessStorylineEquals] <string>] [[-SourceProcessCommandlineContains] <string[]>]
+ [[-SourceProcessFileHashSha1Contains] <string[]>]
  [[-SourceProcessFileHashSha256Contains] <string[]>]
  [[-SourceProcessFileHashMd5Contains] <string[]>] [[-SourceProcessFilePathContains] <string[]>]
  [[-K8sClusterContains] <string[]>] [[-K8sNodeContains] <string[]>]
@@ -41,7 +42,7 @@ Get-SentinelOneCloudDetectionAlerts [[-Skip] <long>] [[-Limit] <long>] [[-Cursor
  [[-ContainerNameContains] <string[]>] [[-ContainerImageNameContains] <string[]>]
  [[-ContainerLabelsContains] <string[]>] [[-Query] <string>] [[-AnalystVerdict] <string[]>]
  [[-MachineType] <string[]>] [[-OsType] <string[]>] [[-DisablePagination] <bool>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -143,7 +144,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 47
+  Position: 48
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -165,7 +166,7 @@ Aliases:
 - containerImageName__contains
 ParameterSets:
 - Name: (All)
-  Position: 44
+  Position: 45
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -187,7 +188,7 @@ Aliases:
 - containerLabels__contains
 ParameterSets:
 - Name: (All)
-  Position: 45
+  Position: 46
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -209,7 +210,7 @@ Aliases:
 - containerName__contains
 ParameterSets:
 - Name: (All)
-  Position: 43
+  Position: 44
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -368,7 +369,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 50
+  Position: 51
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -459,7 +460,7 @@ Aliases:
 - k8sCluster__contains
 ParameterSets:
 - Name: (All)
-  Position: 35
+  Position: 36
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -481,7 +482,7 @@ Aliases:
 - k8sControllerLabels__contains
 ParameterSets:
 - Name: (All)
-  Position: 40
+  Position: 41
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -503,7 +504,7 @@ Aliases:
 - k8sControllerName__contains
 ParameterSets:
 - Name: (All)
-  Position: 39
+  Position: 40
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -525,7 +526,7 @@ Aliases:
 - k8sNamespaceLabels__contains
 ParameterSets:
 - Name: (All)
-  Position: 38
+  Position: 39
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -547,7 +548,7 @@ Aliases:
 - k8sNamespaceName__contains
 ParameterSets:
 - Name: (All)
-  Position: 37
+  Position: 38
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -569,7 +570,7 @@ Aliases:
 - k8sNode__contains
 ParameterSets:
 - Name: (All)
-  Position: 36
+  Position: 37
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -591,7 +592,7 @@ Aliases:
 - k8sPod__contains
 ParameterSets:
 - Name: (All)
-  Position: 41
+  Position: 42
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -613,7 +614,7 @@ Aliases:
 - k8sPodLabels__contains
 ParameterSets:
 - Name: (All)
-  Position: 42
+  Position: 43
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -658,7 +659,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 48
+  Position: 49
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -765,7 +766,7 @@ HelpMessage: ''
 Included OS types
 
 Allowed values:
-'macos', 'windows_legacy', 'windows', 'linux'
+'linux', 'windows', 'macos', 'windows_legacy'
 
 ```yaml
 Type: System.String[]
@@ -774,7 +775,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 49
+  Position: 50
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -795,7 +796,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 46
+  Position: 47
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -944,10 +945,10 @@ HelpMessage: ''
 ### -Scopes
 
 Filter results by scope.
-Example: "group".
+Example: "site".
 
 Allowed values:
-'group', 'global', 'site', 'account'
+'site', 'account', 'group', 'global'
 
 ```yaml
 Type: System.String[]
@@ -1119,7 +1120,7 @@ Aliases:
 - sourceProcessCommandline__contains
 ParameterSets:
 - Name: (All)
-  Position: 30
+  Position: 31
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1142,7 +1143,7 @@ Aliases:
 - sourceProcessFileHashMd5__contains
 ParameterSets:
 - Name: (All)
-  Position: 33
+  Position: 34
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1165,7 +1166,7 @@ Aliases:
 - sourceProcessFileHashSha1__contains
 ParameterSets:
 - Name: (All)
-  Position: 31
+  Position: 32
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1188,7 +1189,7 @@ Aliases:
 - sourceProcessFileHashSha256__contains
 ParameterSets:
 - Name: (All)
-  Position: 32
+  Position: 33
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1211,7 +1212,7 @@ Aliases:
 - sourceProcessFilePath__contains
 ParameterSets:
 - Name: (All)
-  Position: 34
+  Position: 35
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1258,6 +1259,29 @@ Aliases:
 ParameterSets:
 - Name: (All)
   Position: 29
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -SourceProcessStorylineEquals
+
+Filter by exact source storyline.
+Example: "3F2504E0-4F89-41D3-9A0C-0305E82C3301".
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- sourceProcessStoryline__equals
+ParameterSets:
+- Name: (All)
+  Position: 30
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false

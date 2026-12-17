@@ -22,6 +22,7 @@ Create IOCs
 
 ```
 Set-SentinelOneThreatIntelligenceIocs [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

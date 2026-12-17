@@ -22,6 +22,7 @@ All Policies OS Count
 
 ```
 Get-SentinelOneUpgradePolicyAllPoliciesCount [-ScopeLevel] <string> [[-ScopeId] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

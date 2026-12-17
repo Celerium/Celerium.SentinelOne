@@ -22,7 +22,7 @@ Duplicate Policy
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceDuplicatePolicy [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

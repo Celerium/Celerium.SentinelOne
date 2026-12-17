@@ -22,6 +22,7 @@ Delete cloud funnel rule
 
 ```
 Remove-SentinelOneCloudFunnelOnboarding [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

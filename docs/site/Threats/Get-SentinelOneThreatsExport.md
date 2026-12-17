@@ -61,6 +61,7 @@ Get-SentinelOneThreatsExport [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
  [[-CloudLocationContains] <string[]>] [[-CloudNetworkContains] <string[]>]
  [[-AwsRoleContains] <string[]>] [[-AwsSubnetIdsContains] <string[]>]
  [[-AzureResourceGroupContains] <string[]>] [[-GcpServiceAccountContains] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -1078,7 +1079,7 @@ Included engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1103,7 +1104,7 @@ Excluded engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1149,7 +1150,7 @@ Included engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1174,7 +1175,7 @@ Excluded engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1893,10 +1894,10 @@ HelpMessage: ''
 ### -OsTypes
 
 Included OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]
@@ -1918,10 +1919,10 @@ HelpMessage: ''
 ### -OsTypesNin
 
 Excluded OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]

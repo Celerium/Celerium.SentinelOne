@@ -34,6 +34,7 @@ Get-SentinelOneExportUsers [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [[
  [[-ApiTokenExpiresAtGt] <string>] [[-ApiTokenExpiresAtGte] <string>]
  [[-ApiTokenExpiresAtBetween] <string>] [[-CreatedAtLt] <string>] [[-CreatedAtLte] <string>]
  [[-CreatedAtGt] <string>] [[-CreatedAtGte] <string>] [[-CreatedAtBetween] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

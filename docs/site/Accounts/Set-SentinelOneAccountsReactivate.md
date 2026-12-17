@@ -22,6 +22,7 @@ Reactivate Account
 
 ```
 Set-SentinelOneAccountsReactivate [-AccountId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

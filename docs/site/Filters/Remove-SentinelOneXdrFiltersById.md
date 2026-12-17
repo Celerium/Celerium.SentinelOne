@@ -22,6 +22,7 @@ Delete Filter
 
 ```
 Remove-SentinelOneXdrFiltersById [-FilterId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

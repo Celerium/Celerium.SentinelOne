@@ -22,7 +22,7 @@ Export Service Users
 
 ```
 Get-SentinelOneExportServiceUsers [[-SiteIds] <string[]>] [[-AccountIds] <string[]>]
- [[-Ids] <string[]>] [[-Query] <string>] [[-RoleIds] <string[]>] [-Raw]
+ [[-Ids] <string[]>] [[-Query] <string>] [[-RoleIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

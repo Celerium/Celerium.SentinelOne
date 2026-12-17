@@ -22,6 +22,7 @@ Update Alert Analyst Verdict
 
 ```
 Set-SentinelOneCloudDetectionAlertsAnalystVerdict [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

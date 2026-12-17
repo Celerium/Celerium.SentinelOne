@@ -21,7 +21,7 @@ Launch a query
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSdlQueries [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSdlQueries [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

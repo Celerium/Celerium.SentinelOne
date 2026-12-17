@@ -21,7 +21,7 @@ Return result of collection task
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRemoteOpsForensicsTaskResult [-TaskId] <string> [-Raw]
+Get-SentinelOneRemoteOpsForensicsTaskResult [-TaskId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Deletes MSSP partner key by client ID
 
 ```
 Remove-SentinelOneMobileIntegrationProvisioningPartnerKeyById [-ClientId] <string> [-Data <Object>]
- [-Raw] [-WhatIf] [-Confirm]
+ [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

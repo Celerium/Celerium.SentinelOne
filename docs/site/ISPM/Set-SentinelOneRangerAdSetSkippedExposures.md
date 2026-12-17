@@ -22,7 +22,7 @@ Set Skipped Exposures
 
 ```
 Set-SentinelOneRangerAdSetSkippedExposures [[-SiteIds] <string>] [[-AccountIds] <string>]
- [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

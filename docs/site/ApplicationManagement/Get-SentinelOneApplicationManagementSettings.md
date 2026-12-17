@@ -22,7 +22,7 @@ Get Application Management Settings
 
 ```
 Get-SentinelOneApplicationManagementSettings [[-SiteIds] <string[]>] [[-GroupIds] <string[]>]
- [[-AccountIds] <string[]>] [-Raw]
+ [[-AccountIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

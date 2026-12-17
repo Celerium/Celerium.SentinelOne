@@ -22,6 +22,7 @@ Create duplicate site
 
 ```
 Set-SentinelOneSitesDuplicateSite [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

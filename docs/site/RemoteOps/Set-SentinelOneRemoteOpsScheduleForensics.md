@@ -22,6 +22,7 @@ Schedule forensics for future run
 
 ```
 Set-SentinelOneRemoteOpsScheduleForensics [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

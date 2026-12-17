@@ -74,10 +74,10 @@ function Get-SentinelOneFirewallControlByFirewallRuleCategory {
         Return firewall rules with the filtered protocols.
 
     .PARAMETER OsTypes
-        Return firewall rules with the filtered os_type. Example: "linux".
+        Return firewall rules with the filtered os_type. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER Directions
         Return firewall rules with the filtered directions. Example: "any".
@@ -233,7 +233,7 @@ function Get-SentinelOneFirewallControlByFirewallRuleCategory {
         [string[]]$Protocols,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]

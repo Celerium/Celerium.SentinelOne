@@ -22,7 +22,7 @@ Get Configuration Fields
 
 ```
 Get-SentinelOneSingularityMarketplaceApplicationsCatalogConfig [-ApplicationCatalogId] <string>
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

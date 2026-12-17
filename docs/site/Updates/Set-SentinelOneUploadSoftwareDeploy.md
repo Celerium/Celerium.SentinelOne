@@ -21,7 +21,7 @@ Deploy System Package
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUploadSoftwareDeploy [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUploadSoftwareDeploy [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

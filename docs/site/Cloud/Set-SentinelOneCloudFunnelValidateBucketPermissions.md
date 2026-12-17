@@ -22,6 +22,7 @@ Validate Bucket
 
 ```
 Set-SentinelOneCloudFunnelValidateBucketPermissions [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

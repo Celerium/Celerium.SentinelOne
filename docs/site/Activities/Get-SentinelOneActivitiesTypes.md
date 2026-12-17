@@ -21,7 +21,7 @@ Get Activity Types
 ### __AllParameterSets
 
 ```
-Get-SentinelOneActivitiesTypes [-Raw]
+Get-SentinelOneActivitiesTypes [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

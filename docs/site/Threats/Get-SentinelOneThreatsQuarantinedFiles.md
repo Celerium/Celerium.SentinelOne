@@ -23,7 +23,7 @@ Get Quarantined Files
 ```
 Get-SentinelOneThreatsQuarantinedFiles [-ThreatId] <string> [-SiteIds <string[]>]
  [-AccountIds <string[]>] [-GroupIds <string[]>] [-Skip <long>] [-Limit <long>] [-Cursor <string>]
- [-CountOnly <bool>] [-SkipCount <bool>] [-AllResults] [-Raw]
+ [-CountOnly <bool>] [-SkipCount <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

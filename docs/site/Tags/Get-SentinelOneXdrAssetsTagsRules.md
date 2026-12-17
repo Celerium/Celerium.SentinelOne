@@ -27,7 +27,7 @@ Get-SentinelOneXdrAssetsTagsRules [[-CreatedByEmail] <string[]>] [[-TagIds] <str
  [[-Limit] <long>] [[-Description] <string[]>] [[-SkipCount] <bool>] [[-Skip] <long>]
  [[-NameNin] <string[]>] [[-GroupIds] <string[]>] [[-DescriptionNin] <string[]>]
  [[-UpdatedByEmail] <string[]>] [[-SiteIds] <string[]>] [[-Ids] <string[]>] [[-Cursor] <string>]
- [[-SortBy] <string>] [-AllResults] [-Raw]
+ [[-SortBy] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

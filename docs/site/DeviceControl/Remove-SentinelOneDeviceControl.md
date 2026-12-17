@@ -21,7 +21,7 @@ Delete Rules
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneDeviceControl [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneDeviceControl [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

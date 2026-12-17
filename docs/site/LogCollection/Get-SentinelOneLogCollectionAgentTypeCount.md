@@ -23,7 +23,7 @@ Get Agent type count
 ```
 Get-SentinelOneLogCollectionAgentTypeCount [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
  [[-GroupIds] <string[]>] [[-Tenant] <bool>] [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

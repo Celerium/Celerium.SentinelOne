@@ -21,7 +21,7 @@ Get Statuses
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDetectionLibraryStatuses [-Raw]
+Get-SentinelOneDetectionLibraryStatuses [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

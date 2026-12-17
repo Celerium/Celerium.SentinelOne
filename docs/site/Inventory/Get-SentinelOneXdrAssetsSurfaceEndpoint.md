@@ -90,7 +90,7 @@ Get-SentinelOneXdrAssetsSurfaceEndpoint [[-TagsKeyContains] <string[]>]
  [[-AgentDiskMetricsFreePercentageGte] <double>] [[-AgentAgentVersionContains] <string[]>]
  [[-Domain] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-OsFamilyNin] <string[]>] [[-InfectionStatusNin] <string[]>] [[-OsNameVersion] <string[]>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

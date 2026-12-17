@@ -22,6 +22,7 @@ Schedule remote script for future run
 
 ```
 Set-SentinelOneRemoteOpsScheduleRemoteScript [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

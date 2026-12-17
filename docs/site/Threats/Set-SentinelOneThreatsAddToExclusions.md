@@ -22,6 +22,7 @@ Add to Exclusions
 
 ```
 Set-SentinelOneThreatsAddToExclusions [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Fetch unified actions
 
 ```
 Set-SentinelOneIdentityAdserviceActionsFetch [-Data] <Object> [-ActionType] <string>
- [[-AccountIds] <string>] [[-SiteIds] <string>] [-Raw] [-WhatIf] [-Confirm]
+ [[-AccountIds] <string>] [[-SiteIds] <string>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

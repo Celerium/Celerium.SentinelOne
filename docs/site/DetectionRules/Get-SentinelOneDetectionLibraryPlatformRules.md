@@ -25,10 +25,10 @@ Get-SentinelOneDetectionLibraryPlatformRules [[-Skip] <long>] [[-Limit] <long>] 
  [[-CountOnly] <bool>] [[-SkipCount] <bool>] [[-PlatformRuleIds] <string[]>]
  [[-ExcludeIds] <string[]>] [[-ScopeId] <string>] [[-ScopeLevel] <string>]
  [[-Severities] <string[]>] [[-AttackSurfaces] <string[]>] [[-Sources] <string[]>]
- [[-Statuses] <string[]>] [[-MitreTactics] <string[]>] [[-S1qlContains] <string>]
- [[-DescriptionContains] <string>] [[-RuleNameSubstring] <string>] [[-Tags] <string[]>]
- [[-Categories] <string[]>] [[-HideQuery] <string>] [[-Labels] <string[]>]
- [[-ActiveResponse] <bool>] [-AllResults] [-Raw]
+ [[-Statuses] <string[]>] [[-StatusReasons] <string[]>] [[-MitreTactics] <string[]>]
+ [[-S1qlContains] <string>] [[-DescriptionContains] <string>] [[-RuleNameSubstring] <string>]
+ [[-Tags] <string[]>] [[-Categories] <string[]>] [[-HideQuery] <string>] [[-Labels] <string[]>]
+ [[-ActiveResponse] <bool>] [[-MdrCoverage] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -81,7 +81,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 21
+  Position: 22
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -150,7 +150,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 18
+  Position: 19
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -218,7 +218,7 @@ Aliases:
 - description__contains
 ParameterSets:
 - Name: (All)
-  Position: 15
+  Position: 16
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -265,7 +265,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 19
+  Position: 20
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -286,7 +286,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 20
+  Position: 21
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -320,6 +320,30 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -MdrCoverage
+
+To filter by MDR coverage labels associated with the rule.
+
+Allowed values:
+'noMdrCoverage', 'vigilanceMdr', 'singularityWayfinderMdr'
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 23
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -MitreTactics
 
 To filter by sources associated with the rule.
@@ -331,7 +355,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 13
+  Position: 14
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -395,7 +419,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 16
+  Position: 17
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -417,7 +441,7 @@ Aliases:
 - s1ql__contains
 ParameterSets:
 - Name: (All)
-  Position: 14
+  Position: 15
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -453,10 +477,10 @@ HelpMessage: ''
 ### -ScopeLevel
 
 To filter by scope, enter one or more scopes, separated by commas.
-Example: "group".
+Example: "site".
 
 Allowed values:
-'group', 'global', 'site', 'account'
+'site', 'account', 'group', 'global'
 
 ```yaml
 Type: System.String
@@ -590,6 +614,27 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -StatusReasons
+
+To filter by the rule status reason (matches rules whose status reason is any of the given values).
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 13
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -Tags
 
 To filter by tags associated with the rule.
@@ -601,7 +646,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 17
+  Position: 18
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false

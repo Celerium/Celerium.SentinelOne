@@ -79,7 +79,7 @@ Set-SentinelOneXdrAssetsSurfaceCloudAvailableActionsWithStatus [[-TagsKeyContain
  [[-K8sClusterIdContains] <string[]>] [[-CloudTagsKeyContains] <string[]>]
  [[-TagsKeyValueNin] <string[]>] [[-AllTagsKeyExists] <string[]>] [[-Domain] <string[]>]
  [[-OsFamilyNin] <string[]>] [[-ScanStatus] <string[]>] [[-OsNameVersion] <string[]>]
- [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

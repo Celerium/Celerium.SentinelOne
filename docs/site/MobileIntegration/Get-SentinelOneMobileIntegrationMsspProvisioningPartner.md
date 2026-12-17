@@ -22,7 +22,7 @@ Provision - Get MSSP partner with admin user
 
 ```
 Get-SentinelOneMobileIntegrationMsspProvisioningPartner [[-Tenant] <bool>] [[-GroupIds] <string[]>]
- [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [-Raw]
+ [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

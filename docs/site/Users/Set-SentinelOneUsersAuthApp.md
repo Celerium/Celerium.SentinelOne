@@ -21,7 +21,7 @@ Auth App
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersAuthApp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersAuthApp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

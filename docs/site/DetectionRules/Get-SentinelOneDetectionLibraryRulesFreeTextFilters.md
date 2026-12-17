@@ -21,7 +21,7 @@ Free-Text Filters
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDetectionLibraryRulesFreeTextFilters [-Raw]
+Get-SentinelOneDetectionLibraryRulesFreeTextFilters [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Delete Packages
 
 ```
 Remove-SentinelOneUpdateAgentPackages [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

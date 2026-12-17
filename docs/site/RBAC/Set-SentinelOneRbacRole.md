@@ -21,7 +21,7 @@ Create new role
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRbacRole [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRbacRole [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

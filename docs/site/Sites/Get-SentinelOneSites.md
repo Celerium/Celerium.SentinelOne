@@ -30,13 +30,13 @@ Get-SentinelOneSites [-Skip <long>] [-Limit <long>] [-Cursor <string>] [-CountOn
  [-Suite <string>] [-Features <string[]>] [-Sku <string>] [-Module <string>] [-AccountId <string>]
  [-AdminOnly <bool>] [-AvailableMoveSites <bool>] [-RegistrationToken <string>]
  [-AccountNameContains <string[]>] [-NameContains <string[]>] [-DescriptionContains <string[]>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-SentinelOneSites [-SiteId] <string> [-Raw]
+Get-SentinelOneSites [-SiteId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

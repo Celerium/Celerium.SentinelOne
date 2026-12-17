@@ -21,7 +21,7 @@ Free text filters
 ### __AllParameterSets
 
 ```
-Get-SentinelOneXdrAssetsFunctionFiltersFreeText [-Raw]
+Get-SentinelOneXdrAssetsFunctionFiltersFreeText [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

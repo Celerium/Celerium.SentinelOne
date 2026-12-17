@@ -26,14 +26,14 @@ Get-SentinelOneHyperAutomateWorkflowExecution [-TriggerTypes <string>] [-States 
  [-Limit <long>] [-Skip <long>] [-WorkflowNameContains <string>] [-Integrations <string>]
  [-WorkflowId <string>] [-IsSnippet <bool>] [-Tags <string>] [-SortBy <string>]
  [-SortOrder <string>] [-Cursor <string>] [-GroupIds <string>] [-SiteIds <string>]
- [-AccountIds <string>] [-Cicdschema <string>] [-AllResults] [-Raw]
+ [-AccountIds <string>] [-Cicdschema <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Get-SentinelOneHyperAutomateWorkflowExecution [-WorkflowExecutionId] <string> [-GroupIds <string>]
- [-SiteIds <string>] [-AccountIds <string>] [-Cicdschema <string>] [-Raw]
+ [-SiteIds <string>] [-AccountIds <string>] [-Cicdschema <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

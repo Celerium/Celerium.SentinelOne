@@ -22,7 +22,7 @@ Get inventory counts for menu items
 
 ```
 Get-SentinelOneXdrAssetsAssetCounts [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [-Raw]
+ [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

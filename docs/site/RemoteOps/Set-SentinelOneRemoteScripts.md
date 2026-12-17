@@ -21,7 +21,7 @@ Upload New Script
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRemoteScripts [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRemoteScripts [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Update role
 
 ```
 Set-SentinelOneRbacRoleById [-RoleId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

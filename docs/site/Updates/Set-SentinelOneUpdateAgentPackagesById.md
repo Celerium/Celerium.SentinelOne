@@ -22,7 +22,7 @@ Update package
 
 ```
 Set-SentinelOneUpdateAgentPackagesById [-PackageId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

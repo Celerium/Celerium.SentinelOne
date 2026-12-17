@@ -22,6 +22,7 @@ Update Threat Incident
 
 ```
 Set-SentinelOneCloudDetectionAlertsIncident [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

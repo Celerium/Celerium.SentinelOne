@@ -21,7 +21,7 @@ Get Exclusion Import Validation Report
 ### __AllParameterSets
 
 ```
-Get-SentinelOneExclusionsReportById [-ReportId] <string> [-Raw]
+Get-SentinelOneExclusionsReportById [-ReportId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

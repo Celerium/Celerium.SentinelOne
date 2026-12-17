@@ -22,6 +22,7 @@ Delete multiple scheduled tasks by ID
 
 ```
 Remove-SentinelOneRemoteOpsScheduledTasks [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

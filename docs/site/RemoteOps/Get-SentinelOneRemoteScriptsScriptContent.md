@@ -21,7 +21,7 @@ Get script content
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRemoteScriptsScriptContent [[-ScriptId] <string>] [-Raw]
+Get-SentinelOneRemoteScriptsScriptContent [[-ScriptId] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

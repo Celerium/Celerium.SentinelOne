@@ -21,7 +21,7 @@ Expire Site
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSitesExpireNow [-SiteId] <string> [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSitesExpireNow [-SiteId] <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

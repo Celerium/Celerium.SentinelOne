@@ -22,7 +22,7 @@ Delete a VCS and CICD scanner policy
 
 ```
 Remove-SentinelOneCnappVcsScannerPolicyByPolicyId [-PolicyId] <string> -ScopeType <string>
- -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm]
+ -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

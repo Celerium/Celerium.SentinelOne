@@ -21,7 +21,7 @@ title: Get-SentinelOneDvQueryStatus
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDvQueryStatus [-QueryId] <string> [-Raw]
+Get-SentinelOneDvQueryStatus [-QueryId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

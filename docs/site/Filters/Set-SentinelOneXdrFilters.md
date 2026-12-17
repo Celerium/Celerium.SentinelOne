@@ -21,7 +21,7 @@ Save Filter
 ### __AllParameterSets
 
 ```
-Set-SentinelOneXdrFilters [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneXdrFilters [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

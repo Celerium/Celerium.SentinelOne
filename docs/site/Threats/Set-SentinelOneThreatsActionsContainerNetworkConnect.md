@@ -22,6 +22,7 @@ Reconnect Container
 
 ```
 Set-SentinelOneThreatsActionsContainerNetworkConnect [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

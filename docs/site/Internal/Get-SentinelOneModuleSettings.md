@@ -22,7 +22,7 @@ Gets the saved SentinelOne configuration settings
 
 ```
 Get-SentinelOneModuleSettings [[-SentinelOneConfigPath] <string>]
- [[-SentinelOneConfigFile] <string>] [-OpenConfigFile]
+ [[-SentinelOneConfigFile] <string>] [-OpenConfigFile] [<CommonParameters>]
 ```
 
 ## ALIASES

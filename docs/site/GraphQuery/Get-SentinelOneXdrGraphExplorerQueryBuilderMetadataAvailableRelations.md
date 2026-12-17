@@ -22,7 +22,7 @@ Get the available relations
 
 ```
 Get-SentinelOneXdrGraphExplorerQueryBuilderMetadataAvailableRelations [[-AccountIds] <string[]>]
- [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [-Raw]
+ [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

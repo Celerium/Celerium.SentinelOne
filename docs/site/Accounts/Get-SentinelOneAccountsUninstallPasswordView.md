@@ -21,7 +21,7 @@ Get Uninstall Password
 ### __AllParameterSets
 
 ```
-Get-SentinelOneAccountsUninstallPasswordView [-AccountId] <string> [-Raw]
+Get-SentinelOneAccountsUninstallPasswordView [-AccountId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

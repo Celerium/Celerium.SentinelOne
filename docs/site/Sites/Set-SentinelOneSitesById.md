@@ -22,6 +22,7 @@ Update Site
 
 ```
 Set-SentinelOneSitesById [-SiteId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

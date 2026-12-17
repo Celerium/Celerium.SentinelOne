@@ -21,7 +21,7 @@ Create Cred Group
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRangerCredGroups [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRangerCredGroups [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

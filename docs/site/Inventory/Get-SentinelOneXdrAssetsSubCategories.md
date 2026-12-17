@@ -22,7 +22,7 @@ Counts per subcategory for categories
 
 ```
 Get-SentinelOneXdrAssetsSubCategories [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [-Raw]
+ [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

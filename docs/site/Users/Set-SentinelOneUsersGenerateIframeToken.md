@@ -22,6 +22,7 @@ Generate iFrame Token
 
 ```
 Set-SentinelOneUsersGenerateIframeToken [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

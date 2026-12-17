@@ -24,6 +24,7 @@ Get Query Builder metadata For Requested Resource Types
 Get-SentinelOneXdrGraphExplorerQueryBuilderMetadataAvailableOptionsV2 [[-Ids] <string[]>]
  [[-GroupIds] <string[]>] [[-AccountIds] <string[]>] [[-Version] <string>]
  [[-SubCategoriesIds] <string[]>] [[-CategoryIds] <string[]>] [[-SiteIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

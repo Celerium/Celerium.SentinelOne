@@ -22,7 +22,7 @@ Delete Policies
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceDeletePolicy [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

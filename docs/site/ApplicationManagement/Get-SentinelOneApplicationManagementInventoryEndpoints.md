@@ -29,7 +29,7 @@ Get-SentinelOneApplicationManagementInventoryEndpoints [-ApplicationName] <strin
  [[-SkipCount] <bool>] [[-DetectionDateBetween] <string>] [[-DetectionDateLte] <datetime>]
  [[-CountOnly] <bool>] [[-Versions] <string[]>] [[-EndpointNameContains] <string[]>]
  [[-OsArchitectures] <string[]>] [[-GroupIds] <string[]>] [[-OsTypes] <string[]>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

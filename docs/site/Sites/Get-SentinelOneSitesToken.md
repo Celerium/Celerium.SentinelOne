@@ -21,7 +21,7 @@ Get Site registration token by ID
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSitesToken [-SiteId] <string> [-Raw]
+Get-SentinelOneSitesToken [-SiteId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

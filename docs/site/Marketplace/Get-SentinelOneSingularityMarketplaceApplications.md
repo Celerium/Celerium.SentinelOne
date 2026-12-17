@@ -25,7 +25,7 @@ Get-SentinelOneSingularityMarketplaceApplications [[-ApplicationCatalogId] <stri
  [[-Id] <string>] [[-NameContains] <string>] [[-CreatorContains] <string>] [[-Query] <string>]
  [[-AccountIds] <string>] [[-SiteIds] <string>] [[-Cursor] <string>] [[-Limit] <string>]
  [[-CountOnly] <string>] [[-DisablePagination] <string>] [[-SortBy] <string>]
- [[-SortOrder] <string>] [-AllResults] [-Raw]
+ [[-SortOrder] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

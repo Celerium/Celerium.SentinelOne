@@ -22,6 +22,7 @@ Prompt reset password
 
 ```
 Set-SentinelOneUsersLoginSendResetPasswordEmail [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -54,10 +54,10 @@ function Get-SentinelOneCloudDetectionAlerts {
         A list of Alert IDs. Example: "225494730938493804,225494730938493915".
 
     .PARAMETER Scopes
-        Filter results by scope. Example: "group".
+        Filter results by scope. Example: "site".
 
         Allowed values:
-        'group', 'global', 'site', 'account'
+        'site', 'account', 'group', 'global'
 
     .PARAMETER CreatedAtLt
         Created at lesser than. Example: "2018-02-27T04:49:26.257525Z".
@@ -115,6 +115,9 @@ function Get-SentinelOneCloudDetectionAlerts {
 
     .PARAMETER SourceProcessStorylineContains
         Free-text filter by source storyline. Example: "rule1".
+
+    .PARAMETER SourceProcessStorylineEquals
+        Filter by exact source storyline. Example: "3F2504E0-4F89-41D3-9A0C-0305E82C3301".
 
     .PARAMETER SourceProcessCommandlineContains
         Free-text filter by source commandline. Example: "rule1".
@@ -180,7 +183,7 @@ function Get-SentinelOneCloudDetectionAlerts {
         Included OS types
 
         Allowed values:
-        'macos', 'windows_legacy', 'windows', 'linux'
+        'linux', 'windows', 'macos', 'windows_legacy'
 
     .PARAMETER DisablePagination
         If true, all rules for requested scope will be returned
@@ -260,7 +263,7 @@ function Get-SentinelOneCloudDetectionAlerts {
         [string[]]$Ids,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('group', 'global', 'site', 'account')]
+        [ValidateSet('site', 'account', 'group', 'global')]
         [string[]]$Scopes,
 
         [Parameter(Mandatory = $false)]
@@ -330,6 +333,10 @@ function Get-SentinelOneCloudDetectionAlerts {
         [Parameter(Mandatory = $false)]
         [Alias('sourceProcessStoryline__contains')]
         [string[]]$SourceProcessStorylineContains,
+
+        [Parameter(Mandatory = $false)]
+        [Alias('sourceProcessStoryline__equals')]
+        [string]$SourceProcessStorylineEquals,
 
         [Parameter(Mandatory = $false)]
         [Alias('sourceProcessCommandline__contains')]
@@ -406,7 +413,7 @@ function Get-SentinelOneCloudDetectionAlerts {
         [string[]]$MachineType,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('macos', 'windows_legacy', 'windows', 'linux')]
+        [ValidateSet('linux', 'windows', 'macos', 'windows_legacy')]
         [string[]]$OsType,
 
         [Parameter(Mandatory = $false)]
@@ -431,7 +438,7 @@ function Get-SentinelOneCloudDetectionAlerts {
         Write-Verbose "[ $FunctionName ] - Running the [ $($PSCmdlet.ParameterSetName) ] parameterSet"
 
         $ResourceUri = "/web/api/v2.1/cloud-detection/alerts"
-        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters -NameMap @{ 'CreatedAtLt' = 'createdAt__lt'; 'CreatedAtGt' = 'createdAt__gt'; 'CreatedAtLte' = 'createdAt__lte'; 'CreatedAtGte' = 'createdAt__gte'; 'ReportedAtLt' = 'reportedAt__lt'; 'ReportedAtGt' = 'reportedAt__gt'; 'ReportedAtLte' = 'reportedAt__lte'; 'ReportedAtGte' = 'reportedAt__gte'; 'OrigAgentOsRevisionContains' = 'origAgentOsRevision__contains'; 'OrigAgentVersionContains' = 'origAgentVersion__contains'; 'OrigAgentUuidContains' = 'origAgentUuid__contains'; 'OrigAgentNameContains' = 'origAgentName__contains'; 'SourceProcessNameContains' = 'sourceProcessName__contains'; 'RuleNameContains' = 'ruleName__contains'; 'SourceProcessStorylineContains' = 'sourceProcessStoryline__contains'; 'SourceProcessCommandlineContains' = 'sourceProcessCommandline__contains'; 'SourceProcessFileHashSha1Contains' = 'sourceProcessFileHashSha1__contains'; 'SourceProcessFileHashSha256Contains' = 'sourceProcessFileHashSha256__contains'; 'SourceProcessFileHashMd5Contains' = 'sourceProcessFileHashMd5__contains'; 'SourceProcessFilePathContains' = 'sourceProcessFilePath__contains'; 'K8sClusterContains' = 'k8sCluster__contains'; 'K8sNodeContains' = 'k8sNode__contains'; 'K8sNamespaceNameContains' = 'k8sNamespaceName__contains'; 'K8sNamespaceLabelsContains' = 'k8sNamespaceLabels__contains'; 'K8sControllerNameContains' = 'k8sControllerName__contains'; 'K8sControllerLabelsContains' = 'k8sControllerLabels__contains'; 'K8sPodContains' = 'k8sPod__contains'; 'K8sPodLabelsContains' = 'k8sPodLabels__contains'; 'ContainerNameContains' = 'containerName__contains'; 'ContainerImageNameContains' = 'containerImageName__contains'; 'ContainerLabelsContains' = 'containerLabels__contains' }
+        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters -NameMap @{ 'CreatedAtLt' = 'createdAt__lt'; 'CreatedAtGt' = 'createdAt__gt'; 'CreatedAtLte' = 'createdAt__lte'; 'CreatedAtGte' = 'createdAt__gte'; 'ReportedAtLt' = 'reportedAt__lt'; 'ReportedAtGt' = 'reportedAt__gt'; 'ReportedAtLte' = 'reportedAt__lte'; 'ReportedAtGte' = 'reportedAt__gte'; 'OrigAgentOsRevisionContains' = 'origAgentOsRevision__contains'; 'OrigAgentVersionContains' = 'origAgentVersion__contains'; 'OrigAgentUuidContains' = 'origAgentUuid__contains'; 'OrigAgentNameContains' = 'origAgentName__contains'; 'SourceProcessNameContains' = 'sourceProcessName__contains'; 'RuleNameContains' = 'ruleName__contains'; 'SourceProcessStorylineContains' = 'sourceProcessStoryline__contains'; 'SourceProcessStorylineEquals' = 'sourceProcessStoryline__equals'; 'SourceProcessCommandlineContains' = 'sourceProcessCommandline__contains'; 'SourceProcessFileHashSha1Contains' = 'sourceProcessFileHashSha1__contains'; 'SourceProcessFileHashSha256Contains' = 'sourceProcessFileHashSha256__contains'; 'SourceProcessFileHashMd5Contains' = 'sourceProcessFileHashMd5__contains'; 'SourceProcessFilePathContains' = 'sourceProcessFilePath__contains'; 'K8sClusterContains' = 'k8sCluster__contains'; 'K8sNodeContains' = 'k8sNode__contains'; 'K8sNamespaceNameContains' = 'k8sNamespaceName__contains'; 'K8sNamespaceLabelsContains' = 'k8sNamespaceLabels__contains'; 'K8sControllerNameContains' = 'k8sControllerName__contains'; 'K8sControllerLabelsContains' = 'k8sControllerLabels__contains'; 'K8sPodContains' = 'k8sPod__contains'; 'K8sPodLabelsContains' = 'k8sPodLabels__contains'; 'ContainerNameContains' = 'containerName__contains'; 'ContainerImageNameContains' = 'containerImageName__contains'; 'ContainerLabelsContains' = 'containerLabels__contains' }
         if ($AllResults -and -not $PSBoundParameters.ContainsKey('Limit')) { $UriParameters['limit'] = 1000 }
 
         $InvokeParams = @{

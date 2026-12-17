@@ -36,7 +36,7 @@ Get-SentinelOneLogCollectionRulesExport [[-AccountIds] <string[]>] [[-SiteIds] <
  [[-LogPrefixContains] <string[]>] [[-CollectionPathOrChannel] <string>]
  [[-CollectionPathsOrChannel] <string[]>] [[-CollectionPathOrChannelContains] <string[]>]
  [[-EventIds] <string[]>] [[-EventIdsContains] <string[]>] [[-WelExcludedIdsContains] <string[]>]
- [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>] [-Raw]
+ [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

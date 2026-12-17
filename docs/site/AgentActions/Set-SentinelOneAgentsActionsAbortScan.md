@@ -22,6 +22,7 @@ Abort Scan
 
 ```
 Set-SentinelOneAgentsActionsAbortScan [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

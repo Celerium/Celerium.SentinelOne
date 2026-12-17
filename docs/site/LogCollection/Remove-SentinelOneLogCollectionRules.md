@@ -22,6 +22,7 @@ Delete log collection rules
 
 ```
 Remove-SentinelOneLogCollectionRules [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

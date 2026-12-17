@@ -21,7 +21,7 @@ System Environment
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSystemEnv [-Raw]
+Get-SentinelOneSystemEnv [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

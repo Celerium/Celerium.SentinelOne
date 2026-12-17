@@ -50,7 +50,7 @@ Get-SentinelOneXdrAssetsApplicationIntegration [[-TagsKeyContains] <string[]>]
  [[-Limit] <long>] [[-IdContains] <string[]>] [[-CloudProviderAccountNameContains] <string[]>]
  [[-AssetStatus] <string[]>] [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AllTagsKeyExists] <string[]>] [[-Cursor] <string>] [[-InfectionStatusNin] <string[]>]
- [[-CloudProviderProjectIdContains] <string[]>] [-AllResults] [-Raw]
+ [[-CloudProviderProjectIdContains] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Create Exclusion
 ### __AllParameterSets
 
 ```
-Set-SentinelOneExclusionsPost [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneExclusionsPost [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

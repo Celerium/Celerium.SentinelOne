@@ -22,7 +22,7 @@ Update Cred Group Details
 
 ```
 Set-SentinelOneRangerCredGroupsDetailsById [-DetailId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

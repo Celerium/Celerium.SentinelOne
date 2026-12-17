@@ -22,7 +22,7 @@ Update Policy
 
 ```
 Set-SentinelOneUpgradePolicyPolicyByPolicyidPut [-Policyid] <string> -Data <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

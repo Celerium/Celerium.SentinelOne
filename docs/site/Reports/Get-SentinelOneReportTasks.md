@@ -26,7 +26,7 @@ Get-SentinelOneReportTasks [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <string
  [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [[-Id] <string>] [[-CreatedAtLte] <string>]
  [[-CreatedAtGte] <string>] [[-Name] <string>] [[-Scope] <string>] [[-Frequency] <string>]
  [[-Day] <string>] [[-CreatorId] <string>] [[-CreatorName] <string>] [[-Query] <string>]
- [[-ScheduleType] <string>] [[-Ids] <string[]>] [-AllResults] [-Raw]
+ [[-ScheduleType] <string>] [[-Ids] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

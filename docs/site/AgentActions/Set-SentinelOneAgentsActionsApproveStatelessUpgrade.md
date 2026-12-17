@@ -22,6 +22,7 @@ Approve Stateless Upgrades
 
 ```
 Set-SentinelOneAgentsActionsApproveStatelessUpgrade [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Update Network Discovery Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRangerSettings [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRangerSettings [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

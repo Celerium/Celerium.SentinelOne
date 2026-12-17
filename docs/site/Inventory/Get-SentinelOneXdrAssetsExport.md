@@ -55,7 +55,7 @@ Get-SentinelOneXdrAssetsExport [-ExportFormat] <string> [[-TagsKeyContains] <str
  [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AgentAgentVersion] <string[]>] [[-AllTagsKeyExists] <string[]>] [[-Cursor] <string>]
  [[-InfectionStatusNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

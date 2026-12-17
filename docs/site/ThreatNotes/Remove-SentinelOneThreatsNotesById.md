@@ -22,7 +22,7 @@ Delete Threat Note
 
 ```
 Remove-SentinelOneThreatsNotesById [-ThreatId] <string> [-NoteId] <string> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

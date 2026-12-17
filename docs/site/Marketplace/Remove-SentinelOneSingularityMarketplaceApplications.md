@@ -22,6 +22,7 @@ Delete Application
 
 ```
 Remove-SentinelOneSingularityMarketplaceApplications [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Get onboarding status
 
 ```
 Get-SentinelOneIdentityAdserviceOnboardingStatus [[-AccountIds] <string>] [[-SiteIds] <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

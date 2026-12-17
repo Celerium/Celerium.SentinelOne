@@ -22,7 +22,7 @@ Edit local upgrade/downgrade Site authorization
 
 ```
 Set-SentinelOneSitesLocalAuthorization [-SiteId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

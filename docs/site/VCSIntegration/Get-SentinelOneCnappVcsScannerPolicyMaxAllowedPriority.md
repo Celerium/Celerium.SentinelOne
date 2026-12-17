@@ -22,7 +22,7 @@ Get max allowed priority
 
 ```
 Get-SentinelOneCnappVcsScannerPolicyMaxAllowedPriority [-ScopeType] <string> [-ScopeIds] <string>
- [-TargetScopeType] <string> [-TargetScopeId] <string> [-Raw]
+ [-TargetScopeType] <string> [-TargetScopeId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

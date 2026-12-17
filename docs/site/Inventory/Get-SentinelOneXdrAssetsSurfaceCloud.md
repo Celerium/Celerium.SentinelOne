@@ -83,7 +83,7 @@ Get-SentinelOneXdrAssetsSurfaceCloud [[-TagsKeyContains] <string[]>]
  [[-K8sClusterIdContains] <string[]>] [[-CloudTagsKeyContains] <string[]>]
  [[-TagsKeyValueNin] <string[]>] [[-AllTagsKeyExists] <string[]>] [[-Domain] <string[]>]
  [[-OsFamilyNin] <string[]>] [[-ScanStatus] <string[]>] [[-OsNameVersion] <string[]>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

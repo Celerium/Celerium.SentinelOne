@@ -61,7 +61,7 @@ Get-SentinelOneXdrAssetsStorageFiltersCount [[-TagsKeyContains] <string[]>]
  [[-AssetStatus] <string[]>] [[-VersioningEnabled] <bool[]>] [[-CloudTagsKeyContains] <string[]>]
  [[-TagsKeyValueNin] <string[]>] [[-AllTagsKeyExists] <string[]>]
  [[-DataClassificationStatusNin] <string[]>] [[-ScanStatus] <string[]>]
- [[-CloudProviderProjectIdContains] <string[]>] [-Raw]
+ [[-CloudProviderProjectIdContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Start Remote Profiling
 
 ```
 Set-SentinelOneAgentsActionsStartProfiling [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

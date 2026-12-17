@@ -21,7 +21,7 @@ title: Set-SentinelOneFiltersDv
 ### __AllParameterSets
 
 ```
-Set-SentinelOneFiltersDv [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneFiltersDv [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

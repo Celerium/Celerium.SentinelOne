@@ -21,7 +21,7 @@ Sets the base URI for the SentinelOne API connection
 ### CustomUri (Default)
 
 ```
-Add-SentinelOneBaseURI [-BaseURI] <string>
+Add-SentinelOneBaseURI [-BaseURI] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Add cred details
 
 ```
 Set-SentinelOneRangerCredGroupsDetails [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

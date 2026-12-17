@@ -27,7 +27,7 @@ Get-SentinelOneHyperAutomateWorkflows [[-Integrations] <string>] [[-TriggerTypes
  [[-ActionNameContains] <string>] [[-NameEq] <string>] [[-Tags] <string>] [[-SortBy] <string>]
  [[-SortOrder] <string>] [[-Cursor] <string>] [[-Oversight] <bool>] [[-WorkflowIds] <string>]
  [[-GroupIds] <string>] [[-SiteIds] <string>] [[-AccountIds] <string>] [[-Cicdschema] <string>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

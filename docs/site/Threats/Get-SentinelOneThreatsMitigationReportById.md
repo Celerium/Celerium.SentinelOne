@@ -21,7 +21,7 @@ Export Mitigation Report
 ### __AllParameterSets
 
 ```
-Get-SentinelOneThreatsMitigationReportById [-ReportId] <string> [-Raw]
+Get-SentinelOneThreatsMitigationReportById [-ReportId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -23,7 +23,7 @@ Trigger a workflow that uses a manual trigger or a scheduled trigger
 ```
 Set-SentinelOneHyperAutomateWorkflowExecutionManualById [-WorkflowId] <string> [-VersionId] <string>
  -Data <Object> [-GroupIds <string>] [-SiteIds <string>] [-AccountIds <string>]
- [-Cicdschema <string>] [-Raw] [-WhatIf] [-Confirm]
+ [-Cicdschema <string>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

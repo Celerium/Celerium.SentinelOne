@@ -22,7 +22,7 @@ Export Agent Logs
 
 ```
 Get-SentinelOneAgentsUploadsById [-AgentId] <string> [-ActivityId] <string> [-OutFile <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

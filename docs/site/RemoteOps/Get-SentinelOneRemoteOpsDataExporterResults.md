@@ -22,7 +22,7 @@ Get results sent to data exporter
 
 ```
 Get-SentinelOneRemoteOpsDataExporterResults [-AgentId] <string> [[-TaskId] <string>]
- [[-MaliciousGroupId] <string>] [-Raw]
+ [[-MaliciousGroupId] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

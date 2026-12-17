@@ -42,6 +42,7 @@ Get-SentinelOneRangerGateways [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <str
  [[-NetworkNameContains] <string[]>] [[-ExternalIpContains] <string[]>] [[-IpContains] <string[]>]
  [[-ManufacturerContains] <string[]>] [[-MacAddressContains] <string[]>]
  [[-TcpPortsContains] <long[]>] [[-UdpPortsContains] <long[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

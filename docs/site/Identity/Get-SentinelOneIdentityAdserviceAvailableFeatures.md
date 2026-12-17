@@ -22,7 +22,7 @@ Get available features
 
 ```
 Get-SentinelOneIdentityAdserviceAvailableFeatures [[-AccountIds] <string>] [[-SiteIds] <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

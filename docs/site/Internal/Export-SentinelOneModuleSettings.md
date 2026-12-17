@@ -22,7 +22,7 @@ Exports the SentinelOne BaseURI, API, & JSON configuration information to file
 
 ```
 Export-SentinelOneModuleSettings [[-SentinelOneConfigPath] <string>]
- [[-SentinelOneConfigFile] <string>]
+ [[-SentinelOneConfigFile] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

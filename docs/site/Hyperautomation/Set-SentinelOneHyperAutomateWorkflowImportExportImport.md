@@ -23,6 +23,7 @@ Import workflow
 ```
 Set-SentinelOneHyperAutomateWorkflowImportExportImport [-Data] <Object> [[-GroupIds] <string>]
  [[-SiteIds] <string>] [[-AccountIds] <string>] [[-Cicdschema] <string>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

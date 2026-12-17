@@ -22,7 +22,7 @@ Get Graph Query Builder Initial Metadata
 
 ```
 Get-SentinelOneXdrAssetsQueryBuilderMetadata [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [-Raw]
+ [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

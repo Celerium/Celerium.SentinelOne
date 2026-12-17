@@ -23,7 +23,7 @@ Get Protocols
 ```
 Get-SentinelOneFirewallControlProtocols [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <string>]
  [[-CountOnly] <bool>] [[-SkipCount] <bool>] [[-SortBy] <string>] [[-SortOrder] <string>]
- [[-Query] <string>] [[-DisablePagination] <bool>] [-AllResults] [-Raw]
+ [[-Query] <string>] [[-DisablePagination] <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

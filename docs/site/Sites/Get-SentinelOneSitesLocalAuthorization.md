@@ -21,7 +21,7 @@ Get local upgrade/downgrade Site authorization
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSitesLocalAuthorization [-SiteId] <string> [-Raw]
+Get-SentinelOneSitesLocalAuthorization [-SiteId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Enable/Disable Rules
 
 ```
 Set-SentinelOneFirewallControlEnable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

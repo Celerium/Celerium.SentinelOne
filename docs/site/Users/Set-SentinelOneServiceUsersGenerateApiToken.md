@@ -22,7 +22,7 @@ Generate API Token for Service User
 
 ```
 Set-SentinelOneServiceUsersGenerateApiToken [-ServiceUserId] <string> [-Data <Object>] [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

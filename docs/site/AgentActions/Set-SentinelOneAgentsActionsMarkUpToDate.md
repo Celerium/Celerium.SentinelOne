@@ -22,6 +22,7 @@ Mark as up-to-date
 
 ```
 Set-SentinelOneAgentsActionsMarkUpToDate [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

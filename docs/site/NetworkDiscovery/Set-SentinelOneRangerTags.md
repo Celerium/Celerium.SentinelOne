@@ -21,7 +21,7 @@ Change Device Tags
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRangerTags [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRangerTags [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

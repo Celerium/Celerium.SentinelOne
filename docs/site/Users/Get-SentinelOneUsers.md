@@ -35,12 +35,13 @@ Get-SentinelOneUsers [-Skip <long>] [-Limit <long>] [-Cursor <string>] [-CountOn
  [-ApiTokenExpiresAtGt <string>] [-ApiTokenExpiresAtGte <string>]
  [-ApiTokenExpiresAtBetween <string>] [-CreatedAtLt <string>] [-CreatedAtLte <string>]
  [-CreatedAtGt <string>] [-CreatedAtGte <string>] [-CreatedAtBetween <string>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-SentinelOneUsers [-UserId] <string> [-Raw]
+Get-SentinelOneUsers [-UserId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

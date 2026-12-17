@@ -50,6 +50,7 @@ Set-SentinelOneXdrAssetsGovernanceAction [[-TagsKeyContains] <string[]>]
  [[-SubCategoryNin] <string[]>] [[-IdIn] <string[]>] [[-InfectionStatus] <string[]>]
  [[-ActiveCoverage] <string[]>] [[-CountsFor] <string[]>] [[-CloudTagsKeyValueContains] <string[]>]
  [[-CloudProviderProjectIdContains] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

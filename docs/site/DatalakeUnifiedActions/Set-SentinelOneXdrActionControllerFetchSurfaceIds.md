@@ -22,7 +22,7 @@ Fetch surface ids in case of select all with filters
 
 ```
 Set-SentinelOneXdrActionControllerFetchSurfaceIds [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-GroupIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

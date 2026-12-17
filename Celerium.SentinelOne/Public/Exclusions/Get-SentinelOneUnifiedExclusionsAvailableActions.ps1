@@ -34,7 +34,7 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         The column to sort the results by. Example: "id".
 
         Allowed values:
-        'id', 'createdAt', 'updatedAt', 'source', 'description', 'osType', 'scope', 'userName', 'creatorName', 'scopePath', 'notRecommended', 'interactionLevel', 'childProcess', 'reason', 'user', 'threatType', 'engines', 'exclusionName', 'modeType', 'inAppInventory', 'lastHit', 'hits30d', 'hits90d', 'hitsAllTime'
+        'id', 'createdAt', 'updatedAt', 'source', 'description', 'osType', 'scope', 'userName', 'creatorName', 'scopePath', 'notRecommended', 'interactionLevel', 'childProcess', 'reason', 'user', 'threatType', 'engines', 'exclusionName', 'modeType', 'inAppInventory', 'lastHit', 'hits30d', 'hits90d', 'hitsAllTime', 'hygieneFindings'
 
     .PARAMETER SortOrder
         Sort direction. Example: "asc".
@@ -94,10 +94,10 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         Date range for update time (format: <from_timestamp>-<to_timestamp>, inclusive). Example: "1514978890136-1514978650130".
 
     .PARAMETER OsTypes
-        List of OS types to filter by. Example: "linux".
+        List of OS types to filter by. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER Source
         List sources to filter by. Example: "user".
@@ -109,10 +109,10 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         List of user IDs to filter by. Example: "225494730938493804,225494730938493915".
 
     .PARAMETER ModeType
-        List of Exclusion Type to filter by: suppression, agent_interoperability, or binary_vault . Example: "all".
+        List of Exclusion Type to filter by: suppression, agent_interoperability, or binary_vault. Include "N/A" to also match exclusions this field doesn't apply to. Example: "all".
 
         Allowed values:
-        'all', 'suppression', 'agent_interoperability', 'binary_vault', 'endpoint'
+        'all', 'suppression', 'agent_interoperability', 'binary_vault', 'endpoint', 'N/A'
 
     .PARAMETER MenuType
         Page-scope (left-menu) exclusion grouping, e.g. 'endpoint' (which covers suppression + agent_interoperability). Combined with modeType (the in-table filter) by intersection. Sending modeType alone keeps the previous behaviour. Example: "all".
@@ -133,10 +133,10 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         'Not allowed', 'Not recommended', 'Duplication', 'NONE'
 
     .PARAMETER PathExclusionTypes
-        List of excluded paths in an exclusion to filter by. Applies only to EDR exclusions of type path. Example: "file".
+        List of excluded paths in an exclusion to filter by. Applies only to EDR exclusions of type path. Include "N/A" to also match exclusions this field doesn't apply to. Example: "file".
 
         Allowed values:
-        'file', 'folder', 'subfolders'
+        'file', 'folder', 'subfolders', 'N/A'
 
     .PARAMETER ThreatType
         List of threat types to filter by. Example: "EDR".
@@ -145,16 +145,16 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         'EDR', 'IDR'
 
     .PARAMETER Engines
-        List of engines to filter by. Example: "suppress".
+        List of engines to filter by. Include "N/A" to also match exclusions this field doesn't apply to. Example: "suppress".
 
         Allowed values:
-        'suppress', 'suppress_dfi_only', 'suppress_dynamic_only', 'suppress_app_control', 'suppress_drift_detection', 'ad_secure_ep'
+        'suppress', 'suppress_dfi_only', 'suppress_dynamic_only', 'suppress_app_control', 'suppress_drift_detection', 'ad_secure_ep', 'N/A'
 
     .PARAMETER InteractionLevel
-        List of interaction levels to filter by. Example: "disable_all_monitors".
+        List of interaction levels to filter by. Include "N/A" to also match exclusions this field doesn't apply to. Example: "disable_all_monitors".
 
         Allowed values:
-        'disable_all_monitors', 'disable_in_process_monitor', 'identity_only'
+        'disable_all_monitors', 'disable_in_process_monitor', 'identity_only', 'N/A'
 
     .PARAMETER IncludeParents
         Return filters from parent scope levels (Default: false).
@@ -172,7 +172,13 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         'white_hash', 'path', 'certificate', 'file_type', 'browser', 'commandline', 'container_native', 'user', 'host', 'process'
 
     .PARAMETER ChildProcess
-        Indicates if the exclusion applies to child processes or not. You can filter by this.
+        Indicates if the exclusion applies to child processes or not. You can filter by this. Include "N/A" to also match exclusions this field doesn't apply to.
+
+    .PARAMETER ChildProcessIn
+        List of child-process values to filter by, e.g. True,False,N/A. Prefer this over the singular childProcess param when N/A must be included. Example: "True".
+
+        Allowed values:
+        'True', 'False', 'N/A'
 
     .PARAMETER InAppInventory
         Indicates if the exclusion is related to an application found in the scope's Application Inventory or not. You can filter by this.
@@ -261,6 +267,12 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
     .PARAMETER HitsAllTimeBetween
         Inclusive range for all-time number of hits. Example: "678-9998212".
 
+    .PARAMETER HygieneFindings
+        List of hygiene findings to filter by. Matches exclusions that have ANY (not all) of the given findings. In addition to the stored finding values (RISKY, REDUNDANT, STALE), accepts the HEALTHY sentinel, which matches exclusions with an empty hygieneFindings array. Example: "RISKY".
+
+        Allowed values:
+        'RISKY', 'REDUNDANT', 'STALE', 'HEALTHY'
+
     .PARAMETER SelectAll
         When true, calculate actions for all exclusions matching filters (not just selected IDs).
 
@@ -321,7 +333,7 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         [bool]$SkipCount,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('id', 'createdAt', 'updatedAt', 'source', 'description', 'osType', 'scope', 'userName', 'creatorName', 'scopePath', 'notRecommended', 'interactionLevel', 'childProcess', 'reason', 'user', 'threatType', 'engines', 'exclusionName', 'modeType', 'inAppInventory', 'lastHit', 'hits30d', 'hits90d', 'hitsAllTime')]
+        [ValidateSet('id', 'createdAt', 'updatedAt', 'source', 'description', 'osType', 'scope', 'userName', 'creatorName', 'scopePath', 'notRecommended', 'interactionLevel', 'childProcess', 'reason', 'user', 'threatType', 'engines', 'exclusionName', 'modeType', 'inAppInventory', 'lastHit', 'hits30d', 'hits90d', 'hitsAllTime', 'hygieneFindings')]
         [string]$SortBy,
 
         [Parameter(Mandatory = $false)]
@@ -390,7 +402,7 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         [string]$UpdatedAtBetween,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]
@@ -401,7 +413,7 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         [string[]]$UserIds,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('all', 'suppression', 'agent_interoperability', 'binary_vault', 'endpoint')]
+        [ValidateSet('all', 'suppression', 'agent_interoperability', 'binary_vault', 'endpoint', 'N/A')]
         [string[]]$ModeType,
 
         [Parameter(Mandatory = $false)]
@@ -417,7 +429,7 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         [string[]]$Warnings,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('file', 'folder', 'subfolders')]
+        [ValidateSet('file', 'folder', 'subfolders', 'N/A')]
         [string[]]$PathExclusionTypes,
 
         [Parameter(Mandatory = $false)]
@@ -425,11 +437,11 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         [string[]]$ThreatType,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('suppress', 'suppress_dfi_only', 'suppress_dynamic_only', 'suppress_app_control', 'suppress_drift_detection', 'ad_secure_ep')]
+        [ValidateSet('suppress', 'suppress_dfi_only', 'suppress_dynamic_only', 'suppress_app_control', 'suppress_drift_detection', 'ad_secure_ep', 'N/A')]
         [string[]]$Engines,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('disable_all_monitors', 'disable_in_process_monitor', 'identity_only')]
+        [ValidateSet('disable_all_monitors', 'disable_in_process_monitor', 'identity_only', 'N/A')]
         [string[]]$InteractionLevel,
 
         [Parameter(Mandatory = $false)]
@@ -447,6 +459,11 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
 
         [Parameter(Mandatory = $false)]
         [bool]$ChildProcess,
+
+        [Parameter(Mandatory = $false)]
+        [Alias('childProcess__in')]
+        [ValidateSet('True', 'False', 'N/A')]
+        [string[]]$ChildProcessIn,
 
         [Parameter(Mandatory = $false)]
         [bool]$InAppInventory,
@@ -558,6 +575,10 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         [string]$HitsAllTimeBetween,
 
         [Parameter(Mandatory = $false)]
+        [ValidateSet('RISKY', 'REDUNDANT', 'STALE', 'HEALTHY')]
+        [string[]]$HygieneFindings,
+
+        [Parameter(Mandatory = $false)]
         [bool]$SelectAll,
 
         [Parameter(Mandatory = $false)]
@@ -579,7 +600,7 @@ function Get-SentinelOneUnifiedExclusionsAvailableActions {
         Write-Verbose "[ $FunctionName ] - Running the [ $($PSCmdlet.ParameterSetName) ] parameterSet"
 
         $ResourceUri = "/web/api/v2.1/unified-exclusions/available-actions"
-        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters -NameMap @{ 'CreatedAtLt' = 'createdAt__lt'; 'CreatedAtLte' = 'createdAt__lte'; 'CreatedAtGt' = 'createdAt__gt'; 'CreatedAtGte' = 'createdAt__gte'; 'CreatedAtBetween' = 'createdAt__between'; 'UpdatedAtLt' = 'updatedAt__lt'; 'UpdatedAtLte' = 'updatedAt__lte'; 'UpdatedAtGt' = 'updatedAt__gt'; 'UpdatedAtGte' = 'updatedAt__gte'; 'UpdatedAtBetween' = 'updatedAt__between'; 'ExclusionNameContains' = 'exclusionName__contains'; 'ApplicationNameContains' = 'applicationName__contains'; 'ValueContains' = 'value__contains'; 'PodNameContains' = 'podName__contains'; 'ContainerNameContains' = 'containerName__contains'; 'NamespaceContains' = 'namespace__contains'; 'Sha256ImageContains' = 'sha256Image__contains'; 'FullImageNameContains' = 'fullImageName__contains'; 'LabelsKeyContains' = 'labelsKey__contains'; 'LabelsValueContains' = 'labelsValue__contains'; 'CmdlineValueContains' = 'cmdlineValue__contains'; 'PathValueContains' = 'pathValue__contains'; 'DescriptionContains' = 'description__contains'; 'UserContains' = 'user__contains'; 'CreatorContains' = 'creator__contains'; 'ScopePathContains' = 'scopePath__contains'; 'LastHitLt' = 'lastHit__lt'; 'LastHitLte' = 'lastHit__lte'; 'LastHitBetween' = 'lastHit__between'; 'Hits30dBetween' = 'hits30d__between'; 'Hits90dBetween' = 'hits90d__between'; 'HitsAllTimeBetween' = 'hitsAllTime__between' }
+        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters -NameMap @{ 'CreatedAtLt' = 'createdAt__lt'; 'CreatedAtLte' = 'createdAt__lte'; 'CreatedAtGt' = 'createdAt__gt'; 'CreatedAtGte' = 'createdAt__gte'; 'CreatedAtBetween' = 'createdAt__between'; 'UpdatedAtLt' = 'updatedAt__lt'; 'UpdatedAtLte' = 'updatedAt__lte'; 'UpdatedAtGt' = 'updatedAt__gt'; 'UpdatedAtGte' = 'updatedAt__gte'; 'UpdatedAtBetween' = 'updatedAt__between'; 'ChildProcessIn' = 'childProcess__in'; 'ExclusionNameContains' = 'exclusionName__contains'; 'ApplicationNameContains' = 'applicationName__contains'; 'ValueContains' = 'value__contains'; 'PodNameContains' = 'podName__contains'; 'ContainerNameContains' = 'containerName__contains'; 'NamespaceContains' = 'namespace__contains'; 'Sha256ImageContains' = 'sha256Image__contains'; 'FullImageNameContains' = 'fullImageName__contains'; 'LabelsKeyContains' = 'labelsKey__contains'; 'LabelsValueContains' = 'labelsValue__contains'; 'CmdlineValueContains' = 'cmdlineValue__contains'; 'PathValueContains' = 'pathValue__contains'; 'DescriptionContains' = 'description__contains'; 'UserContains' = 'user__contains'; 'CreatorContains' = 'creator__contains'; 'ScopePathContains' = 'scopePath__contains'; 'LastHitLt' = 'lastHit__lt'; 'LastHitLte' = 'lastHit__lte'; 'LastHitBetween' = 'lastHit__between'; 'Hits30dBetween' = 'hits30d__between'; 'Hits90dBetween' = 'hits90d__between'; 'HitsAllTimeBetween' = 'hitsAllTime__between' }
         if ($AllResults -and -not $PSBoundParameters.ContainsKey('Limit')) { $UriParameters['limit'] = 1000 }
 
         $InvokeParams = @{

@@ -15,7 +15,7 @@ function Set-SentinelOneCloudDetectionRulesDisable {
 
         Body properties:
         - filter (object) - Filter
-            Properties: accountIds, activeResponse, attackSurfaces, categories, creator__contains, descriptionSubstring, description__contains, excludeIds, expirationMode, expired, filterBy, groupIds, hideQuery, ids, labels, mitreTactics, nameSubstring, name__contains, platformRuleIds, query, queryType, reachedLimit, s1qlSubstring, s1ql__contains, scopeId, ...
+            Properties: accountIds, activeResponse, attackSurfaces, categories, createdAt__between, createdAt__gte, createdAt__lte, creator__contains, descriptionSubstring, description__contains, excludeIds, exclusionIds, expirationMode, expired, filterBy, groupIds, hideQuery, ids, labels, mitreTactics, nameSubstring, name__contains, platformRuleIds, query, queryLang, ...
 
     .PARAMETER Raw
         Returns the full API response (data, pagination, & errors) instead of only the data

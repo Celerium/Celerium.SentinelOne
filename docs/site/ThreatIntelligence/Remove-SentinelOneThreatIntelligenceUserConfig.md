@@ -22,6 +22,7 @@ Delete Threat Intelligence user config
 
 ```
 Remove-SentinelOneThreatIntelligenceUserConfig [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

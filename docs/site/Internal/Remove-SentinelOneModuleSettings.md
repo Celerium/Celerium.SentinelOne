@@ -22,7 +22,7 @@ Removes the stored SentinelOne configuration folder
 
 ```
 Remove-SentinelOneModuleSettings [[-SentinelOneConfigPath] <string>] [-AndVariables] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

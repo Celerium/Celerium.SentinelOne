@@ -63,6 +63,7 @@ Get-SentinelOneXdrAssetsStorageFiltersAutocomplete [-Key] <string> [-Text] <stri
  [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AllTagsKeyExists] <string[]>] [[-DataClassificationStatusNin] <string[]>]
  [[-ScanStatus] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

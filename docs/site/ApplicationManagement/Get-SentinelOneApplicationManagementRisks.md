@@ -37,7 +37,7 @@ Get-SentinelOneApplicationManagementRisks [[-SiteIds] <string[]>] [[-RiskUpdated
  [[-RiskUpdatedDateLte] <datetime>] [[-Vendors] <string[]>] [[-ApplicationContains] <string[]>]
  [[-CveIdContains] <string[]>] [[-EndpointTypes] <string[]>] [[-GroupIds] <string[]>]
  [[-OsTypes] <string[]>] [[-LastScanResults] <string[]>] [[-DaysFromCveDetection] <long>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -23,6 +23,7 @@ Provision - Check if tenant can be provisioned
 ```
 Get-SentinelOneMobileIntegrationProvisioningCanProvisionTenant [[-Tenant] <bool>]
  [[-GroupIds] <string[]>] [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

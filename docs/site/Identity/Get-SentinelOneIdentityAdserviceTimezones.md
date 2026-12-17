@@ -22,6 +22,7 @@ Get timezones
 
 ```
 Get-SentinelOneIdentityAdserviceTimezones [[-AccountIds] <string>] [[-SiteIds] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

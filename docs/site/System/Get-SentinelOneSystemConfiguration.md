@@ -22,6 +22,7 @@ Get System Config
 
 ```
 Get-SentinelOneSystemConfiguration [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

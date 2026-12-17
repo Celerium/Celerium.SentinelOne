@@ -22,6 +22,7 @@ Connect to Network
 
 ```
 Set-SentinelOneAgentsActionsConnect [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

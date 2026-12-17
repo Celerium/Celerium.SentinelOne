@@ -22,6 +22,7 @@ Edit Tag
 
 ```
 Set-SentinelOneTagsById [-TagId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

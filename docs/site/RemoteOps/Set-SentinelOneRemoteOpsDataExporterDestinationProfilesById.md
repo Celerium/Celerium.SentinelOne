@@ -22,7 +22,7 @@ Update existing Destination profile
 
 ```
 Set-SentinelOneRemoteOpsDataExporterDestinationProfilesById [-ProfileId] <string> [-Data <Object>]
- [-Raw] [-WhatIf] [-Confirm]
+ [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

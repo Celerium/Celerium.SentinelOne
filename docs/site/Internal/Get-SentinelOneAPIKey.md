@@ -21,7 +21,7 @@ Gets the SentinelOne API token
 ### Index (Default)
 
 ```
-Get-SentinelOneAPIKey [-AsPlainText]
+Get-SentinelOneAPIKey [-AsPlainText] [<CommonParameters>]
 ```
 
 ## ALIASES

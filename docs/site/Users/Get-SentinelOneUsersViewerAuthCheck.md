@@ -21,7 +21,7 @@ Check Viewer
 ### __AllParameterSets
 
 ```
-Get-SentinelOneUsersViewerAuthCheck [-Raw]
+Get-SentinelOneUsersViewerAuthCheck [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

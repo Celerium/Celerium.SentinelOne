@@ -22,6 +22,7 @@ Disable PNA for Hyperautomation
 
 ```
 Set-SentinelOneAgentsDisableHyperAutomationPna [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -19,8 +19,10 @@ function Set-SentinelOneDetectionLibraryPlatformRulesEnable {
         - categories (array) - Categories
         - description__contains (string) - To filter by a substring of the rule description
         - excludeIds (array) - List of entity ids to exclude from select_all
+        - exclusionIds (array) - Detection Exclusions to attach to the targeted platform rules, which must all already be enabled at this scope. Omitted: attachments unchanged. Empty list: d...
         - hideQuery (string) - To filter by hideQuery of the rule params.
         - labels (array) - To filter by labels.
+        - mdrCoverage (array) - To filter by MDR coverage labels associated with the rule.
         - mitreTactics (array) - To filter by sources associated with the rule.
         - name__contains (string) - To filter by a substring of the rule name
         - networkQuarantine (boolean) - True if the network quarantine is on.
@@ -32,6 +34,7 @@ function Set-SentinelOneDetectionLibraryPlatformRulesEnable {
         - scopeLevel (string) - To filter by scope, enter one or more scopes, separated by commas.
         - severities (array) - Severities
         - sources (array) - To filter by sources associated with the rule.
+        - statusReasons (array) - To filter by the rule status reason (matches rules whose status reason is any of the given values).
         - statuses (array) - Statuses
         - tags (array) - To filter by tags associated with the rule.
         - treatAsThreat (string) - Defines the Treat as a threat auto response. Undefined, Suspicious, or Malicious.
@@ -47,6 +50,7 @@ function Set-SentinelOneDetectionLibraryPlatformRulesEnable {
     .NOTES
         Endpoint : PUT /web/api/v2.1/detection-library/platform-rules/enable
         Required permissions : Custom Rules.manage
+        Optional permissions : Threats.markSuspicious, Threats.markThreat, Endpoints.disconnectFromNetwork
 
     .LINK
         https://celerium.github.io/Celerium.SentinelOne/site/DetectionRules/Set-SentinelOneDetectionLibraryPlatformRulesEnable.html

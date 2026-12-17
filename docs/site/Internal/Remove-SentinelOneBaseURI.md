@@ -21,7 +21,7 @@ Removes the SentinelOne base URI global variable
 ### Destroy (Default)
 
 ```
-Remove-SentinelOneBaseURI [-WhatIf] [-Confirm]
+Remove-SentinelOneBaseURI [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

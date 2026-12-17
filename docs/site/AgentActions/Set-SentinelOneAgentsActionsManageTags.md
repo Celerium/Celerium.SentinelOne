@@ -22,6 +22,7 @@ Manage endpoint tags: add, remove, override
 
 ```
 Set-SentinelOneAgentsActionsManageTags [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Delete User
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneUsersById [-UserId] <string> [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneUsersById [-UserId] <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

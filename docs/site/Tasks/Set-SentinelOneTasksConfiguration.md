@@ -22,6 +22,7 @@ Create Task
 
 ```
 Set-SentinelOneTasksConfiguration [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

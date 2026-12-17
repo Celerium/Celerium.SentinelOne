@@ -24,7 +24,7 @@ Get asset tags filters count
 Get-SentinelOneXdrAssetsTagsFiltersCount [[-IncludeParent] <bool>] [[-GroupIds] <string[]>]
  [[-AccountIds] <string[]>] [[-Query] <string>] [[-Source] <string[]>] [[-ReadOnly] <bool>]
  [[-Category] <string[]>] [[-KeyContains] <string[]>] [[-ValueContains] <string[]>]
- [[-SiteIds] <string[]>] [-Raw]
+ [[-SiteIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

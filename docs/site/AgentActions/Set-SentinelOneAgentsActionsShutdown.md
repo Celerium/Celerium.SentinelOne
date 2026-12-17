@@ -22,6 +22,7 @@ Shutdown
 
 ```
 Set-SentinelOneAgentsActionsShutdown [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

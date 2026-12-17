@@ -22,6 +22,7 @@ Remove Rule Tags
 
 ```
 Set-SentinelOneFirewallControlRemoveTags [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

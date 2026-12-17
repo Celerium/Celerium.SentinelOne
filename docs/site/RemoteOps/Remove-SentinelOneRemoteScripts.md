@@ -21,7 +21,7 @@ Delete Scripts
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneRemoteScripts [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneRemoteScripts [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

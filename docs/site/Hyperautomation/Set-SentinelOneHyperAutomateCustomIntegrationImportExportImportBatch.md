@@ -22,7 +22,7 @@ Batch import custom integrations
 
 ```
 Set-SentinelOneHyperAutomateCustomIntegrationImportExportImportBatch [-Data] <Object>
- [[-Cicdschema] <string>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Cicdschema] <string>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

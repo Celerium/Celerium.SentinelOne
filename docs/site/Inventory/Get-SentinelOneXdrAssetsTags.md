@@ -25,7 +25,7 @@ Get-SentinelOneXdrAssetsTags [[-Skip] <long>] [[-IncludeParent] <bool>] [[-Group
  [[-SortOrder] <string>] [[-AccountIds] <string[]>] [[-Query] <string>] [[-Source] <string[]>]
  [[-Limit] <long>] [[-ReadOnly] <bool>] [[-Category] <string[]>] [[-KeyContains] <string[]>]
  [[-ValueContains] <string[]>] [[-CountOnly] <bool>] [[-SiteIds] <string[]>] [[-Cursor] <string>]
- [[-SkipCount] <bool>] [[-SortBy] <string>] [-AllResults] [-Raw]
+ [[-SkipCount] <bool>] [[-SortBy] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -69,6 +69,7 @@ Get-SentinelOneXdrAssetsSurfaceIdentityFiltersCount [[-TagsKeyContains] <string[
  [[-UserAccountControlNin] <long[]>] [[-Domain] <string[]>]
  [[-UserPasswordExpiryTimeComputedBetween] <string>] [[-Enabled] <bool[]>]
  [[-UserPrincipalNameNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -25,6 +25,7 @@ Get-SentinelOneRangerCredGroupsDetails [[-Skip] <long>] [[-Limit] <long>] [[-Cur
  [[-CountOnly] <bool>] [[-SkipCount] <bool>] [[-SortBy] <string>] [[-SortOrder] <string>]
  [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [[-Title] <string>] [[-TitleLike] <string>]
  [[-CredTypeLike] <string>] [[-Ids] <string[]>] [[-CredGroupIds] <string[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

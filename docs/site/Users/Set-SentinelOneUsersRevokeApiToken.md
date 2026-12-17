@@ -22,6 +22,7 @@ Revoke API Token
 
 ```
 Set-SentinelOneUsersRevokeApiToken [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

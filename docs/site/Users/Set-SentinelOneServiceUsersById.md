@@ -22,7 +22,7 @@ Update Service User
 
 ```
 Set-SentinelOneServiceUsersById [-ServiceUserId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

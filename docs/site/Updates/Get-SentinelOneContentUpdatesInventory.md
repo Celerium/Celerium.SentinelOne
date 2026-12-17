@@ -23,7 +23,7 @@ Get Agent Merged Updates
 ```
 Get-SentinelOneContentUpdatesInventory [-AgentId] <string> [[-Skip] <long>] [[-Limit] <long>]
  [[-Cursor] <string>] [[-CountOnly] <bool>] [[-SkipCount] <bool>] [[-SortBy] <string>]
- [[-SortOrder] <string>] [-AllResults] [-Raw]
+ [[-SortOrder] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -251,7 +251,7 @@ The column to sort the results by.
 Example: "id".
 
 Allowed values:
-'appliedAt', 'agentId', 'assetFamilyType', 'version', 'displayName'
+'appliedAt', 'agentId', 'assetFamilyType', 'version', 'displayName', 'origin'
 
 ```yaml
 Type: System.String

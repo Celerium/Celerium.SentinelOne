@@ -22,6 +22,7 @@ Update Gateways
 
 ```
 Set-SentinelOneRangerGatewaysUpdate [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

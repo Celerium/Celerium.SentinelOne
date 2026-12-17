@@ -22,6 +22,7 @@ Get Script Results
 
 ```
 Set-SentinelOneRemoteScriptsFetchFiles [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

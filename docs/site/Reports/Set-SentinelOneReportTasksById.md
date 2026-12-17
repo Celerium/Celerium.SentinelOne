@@ -22,6 +22,7 @@ Update Default Report Task
 
 ```
 Set-SentinelOneReportTasksById [-TaskId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

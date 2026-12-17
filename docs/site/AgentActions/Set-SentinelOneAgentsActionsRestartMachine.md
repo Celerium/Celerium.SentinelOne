@@ -22,6 +22,7 @@ Restart
 
 ```
 Set-SentinelOneAgentsActionsRestartMachine [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

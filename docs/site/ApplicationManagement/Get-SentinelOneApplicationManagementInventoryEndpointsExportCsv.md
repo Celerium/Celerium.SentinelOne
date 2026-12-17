@@ -27,7 +27,7 @@ Get-SentinelOneApplicationManagementInventoryEndpointsExportCsv [-ApplicationNam
  [[-OsVersions] <string[]>] [[-DetectionDateLt] <datetime>] [[-DetectionDateGt] <datetime>]
  [[-DetectionDateBetween] <string>] [[-DetectionDateLte] <datetime>] [[-Versions] <string[]>]
  [[-EndpointNameContains] <string[]>] [[-OsArchitectures] <string[]>] [[-GroupIds] <string[]>]
- [[-OsTypes] <string[]>] [-Raw]
+ [[-OsTypes] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -25,7 +25,7 @@ Get-SentinelOneRemoteOpsForensicsCollectionProfiles [[-AccountIds] <string[]>]
  [[-SortOrder] <string>] [[-SkipCount] <bool>] [[-AutoTriggeringCompatible] <bool>] [[-Skip] <long>]
  [[-Limit] <long>] [[-Ids] <string[]>] [[-OsTypes] <string[]>] [[-Query] <string>]
  [[-CountOnly] <bool>] [[-Cursor] <string>] [[-SortBy] <string>] [[-SiteIds] <string[]>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Update Task Configuration (Flexible MW)
 
 ```
 Set-SentinelOneTasksConfigurationFlexible [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

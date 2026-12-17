@@ -70,7 +70,7 @@ Get-SentinelOneXdrAssetsIdentityExport [-ExportFormat] <string> [[-TagsKeyContai
  [[-UserAccountControlNin] <long[]>] [[-Domain] <string[]>]
  [[-UserPasswordExpiryTimeComputedBetween] <string>] [[-Cursor] <string>] [[-Enabled] <bool[]>]
  [[-UserPrincipalNameNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

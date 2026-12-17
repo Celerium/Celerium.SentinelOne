@@ -22,6 +22,7 @@ Delete Notification Recipient
 
 ```
 Remove-SentinelOneSettingsRecipientsById [-RecipientId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

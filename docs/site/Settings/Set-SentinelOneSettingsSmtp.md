@@ -21,7 +21,7 @@ Set SMTP Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSettingsSmtp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSettingsSmtp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

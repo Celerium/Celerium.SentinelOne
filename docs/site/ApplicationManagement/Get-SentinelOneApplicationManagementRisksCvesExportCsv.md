@@ -28,7 +28,7 @@ Get-SentinelOneApplicationManagementRisksCvesExportCsv [[-SiteIds] <string[]>]
  [[-Severities] <string[]>] [[-PublishedDateLt] <datetime>] [[-PublishedDateGt] <datetime>]
  [[-PublishedDateLte] <datetime>] [[-ReportConfidence] <string[]>]
  [[-ApplicationVersions] <string[]>] [[-CveIdContains] <string[]>] [[-GroupIds] <string[]>]
- [[-AnalystVerdict] <string[]>] [[-ExploitCodeMaturity] <string[]>] [-Raw]
+ [[-AnalystVerdict] <string[]>] [[-ExploitCodeMaturity] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

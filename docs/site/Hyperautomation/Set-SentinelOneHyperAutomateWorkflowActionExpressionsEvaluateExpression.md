@@ -23,7 +23,7 @@ Evaluate Expression
 ```
 Set-SentinelOneHyperAutomateWorkflowActionExpressionsEvaluateExpression [-BaseActionId] <string>
  -Data <Object> [-GroupIds <string>] [-SiteIds <string>] [-AccountIds <string>]
- [-Cicdschema <string>] [-Raw] [-WhatIf] [-Confirm]
+ [-Cicdschema <string>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

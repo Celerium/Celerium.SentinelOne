@@ -22,7 +22,7 @@ Imports the SentinelOne BaseURI, API, & JSON configuration information to the cu
 
 ```
 Import-SentinelOneModuleSettings [[-SentinelOneConfigPath] <string>]
- [[-SentinelOneConfigFile] <string>]
+ [[-SentinelOneConfigFile] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

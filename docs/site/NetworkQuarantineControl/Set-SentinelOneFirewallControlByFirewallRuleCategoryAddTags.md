@@ -22,7 +22,7 @@ Add Rule Tags
 
 ```
 Set-SentinelOneFirewallControlByFirewallRuleCategoryAddTags [-FirewallRuleCategory] <string>
- [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [-Data <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -26,13 +26,13 @@ Get-SentinelOneGroups [-Skip <long>] [-Limit <long>] [-Cursor <string>] [-CountO
  [-AccountIds <string[]>] [-GroupIds <string[]>] [-Type <string>] [-Types <string[]>]
  [-Query <string>] [-Id <string>] [-Name <string>] [-Description <string>] [-Rank <long>]
  [-IsDefault <bool>] [-UpdatedAtLt <string>] [-UpdatedAtGt <string>] [-UpdatedAtLte <string>]
- [-UpdatedAtGte <string>] [-RegistrationToken <string>] [-AllResults] [-Raw]
+ [-UpdatedAtGte <string>] [-RegistrationToken <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-SentinelOneGroups [-GroupId] <string> [-Raw]
+Get-SentinelOneGroups [-GroupId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

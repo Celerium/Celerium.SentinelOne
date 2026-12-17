@@ -33,6 +33,14 @@ I recommend downloading the CSV from the link provided rather then viewing the t
 |Internal||GET|Get-SentinelOneModuleSettings|N/A|Yes||
 |Internal||GET|Import-SentinelOneModuleSettings|N/A|Yes||
 |Internal||DELETE|Remove-SentinelOneModuleSettings|N/A|Yes||
+|Datatables|/sdl/v2/api/datatables/{id}/content|GET|Get-SentinelOneSdlDatatablesContent||Yes||
+|Datatables|/sdl/v2/api/datatables/{id}/content|PUT|Set-SentinelOneSdlDatatablesContent||Yes|Write|
+|Datatables|/sdl/v2/api/datatables/{id}|GET|Get-SentinelOneSdlDatatables||Yes|Parameter set ById|
+|Datatables|/sdl/v2/api/datatables/{id}|PATCH|Set-SentinelOneSdlDatatablesById||Yes|Write|
+|Datatables|/sdl/v2/api/datatables/{id}|DELETE|Remove-SentinelOneSdlDatatablesById||Yes|Write|
+|Datatables|/sdl/v2/api/datatables:account-quota|GET|Get-SentinelOneSdlDatatablesAccountQuota||Yes||
+|Datatables|/sdl/v2/api/datatables|GET|Get-SentinelOneSdlDatatables||Yes||
+|Datatables|/sdl/v2/api/datatables|POST|Set-SentinelOneSdlDatatables||Yes|Write|
 |LongRunningQuery|/sdl/v2/api/queries/{id}|GET|Get-SentinelOneSdlQueriesById||Yes||
 |LongRunningQuery|/sdl/v2/api/queries/{id}|DELETE|Remove-SentinelOneSdlQueriesById||Yes|Write|
 |LongRunningQuery|/sdl/v2/api/queries|POST|Set-SentinelOneSdlQueries||Yes|Write|
@@ -134,6 +142,8 @@ I recommend downloading the CSV from the link provided rather then viewing the t
 |DetectionRules|/web/api/v2.1/cloud-detection/rules/disable|PUT|Set-SentinelOneCloudDetectionRulesDisable||Yes|Write|
 |DetectionRules|/web/api/v2.1/cloud-detection/rules/enable|PUT|Set-SentinelOneCloudDetectionRulesEnable||Yes|Write|
 |DetectionRules|/web/api/v2.1/cloud-detection/rules/entity-mapping-options|GET|Get-SentinelOneCloudDetectionRulesEntityMappingOptions||Yes||
+|DetectionRules|/web/api/v2.1/cloud-detection/rules/export-vcs|GET|Get-SentinelOneCloudDetectionRulesExportVcs||Yes||
+|DetectionRules|/web/api/v2.1/cloud-detection/rules/parse-vcs|POST|Set-SentinelOneCloudDetectionRulesParseVcs||Yes|Write; multipart/form-data body not supported|
 |DetectionRules|/web/api/v2.1/cloud-detection/rules/{rule_id}|PUT|Set-SentinelOneCloudDetectionRulesById||Yes|Write|
 |DetectionRules|/web/api/v2.1/cloud-detection/rules|GET|Get-SentinelOneCloudDetectionRules||Yes||
 |DetectionRules|/web/api/v2.1/cloud-detection/rules|POST|Set-SentinelOneCloudDetectionRules||Yes|Write|
@@ -207,6 +217,8 @@ I recommend downloading the CSV from the link provided rather then viewing the t
 |DeepVisibility|/web/api/v2.1/dv/init-query|POST|Set-SentinelOneDvInitQuery||Yes|Write|
 |DeepVisibility|/web/api/v2.1/dv/process-state|GET|Get-SentinelOneDvProcessState||Yes||
 |DeepVisibility|/web/api/v2.1/dv/query-status|GET|Get-SentinelOneDvQueryStatus||Yes||
+|ExclusionHits|/web/api/v2.1/exclusion-hits/summary|GET|Get-SentinelOneExclusionHitsSummary||Yes||
+|ExclusionHits|/web/api/v2.1/exclusion-hits|GET|Get-SentinelOneExclusionHits||Yes||
 |Exclusions|/web/api/v2.1/exclusions/import|POST|Set-SentinelOneExclusionsImport||Yes|Write; multipart/form-data body not supported|
 |Exclusions|/web/api/v2.1/exclusions/report/{report_id}|GET|Get-SentinelOneExclusionsReportById||Yes||
 |Exclusions|/web/api/v2.1/exclusions/validate|POST|Set-SentinelOneExclusionsValidate||Yes|Write|
@@ -304,16 +316,16 @@ I recommend downloading the CSV from the link provided rather then viewing the t
 |Identity|/web/api/v2.1/identity/adservice/api/actions/perform|POST|Set-SentinelOneIdentityAdserviceActionsPerform||Yes|Write|
 |Identity|/web/api/v2.1/identity/adservice/api/adConfigurationFeatures|GET|Get-SentinelOneIdentityAdserviceAdConfigurationFeatures||Yes||
 |Identity|/web/api/v2.1/identity/adservice/api/adConfigurations|GET|Get-SentinelOneIdentityAdserviceAdConfigurations||Yes||
+|Identity|/web/api/v2.1/identity/adservice/api/addAdConnector|POST|Set-SentinelOneIdentityAdserviceAddAdConnector||Yes|Write|
 |Identity|/web/api/v2.1/identity/adservice/api/addCompleteAdConfiguration|POST|Set-SentinelOneIdentityAdserviceAddCompleteAdConfiguration||Yes|Write|
 |Identity|/web/api/v2.1/identity/adservice/api/availableFeatures|GET|Get-SentinelOneIdentityAdserviceAvailableFeatures||Yes||
 |Identity|/web/api/v2.1/identity/adservice/api/deleteAdConfiguration|POST|Set-SentinelOneIdentityAdserviceDeleteAdConfiguration||Yes|Write|
-|Identity|/web/api/v2.1/identity/adservice/api/getAdDomains|GET|Get-SentinelOneIdentityAdserviceAdDomains||Yes||
+|Identity|/web/api/v2.1/identity/adservice/api/enableWebsocketOnAgent|POST|Set-SentinelOneIdentityAdserviceEnableWebsocketOnAgent||Yes|Write|
 |Identity|/web/api/v2.1/identity/adservice/api/getCloudlinkConfigurations|GET|Get-SentinelOneIdentityAdserviceCloudlinkConfigurations||Yes||
 |Identity|/web/api/v2.1/identity/adservice/api/getOnboardingStatus|GET|Get-SentinelOneIdentityAdserviceOnboardingStatus||Yes||
 |Identity|/web/api/v2.1/identity/adservice/api/getWindowsUnifiedAgents|GET|Get-SentinelOneIdentityAdserviceWindowsUnifiedAgents||Yes||
 |Identity|/web/api/v2.1/identity/adservice/api/isIDREnabledOnEndpoint|POST|Set-SentinelOneIdentityAdserviceIsIDREnabledOnEndpoint||Yes|Write|
 |Identity|/web/api/v2.1/identity/adservice/api/netBios-data|GET|Get-SentinelOneIdentityAdserviceNetBiosData||Yes||
-|Identity|/web/api/v2.1/identity/adservice/api/replaceAdConnector|POST|Set-SentinelOneIdentityAdserviceReplaceAdConnector||Yes|Write|
 |Identity|/web/api/v2.1/identity/adservice/api/timezones|GET|Get-SentinelOneIdentityAdserviceTimezones||Yes||
 |Identity|/web/api/v2.1/identity/identity-policy-service/api/activatingPolicy|POST|Set-SentinelOneIdentityIdentityPolicyServiceActivatingPolicy||Yes|Write|
 |Identity|/web/api/v2.1/identity/identity-policy-service/api/adDelegatedAdmins|GET|Get-SentinelOneIdentityIdentityPolicyServiceAdDelegatedAdmins||Yes||
@@ -359,22 +371,6 @@ I recommend downloading the CSV from the link provided rather then viewing the t
 |MobileIntegration|/web/api/v2.1/mobile-integration/provisioning/partner-key|PUT|Set-SentinelOneMobileIntegrationProvisioningPartnerKeyPut||Yes|Returns sensitive data; Write|
 |MobileIntegration|/web/api/v2.1/mobile-integration/provisioning/tenant|GET|Get-SentinelOneMobileIntegrationProvisioningTenant||Yes||
 |MobileIntegration|/web/api/v2.1/mobile-integration/provisioning/tenant|POST|Set-SentinelOneMobileIntegrationProvisioningTenant||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/csv/export/sample|GET|Get-SentinelOneNacConfigNacCsvExportSample||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/csv/export/status/{fileOperationId}|GET|Get-SentinelOneNacConfigNacCsvExportStatusByFileOperationId||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/csv/export|POST|Set-SentinelOneNacConfigNacCsvExport||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/csv/import|POST|Set-SentinelOneNacConfigNacCsvImport||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/csv/status/{fileOperationId}|GET|Get-SentinelOneNacConfigNacCsvStatusByFileOperationId||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/csv/upload-url|POST|Set-SentinelOneNacConfigNacCsvUploadUrl||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/labels|GET|Get-SentinelOneNacConfigNacLabels||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/rules/metadata/columns|GET|Get-SentinelOneNacConfigNacRulesMetadataColumns||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/rules/query|POST|Set-SentinelOneNacConfigNacRulesQuery||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/rules/{id}/changelog|GET|Get-SentinelOneNacConfigNacRulesChangelog||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/rules/{id}|GET|Get-SentinelOneNacConfigNacRulesById||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/rules/{id}|PUT|Set-SentinelOneNacConfigNacRulesById||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/rules|POST|Set-SentinelOneNacConfigNacRules||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/rules|DELETE|Remove-SentinelOneNacConfigNacRules||Yes|Write|
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/settings|GET|Get-SentinelOneNacConfigNacSettings||Yes||
-|ApplicationControl|/web/api/v2.1/nac/config/api/v1/nac/settings|PUT|Set-SentinelOneNacConfigNacSettings||Yes|Write|
 |ISPM|/web/api/v2.1/ranger-ad/assessment-status|GET|Get-SentinelOneRangerAdAssessmentStatus||Yes||
 |ISPM|/web/api/v2.1/ranger-ad/get-affected-objects|POST|Set-SentinelOneRangerAdGetAffectedObjects||Yes|Write|
 |ISPM|/web/api/v2.1/ranger-ad/get-exposures|POST|Set-SentinelOneRangerAdGetExposures||Yes|Write|
@@ -547,6 +543,10 @@ I recommend downloading the CSV from the link provided rather then viewing the t
 |Tags|/web/api/v2.1/tags|POST|Set-SentinelOneTags||Yes|Write|
 |Tags|/web/api/v2.1/tags|DELETE|Remove-SentinelOneTags||Yes|Write|
 |Tasks|/web/api/v2.1/tasks-configuration/explicit-subscopes|GET|Get-SentinelOneTasksConfigurationExplicitSubscopes||Yes||
+|RuleMaintenanceWindows|/web/api/v2.1/tasks-configuration/flexible/maintenance-windows/{window_id}|GET|Get-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById||Yes||
+|RuleMaintenanceWindows|/web/api/v2.1/tasks-configuration/flexible/maintenance-windows/{window_id}|PUT|Set-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById||Yes|Write|
+|RuleMaintenanceWindows|/web/api/v2.1/tasks-configuration/flexible/maintenance-windows/{window_id}|DELETE|Remove-SentinelOneTasksConfigurationFlexibleMaintenanceWindowsById||Yes|Write|
+|RuleMaintenanceWindows|/web/api/v2.1/tasks-configuration/flexible/maintenance-windows|POST|Set-SentinelOneTasksConfigurationFlexibleMaintenanceWindows||Yes|Write|
 |Tasks|/web/api/v2.1/tasks-configuration/flexible|GET|Get-SentinelOneTasksConfigurationFlexible||Yes||
 |Tasks|/web/api/v2.1/tasks-configuration/flexible|PUT|Set-SentinelOneTasksConfigurationFlexible||Yes|Write|
 |Tasks|/web/api/v2.1/tasks-configuration/has-explicit-subscope|GET|Get-SentinelOneTasksConfigurationHasExplicitSubscope||Yes||

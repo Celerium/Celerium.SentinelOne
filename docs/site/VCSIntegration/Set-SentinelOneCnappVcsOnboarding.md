@@ -22,7 +22,7 @@ Onboard a new VCS integration
 
 ```
 Set-SentinelOneCnappVcsOnboarding [-Data] <Object> [-ScopeType] <string> [-ScopeIds] <string> [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

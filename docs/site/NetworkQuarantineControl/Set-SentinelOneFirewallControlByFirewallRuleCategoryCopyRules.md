@@ -22,7 +22,7 @@ Copy Rules
 
 ```
 Set-SentinelOneFirewallControlByFirewallRuleCategoryCopyRules [-FirewallRuleCategory] <string>
- [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [-Data <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Update Collection profile by ID
 
 ```
 Set-SentinelOneRemoteOpsForensicsCollectionProfilesById [-ProfileId] <string> [-Data <Object>]
- [-Raw] [-WhatIf] [-Confirm]
+ [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Set Persistent Configuration Overrides
 
 ```
 Set-SentinelOneAgentsActionsSetConfig [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

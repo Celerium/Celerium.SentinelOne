@@ -80,7 +80,7 @@ function Get-SentinelOneDeviceControlEvents {
         List of interfaces to filter by. Example: "USB".
 
         Allowed values:
-        'USB', 'Bluetooth', 'Thunderbolt', 'SDCard'
+        'USB', 'Bluetooth', 'Thunderbolt', 'SDCard', 'DiskDrive'
 
     .PARAMETER DeviceClasses
         List of device classes to filter by. Example: "02h".
@@ -213,7 +213,7 @@ function Get-SentinelOneDeviceControlEvents {
         [string[]]$EventIds,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('USB', 'Bluetooth', 'Thunderbolt', 'SDCard')]
+        [ValidateSet('USB', 'Bluetooth', 'Thunderbolt', 'SDCard', 'DiskDrive')]
         [string[]]$Interfaces,
 
         [Parameter(Mandatory = $false)]

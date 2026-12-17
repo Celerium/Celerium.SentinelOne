@@ -27,13 +27,13 @@ Get-SentinelOneAccounts [-Skip <long>] [-Limit <long>] [-Cursor <string>] [-Coun
  [-AccountType <string>] [-Expiration <string>] [-TotalLicenses <long>] [-ActiveLicenses <long>]
  [-Sku <string>] [-Module <string>] [-CreatedAt <string>] [-UpdatedAt <string>] [-State <string>]
  [-States <string[]>] [-StatesNin <string[]>] [-Features <string[]>] [-UsageType <string>]
- [-BillingMode <string>] [-NameContains <string[]>] [-AllResults] [-Raw]
+ [-BillingMode <string>] [-NameContains <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-SentinelOneAccounts [-AccountId] <string> [-Raw]
+Get-SentinelOneAccounts [-AccountId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

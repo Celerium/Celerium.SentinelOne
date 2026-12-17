@@ -22,7 +22,7 @@ Change Device Review
 
 ```
 Set-SentinelOneRangerDeviceReviewById [-InventoryId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

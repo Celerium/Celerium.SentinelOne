@@ -22,6 +22,7 @@ Get SMTP Settings
 
 ```
 Get-SentinelOneSettingsSmtp [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

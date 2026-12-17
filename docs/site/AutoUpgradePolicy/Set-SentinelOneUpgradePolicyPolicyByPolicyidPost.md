@@ -22,7 +22,7 @@ Policy Action
 
 ```
 Set-SentinelOneUpgradePolicyPolicyByPolicyidPost [-Policyid] <string> -Data <Object> [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

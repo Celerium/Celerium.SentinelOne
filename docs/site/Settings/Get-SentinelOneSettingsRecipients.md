@@ -23,6 +23,7 @@ Get Notification Recipients
 ```
 Get-SentinelOneSettingsRecipients [[-SiteIds] <string[]>] [[-AccountIds] <string[]>]
  [[-Name] <string>] [[-Email] <string>] [[-Sms] <string>] [[-Query] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

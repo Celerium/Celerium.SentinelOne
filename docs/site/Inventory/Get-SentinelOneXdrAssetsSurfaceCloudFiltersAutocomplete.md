@@ -80,6 +80,7 @@ Get-SentinelOneXdrAssetsSurfaceCloudFiltersAutocomplete [-Key] <string> [-Text] 
  [[-K8sClusterIdContains] <string[]>] [[-CloudTagsKeyContains] <string[]>]
  [[-TagsKeyValueNin] <string[]>] [[-AllTagsKeyExists] <string[]>] [[-Domain] <string[]>]
  [[-OsFamilyNin] <string[]>] [[-ScanStatus] <string[]>] [[-OsNameVersion] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

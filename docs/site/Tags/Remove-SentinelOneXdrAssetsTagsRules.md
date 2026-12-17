@@ -22,7 +22,7 @@ Delete tag rules
 
 ```
 Remove-SentinelOneXdrAssetsTagsRules [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-Ids] <string[]>] [[-GroupIds] <string[]>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Ids] <string[]>] [[-GroupIds] <string[]>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

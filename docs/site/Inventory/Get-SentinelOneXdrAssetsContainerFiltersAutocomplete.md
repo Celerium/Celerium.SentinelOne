@@ -116,7 +116,7 @@ Get-SentinelOneXdrAssetsContainerFiltersAutocomplete [-Key] <string> [-Text] <st
  [[-AgentDiskMetricsFreePercentageGte] <double>] [[-AgentAgentVersionContains] <string[]>]
  [[-Domain] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-AgentDiskEncryption] <bool[]>] [[-InfectionStatusNin] <string[]>]
- [[-CloudProviderProjectIdContains] <string[]>] [-Raw]
+ [[-CloudProviderProjectIdContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Login by API Token
 
 ```
 Set-SentinelOneUsersLoginByApiToken [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -59,10 +59,10 @@ function Get-SentinelOneCloudDetectionRules {
         The API ignores this field. It's kept for backward compatibility only, and will be removed in a future release. Example: "225494730938493804".
 
     .PARAMETER ScopeLevel
-        To filter by scope, enter one or more scopes, separated by commas. Example: "group".
+        To filter by scope, enter one or more scopes, separated by commas. Example: "site".
 
         Allowed values:
-        'group', 'global', 'site', 'account'
+        'site', 'account', 'group', 'global'
 
     .PARAMETER Severities
         The API ignores this field. It's kept for backward compatibility only, and will be removed in a future release. Example: "Info".
@@ -119,10 +119,10 @@ function Get-SentinelOneCloudDetectionRules {
         To filter by Rule ID, enter one or more Rule IDs, separated by commas. Example: "225494730938493804,225494730938493915".
 
     .PARAMETER Scopes
-        To filter by scope, enter one or more scopes, separated by commas. Example: "group".
+        To filter by scope, enter one or more scopes, separated by commas. Example: "site".
 
         Allowed values:
-        'group', 'global', 'site', 'account'
+        'site', 'account', 'group', 'global'
 
     .PARAMETER Status
         To filter by status, enter one or more statuses, separated by commas. Example: "Draft".
@@ -154,6 +154,15 @@ function Get-SentinelOneCloudDetectionRules {
         Allowed values:
         'events', 'correlation', 'uebafirstseen', 'scheduled'
 
+    .PARAMETER QueryLang
+        To filter by query language, enter one or more values (e.g. 1.0, 2.0), separated by commas. Example: "1.0".
+
+        Allowed values:
+        '1.0', '2.0'
+
+    .PARAMETER ExclusionIds
+        Filter by attached Detection Exclusion IDs. Returns rules attached to any of the specified exclusions. Example: "225494730938493804,225494730938493915".
+
     .PARAMETER NameContains
         Free-text filter by rule name. You can enter multiple values, separated by commas. Example: "Service Pack 1".
 
@@ -163,11 +172,29 @@ function Get-SentinelOneCloudDetectionRules {
     .PARAMETER CreatorContains
         Free-text filter by rule creator. You can enter multiple values, separated by commas. Example: "Service Pack 1".
 
+    .PARAMETER UpdaterContains
+        Free-text filter by last modifier. You can enter multiple values, separated by commas. Example: "john@example.com".
+
+    .PARAMETER ScopeNameContains
+        Free-text filter by scope name. You can enter multiple values, separated by commas. Example: "my-account".
+
     .PARAMETER S1qlContains
         Free-text filter by S1 query. You can enter multiple values, separated by commas. Example: "Service Pack 1".
 
     .PARAMETER Query
         Free-text filter by S1 query. You can enter multiple values, separated by commas. Example: "Service Pack 1".
+
+    .PARAMETER CreatedAtGte
+        Filter by created-at greater than or equal to a datetime. Example: "2018-02-27T04:49:26.257525Z".
+
+    .PARAMETER CreatedAtLte
+        Filter by created-at less than or equal to a datetime. Example: "2018-02-27T04:49:26.257525Z".
+
+    .PARAMETER UpdatedAtGte
+        Filter by last-modified greater than or equal to a datetime. Example: "2018-02-27T04:49:26.257525Z".
+
+    .PARAMETER UpdatedAtLte
+        Filter by last-modified less than or equal to a datetime. Example: "2018-02-27T04:49:26.257525Z".
 
     .PARAMETER FilterBy
         The API ignores this field. It's kept for backward compatibility only, and will be removed in a future release. Example: "Template".
@@ -187,6 +214,21 @@ function Get-SentinelOneCloudDetectionRules {
         If True and isLegacy is True, include rules whose logic is hidden. The query content will still be masked for non-privileged users.
 
         Default value: False
+
+    .PARAMETER PlatformRuleId
+        To filter by the platform rule the rules were created from, enter one or more platform rule IDs, separated by commas. Example: "225494730938493804,225494730938493915".
+
+    .PARAMETER RuleOrigin
+        The origin of the rules: "custom" for rules created by the user, "platform" for rules created from a Detection Library (platform) rule. When omitted, only custom rules are returned. Example: "custom".
+
+        Allowed values:
+        'custom', 'platform'
+
+    .PARAMETER ScopeInclusion
+        Which scopes to return rules from, relative to the requested scope: "all" returns the requested scope and everything above and below it, "selfAndDescendants" returns the requested scope and every level below it. When omitted, behaves as "all". Example: "all".
+
+        Allowed values:
+        'all', 'selfAndDescendants'
 
     .PARAMETER IncludeScheduledRules
         If True, includes scheduled rules. Requires isLegacy=false.
@@ -269,7 +311,7 @@ function Get-SentinelOneCloudDetectionRules {
         [string]$ScopeId,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('group', 'global', 'site', 'account')]
+        [ValidateSet('site', 'account', 'group', 'global')]
         [string]$ScopeLevel,
 
         [Parameter(Mandatory = $false)]
@@ -319,7 +361,7 @@ function Get-SentinelOneCloudDetectionRules {
         [string[]]$Ids,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('group', 'global', 'site', 'account')]
+        [ValidateSet('site', 'account', 'group', 'global')]
         [string[]]$Scopes,
 
         [Parameter(Mandatory = $false)]
@@ -345,6 +387,13 @@ function Get-SentinelOneCloudDetectionRules {
         [string[]]$QueryType,
 
         [Parameter(Mandatory = $false)]
+        [ValidateSet('1.0', '2.0')]
+        [string[]]$QueryLang,
+
+        [Parameter(Mandatory = $false)]
+        [string[]]$ExclusionIds,
+
+        [Parameter(Mandatory = $false)]
         [Alias('name__contains')]
         [string[]]$NameContains,
 
@@ -357,11 +406,35 @@ function Get-SentinelOneCloudDetectionRules {
         [string[]]$CreatorContains,
 
         [Parameter(Mandatory = $false)]
+        [Alias('updater__contains')]
+        [string[]]$UpdaterContains,
+
+        [Parameter(Mandatory = $false)]
+        [Alias('scopeName__contains')]
+        [string[]]$ScopeNameContains,
+
+        [Parameter(Mandatory = $false)]
         [Alias('s1ql__contains')]
         [string[]]$S1qlContains,
 
         [Parameter(Mandatory = $false)]
         [string[]]$Query,
+
+        [Parameter(Mandatory = $false)]
+        [Alias('createdAt__gte')]
+        [string]$CreatedAtGte,
+
+        [Parameter(Mandatory = $false)]
+        [Alias('createdAt__lte')]
+        [string]$CreatedAtLte,
+
+        [Parameter(Mandatory = $false)]
+        [Alias('updatedAt__gte')]
+        [string]$UpdatedAtGte,
+
+        [Parameter(Mandatory = $false)]
+        [Alias('updatedAt__lte')]
+        [string]$UpdatedAtLte,
 
         [Parameter(Mandatory = $false)]
         [ValidateSet('Template', 'Platform')]
@@ -375,6 +448,17 @@ function Get-SentinelOneCloudDetectionRules {
 
         [Parameter(Mandatory = $false)]
         [bool]$IncludeHiddenLogicRules,
+
+        [Parameter(Mandatory = $false)]
+        [string[]]$PlatformRuleId,
+
+        [Parameter(Mandatory = $false)]
+        [ValidateSet('custom', 'platform')]
+        [string]$RuleOrigin,
+
+        [Parameter(Mandatory = $false)]
+        [ValidateSet('all', 'selfAndDescendants')]
+        [string]$ScopeInclusion,
 
         [Parameter(Mandatory = $false)]
         [bool]$IncludeScheduledRules,
@@ -398,7 +482,7 @@ function Get-SentinelOneCloudDetectionRules {
         Write-Verbose "[ $FunctionName ] - Running the [ $($PSCmdlet.ParameterSetName) ] parameterSet"
 
         $ResourceUri = "/web/api/v2.1/cloud-detection/rules"
-        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters -NameMap @{ 'NameContains' = 'name__contains'; 'DescriptionContains' = 'description__contains'; 'CreatorContains' = 'creator__contains'; 'S1qlContains' = 's1ql__contains' }
+        $UriParameters = Get-SentinelOneUriParameter -BoundParameter $PSBoundParameters -NameMap @{ 'NameContains' = 'name__contains'; 'DescriptionContains' = 'description__contains'; 'CreatorContains' = 'creator__contains'; 'UpdaterContains' = 'updater__contains'; 'ScopeNameContains' = 'scopeName__contains'; 'S1qlContains' = 's1ql__contains'; 'CreatedAtGte' = 'createdAt__gte'; 'CreatedAtLte' = 'createdAt__lte'; 'UpdatedAtGte' = 'updatedAt__gte'; 'UpdatedAtLte' = 'updatedAt__lte' }
         if ($AllResults -and -not $PSBoundParameters.ContainsKey('Limit')) { $UriParameters['limit'] = 1000 }
 
         $InvokeParams = @{

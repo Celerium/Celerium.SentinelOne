@@ -21,7 +21,7 @@ Update Blocklist Item
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRestrictionsPut [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRestrictionsPut [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

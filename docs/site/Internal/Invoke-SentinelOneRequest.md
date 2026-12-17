@@ -23,7 +23,7 @@ Makes an API request to SentinelOne
 ```
 Invoke-SentinelOneRequest [[-Method] <string>] [-ResourceURI] <string> [[-UriFilter] <hashtable>]
  [[-MultiValueParameter] <string[]>] [[-Headers] <hashtable>] [[-Data] <Object>]
- [[-OutFile] <string>] [-AllResults] [-Raw] [-Destructive]
+ [[-OutFile] <string>] [-AllResults] [-Raw] [-Destructive] [<CommonParameters>]
 ```
 
 ## ALIASES

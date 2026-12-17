@@ -21,7 +21,7 @@ Request 2FA App
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersRequestApp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersRequestApp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

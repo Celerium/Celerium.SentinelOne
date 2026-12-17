@@ -21,7 +21,7 @@ Group Policy
 ### __AllParameterSets
 
 ```
-Get-SentinelOneGroupsPolicy [-GroupId] <string> [-Raw]
+Get-SentinelOneGroupsPolicy [-GroupId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

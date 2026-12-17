@@ -22,6 +22,7 @@ Stop Remote Profiling
 
 ```
 Set-SentinelOneAgentsActionsStopProfiling [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

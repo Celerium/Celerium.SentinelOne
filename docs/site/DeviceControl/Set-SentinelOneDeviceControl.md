@@ -21,7 +21,7 @@ Create Device Control Rule
 ### __AllParameterSets
 
 ```
-Set-SentinelOneDeviceControl [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneDeviceControl [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

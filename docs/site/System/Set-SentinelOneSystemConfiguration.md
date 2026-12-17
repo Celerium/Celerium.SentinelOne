@@ -22,6 +22,7 @@ Set System Config
 
 ```
 Set-SentinelOneSystemConfiguration [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

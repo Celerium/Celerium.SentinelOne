@@ -22,6 +22,7 @@ Get Notification Settings
 
 ```
 Get-SentinelOneSettingsNotifications [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

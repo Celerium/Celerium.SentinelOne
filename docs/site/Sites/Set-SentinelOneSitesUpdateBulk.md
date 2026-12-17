@@ -21,7 +21,7 @@ Update Sites
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSitesUpdateBulk [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSitesUpdateBulk [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -34,7 +34,7 @@ function Get-SentinelOneContentUpdatesInventory {
         The column to sort the results by. Example: "id".
 
         Allowed values:
-        'appliedAt', 'agentId', 'assetFamilyType', 'version', 'displayName'
+        'appliedAt', 'agentId', 'assetFamilyType', 'version', 'displayName', 'origin'
 
     .PARAMETER SortOrder
         Sort direction. Example: "asc".
@@ -98,7 +98,7 @@ function Get-SentinelOneContentUpdatesInventory {
         [bool]$SkipCount,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('appliedAt', 'agentId', 'assetFamilyType', 'version', 'displayName')]
+        [ValidateSet('appliedAt', 'agentId', 'assetFamilyType', 'version', 'displayName', 'origin')]
         [string]$SortBy,
 
         [Parameter(Mandatory = $false)]

@@ -22,6 +22,7 @@ Delete Service User
 
 ```
 Remove-SentinelOneServiceUsersById [-ServiceUserId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

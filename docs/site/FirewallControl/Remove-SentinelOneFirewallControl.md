@@ -22,6 +22,7 @@ Delete Rules
 
 ```
 Remove-SentinelOneFirewallControl [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

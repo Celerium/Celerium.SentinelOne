@@ -30,7 +30,7 @@ Get-SentinelOneExportRestrictions [[-AccountIds] <string[]>] [[-SiteIds] <string
  [[-Source] <string[]>] [[-UserIds] <string[]>] [[-Recommendations] <string[]>]
  [[-ValueContains] <string[]>] [[-DescriptionContains] <string[]>] [[-UserContains] <string[]>]
  [[-Types] <string[]>] [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>] [[-Imported] <bool[]>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -334,10 +334,10 @@ HelpMessage: ''
 ### -OsTypes
 
 List of Os types to filter by.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]

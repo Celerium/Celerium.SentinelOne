@@ -22,7 +22,7 @@ Add complete AD configuration
 
 ```
 Set-SentinelOneIdentityAdserviceAddCompleteAdConfiguration [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

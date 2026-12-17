@@ -22,7 +22,7 @@ Register Tunnel User
 
 ```
 Set-SentinelOneCnappVcsTunnelUser [-Data] <Object> [-ScopeType] <string> [-ScopeIds] <string> [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

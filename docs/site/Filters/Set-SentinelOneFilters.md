@@ -21,7 +21,7 @@ Save Filter
 ### __AllParameterSets
 
 ```
-Set-SentinelOneFilters [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneFilters [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

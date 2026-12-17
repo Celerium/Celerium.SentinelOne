@@ -22,6 +22,7 @@ Set AD FQDNs
 
 ```
 Set-SentinelOneSettingsActiveDirectoryScopeMapping [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

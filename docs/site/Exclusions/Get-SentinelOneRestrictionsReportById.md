@@ -21,7 +21,7 @@ Get Blocklist Import Validation Report
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRestrictionsReportById [-ReportId] <string> [-Raw]
+Get-SentinelOneRestrictionsReportById [-ReportId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

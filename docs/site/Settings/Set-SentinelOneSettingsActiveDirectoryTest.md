@@ -22,6 +22,7 @@ Test AD Settings
 
 ```
 Set-SentinelOneSettingsActiveDirectoryTest [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

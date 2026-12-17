@@ -22,6 +22,7 @@ Fetch filter count
 
 ```
 Get-SentinelOneCnappVcsFiltersCount [-ScopeType] <string> [-ScopeIds] <string> [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

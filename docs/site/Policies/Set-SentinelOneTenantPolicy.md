@@ -21,7 +21,7 @@ Update Global Policy
 ### __AllParameterSets
 
 ```
-Set-SentinelOneTenantPolicy [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneTenantPolicy [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

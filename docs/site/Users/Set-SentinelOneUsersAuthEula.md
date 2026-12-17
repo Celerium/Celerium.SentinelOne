@@ -21,7 +21,7 @@ Sign EULA
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersAuthEula [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersAuthEula [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

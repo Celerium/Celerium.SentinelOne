@@ -22,7 +22,7 @@ Fetch Files
 
 ```
 Set-SentinelOneAgentsActionsFetchFiles [-AgentId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

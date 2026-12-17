@@ -21,7 +21,7 @@ List saved searches
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSdlSavedSearches [[-Type] <string>] [-Raw]
+Get-SentinelOneSdlSavedSearches [[-Type] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

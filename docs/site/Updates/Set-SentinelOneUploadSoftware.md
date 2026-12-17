@@ -21,7 +21,7 @@ Upload System Package
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUploadSoftware [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUploadSoftware [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

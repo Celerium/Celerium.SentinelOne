@@ -21,7 +21,7 @@ Download from cloud
 ### __AllParameterSets
 
 ```
-Get-SentinelOneThreatsDownloadFromCloud [-ThreatId] <string> [-Raw]
+Get-SentinelOneThreatsDownloadFromCloud [-ThreatId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

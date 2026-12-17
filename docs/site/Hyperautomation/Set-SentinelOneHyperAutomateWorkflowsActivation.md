@@ -23,7 +23,7 @@ Activate a workflow version
 ```
 Set-SentinelOneHyperAutomateWorkflowsActivation [-WorkflowId] <string> [-VersionId] <string>
  [-GroupIds <string>] [-SiteIds <string>] [-AccountIds <string>] [-Cicdschema <string>]
- [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [-Data <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

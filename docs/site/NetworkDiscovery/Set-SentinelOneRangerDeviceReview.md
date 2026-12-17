@@ -22,6 +22,7 @@ Change Device Review in Bulk
 
 ```
 Set-SentinelOneRangerDeviceReview [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

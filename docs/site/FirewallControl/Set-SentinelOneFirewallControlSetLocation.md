@@ -22,6 +22,7 @@ Set Location
 
 ```
 Set-SentinelOneFirewallControlSetLocation [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

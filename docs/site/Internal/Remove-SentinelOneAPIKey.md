@@ -21,7 +21,7 @@ Removes the API token from the global variables
 ### Destroy (Default)
 
 ```
-Remove-SentinelOneAPIKey [-WhatIf] [-Confirm]
+Remove-SentinelOneAPIKey [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

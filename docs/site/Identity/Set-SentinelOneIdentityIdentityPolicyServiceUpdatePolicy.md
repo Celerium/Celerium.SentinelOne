@@ -22,7 +22,7 @@ Update Policy
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceUpdatePolicy [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

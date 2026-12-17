@@ -22,6 +22,7 @@ Reorder Rules
 
 ```
 Set-SentinelOneDeviceControlReorder [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

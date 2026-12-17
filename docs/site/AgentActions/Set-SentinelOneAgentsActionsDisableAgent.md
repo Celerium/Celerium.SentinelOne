@@ -22,6 +22,7 @@ Disable Agent
 
 ```
 Set-SentinelOneAgentsActionsDisableAgent [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

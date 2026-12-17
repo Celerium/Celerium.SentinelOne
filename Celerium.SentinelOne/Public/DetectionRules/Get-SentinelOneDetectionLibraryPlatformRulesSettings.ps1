@@ -9,10 +9,10 @@ function Get-SentinelOneDetectionLibraryPlatformRulesSettings {
         Get settings for Managed Detection Rules for the given scope
 
     .PARAMETER ScopeLevel
-        Scope level. Example: "group".
+        Scope level. Example: "site".
 
         Allowed values:
-        'group', 'global', 'site', 'account'
+        'site', 'account', 'group', 'global'
 
     .PARAMETER ScopeId
         The Account or Site ID, depending on the scope. Null if the scope is Global. Example: "225494730938493804".
@@ -21,7 +21,7 @@ function Get-SentinelOneDetectionLibraryPlatformRulesSettings {
         Returns the full API response (data, pagination, & errors) instead of only the data
 
     .EXAMPLE
-        Get-SentinelOneDetectionLibraryPlatformRulesSettings -ScopeLevel 'group'
+        Get-SentinelOneDetectionLibraryPlatformRulesSettings -ScopeLevel 'site'
 
         Returns the result of the /web/api/v2.1/detection-library/platform-rules/settings endpoint
 
@@ -38,7 +38,7 @@ function Get-SentinelOneDetectionLibraryPlatformRulesSettings {
     param (
         [Parameter(Mandatory = $true)]
         [ValidateNotNullOrEmpty()]
-        [ValidateSet('group', 'global', 'site', 'account')]
+        [ValidateSet('site', 'account', 'group', 'global')]
         [string]$ScopeLevel,
 
         [Parameter(Mandatory = $false)]

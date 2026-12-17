@@ -34,7 +34,7 @@ Get-SentinelOneExportExclusions [[-AccountIds] <string[]>] [[-SiteIds] <string[]
  [[-ApplicationNameContains] <string[]>] [[-InAppInventory] <bool>] [[-ModeType] <string>]
  [[-ChildProcess] <bool>] [[-ThreatType] <string[]>] [[-Engines] <string[]>]
  [[-InteractionLevel] <string[]>] [[-Conditions] <string[]>] [[-ExclusionNameContains] <string[]>]
- [[-NotRecommended] <string[]>] [[-ScopePathContains] <string[]>] [-Raw]
+ [[-NotRecommended] <string[]>] [[-ScopePathContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -574,10 +574,10 @@ HelpMessage: ''
 ### -OsTypes
 
 List of Os types to filter by.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]

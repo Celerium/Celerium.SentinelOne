@@ -25,6 +25,7 @@ Get-SentinelOneXdrGraphExplorerQueryManagementQuery [[-Skip] <long>] [[-GroupIds
  [[-SortOrder] <string>] [[-AccountIds] <string[]>] [[-Limit] <long>] [[-Version] <string>]
  [[-CountOnly] <bool>] [[-QueryType] <string>] [[-NameContains] <string>] [[-SiteIds] <string[]>]
  [[-Cursor] <string>] [[-SkipCount] <bool>] [[-SortBy] <string>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

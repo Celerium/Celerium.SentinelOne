@@ -27,7 +27,7 @@ Get-SentinelOneInstalledApplicationsCves [[-Skip] <long>] [[-Limit] <long>] [[-C
  [[-CveIds] <string[]>] [[-ApplicationIds] <string[]>] [[-CreatedAtLt] <string>]
  [[-CreatedAtGt] <string>] [[-CreatedAtLte] <string>] [[-CreatedAtGte] <string>]
  [[-UpdatedAtLt] <string>] [[-UpdatedAtGt] <string>] [[-UpdatedAtLte] <string>]
- [[-UpdatedAtGte] <string>] [-AllResults] [-Raw]
+ [[-UpdatedAtGte] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

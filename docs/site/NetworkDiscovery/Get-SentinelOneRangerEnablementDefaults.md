@@ -21,7 +21,7 @@ Features Configuration for New Sites
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRangerEnablementDefaults [[-AccountIds] <string[]>] [-Raw]
+Get-SentinelOneRangerEnablementDefaults [[-AccountIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

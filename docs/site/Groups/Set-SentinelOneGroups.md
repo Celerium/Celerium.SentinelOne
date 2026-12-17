@@ -21,7 +21,7 @@ Create Group
 ### __AllParameterSets
 
 ```
-Set-SentinelOneGroups [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneGroups [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

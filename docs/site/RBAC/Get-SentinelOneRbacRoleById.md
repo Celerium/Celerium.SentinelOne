@@ -26,7 +26,7 @@ Get-SentinelOneRbacRoleById [-RoleId] <string> [-AccountIds <string[]>] [-SiteId
  [-CreatedAtGt <string>] [-CreatedAtLte <string>] [-CreatedAtGte <string>]
  [-CreatedAtBetween <string>] [-UpdatedAtLt <string>] [-UpdatedAtGt <string>]
  [-UpdatedAtLte <string>] [-UpdatedAtGte <string>] [-UpdatedAtBetween <string>] [-Query <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

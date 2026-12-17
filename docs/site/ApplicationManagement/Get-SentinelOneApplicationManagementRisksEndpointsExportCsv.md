@@ -33,7 +33,7 @@ Get-SentinelOneApplicationManagementRisksEndpointsExportCsv [[-SiteIds] <string[
  [[-EndpointNameContains] <string[]>] [[-LastScanDateLte] <datetime>]
  [[-LastScanDateBetween] <string>] [[-EndpointTypes] <string[]>] [[-GroupIds] <string[]>]
  [[-OsTypes] <string[]>] [[-LastScanResults] <string[]>] [[-DaysFromDetection] <long>]
- [[-LastScanDateGte] <datetime>] [-Raw]
+ [[-LastScanDateGte] <datetime>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

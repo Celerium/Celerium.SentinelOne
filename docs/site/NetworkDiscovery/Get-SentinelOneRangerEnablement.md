@@ -28,6 +28,7 @@ Get-SentinelOneRangerEnablement [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <s
  [[-RoguesEnabled] <bool>] [[-ActiveAgentsLt] <long>] [[-ActiveAgentsLte] <long>]
  [[-ActiveAgentsGt] <long>] [[-ActiveAgentsGte] <long>] [[-ActiveAgentsBetween] <string>]
  [[-SiteName] <string>] [[-Ids] <string[]>] [[-SiteNameContains] <string[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

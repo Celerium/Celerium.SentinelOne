@@ -21,7 +21,7 @@ Update Ranks
 ### __AllParameterSets
 
 ```
-Set-SentinelOneGroupsRanks [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneGroupsRanks [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

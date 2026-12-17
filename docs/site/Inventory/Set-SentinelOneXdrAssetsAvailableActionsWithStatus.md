@@ -53,7 +53,7 @@ Set-SentinelOneXdrAssetsAvailableActionsWithStatus [[-TagsKeyContains] <string[]
  [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AgentAgentVersion] <string[]>] [[-AllTagsKeyExists] <string[]>]
  [[-InfectionStatusNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>]
- [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

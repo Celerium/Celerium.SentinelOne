@@ -22,7 +22,7 @@ Categories and counts
 
 ```
 Get-SentinelOneXdrAssetsCategories [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [-Raw]
+ [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

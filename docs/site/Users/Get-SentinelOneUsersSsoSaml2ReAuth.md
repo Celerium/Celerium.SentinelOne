@@ -21,7 +21,7 @@ Redirect to SSO for re-authentication
 ### __AllParameterSets
 
 ```
-Get-SentinelOneUsersSsoSaml2ReAuth [-Raw]
+Get-SentinelOneUsersSsoSaml2ReAuth [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

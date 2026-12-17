@@ -21,7 +21,7 @@ Upload CSV file
 ### __AllParameterSets
 
 ```
-Set-SentinelOneFiltersCsvFilter [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneFiltersCsvFilter [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Reject uninstall
 
 ```
 Set-SentinelOneAgentsActionsRejectUninstall [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Get Surfaces
 ### __AllParameterSets
 
 ```
-Get-SentinelOneDetectionLibrarySurfaces [-Raw]
+Get-SentinelOneDetectionLibrarySurfaces [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

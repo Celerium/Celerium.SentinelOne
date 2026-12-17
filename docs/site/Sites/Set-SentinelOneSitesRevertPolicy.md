@@ -22,6 +22,7 @@ Revert Policy
 
 ```
 Set-SentinelOneSitesRevertPolicy [-SiteId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

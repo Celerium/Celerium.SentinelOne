@@ -21,7 +21,7 @@ Import Unified Exclusions
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUnifiedExclusionsImport [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUnifiedExclusionsImport [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

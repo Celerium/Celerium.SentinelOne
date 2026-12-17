@@ -19,6 +19,7 @@ function Set-SentinelOneDetectionLibraryPlatformRulesDisable {
         - excludeIds (array) - List of entity ids to exclude from select_all
         - hideQuery (string) - To filter by hideQuery of the rule params.
         - labels (array) - To filter by labels.
+        - mdrCoverage (array) - To filter by MDR coverage labels associated with the rule.
         - mitreTactics (array) - To filter by sources associated with the rule.
         - name__contains (string) - To filter by a substring of the rule name
         - networkQuarantine (boolean) - True if the network quarantine is on.
@@ -30,6 +31,7 @@ function Set-SentinelOneDetectionLibraryPlatformRulesDisable {
         - scopeLevel (string) - To filter by scope, enter one or more scopes, separated by commas.
         - severities (array) - Severities
         - sources (array) - To filter by sources associated with the rule.
+        - statusReasons (array) - To filter by the rule status reason (matches rules whose status reason is any of the given values).
         - statuses (array) - Statuses
         - tags (array) - To filter by tags associated with the rule.
         - treatAsThreat (string) - Defines the Treat as a threat auto response. Undefined, Suspicious, or Malicious.

@@ -21,7 +21,7 @@ Delete Group
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneGroupsById [-GroupId] <string> [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneGroupsById [-GroupId] <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -7,7 +7,7 @@ function Get-SentinelOneThreats {
         The Get-SentinelOneThreats cmdlet invokes the GET method of the /web/api/v2.1/threats endpoint (Get Threats)
 
         Get data of threats that match the filter.
-        Best Practice: Use the filters. Each threat gives a number of data lines that will quickly fill the page limit.
+        Best Practice: Use the filters. Each threat gives a number of data lines that will quickly fill the page limit. When response caching is enabled, a nonempty X-Use-Cache header permits cached pagination totals: fresh for 30 seconds, up to 300 seconds old during refresh. Rows remain live; countOnly requests remain exact.
 
     .PARAMETER Skip
         Skip first number of items (0-1000). To iterate over more than 1000 items, use "cursor". Example: "150".
@@ -110,25 +110,25 @@ function Get-SentinelOneThreats {
         Included engines. Example: "reputation".
 
         Allowed values:
-        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
     .PARAMETER EnginesNin
         Excluded engines. Example: "reputation".
 
         Allowed values:
-        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
     .PARAMETER DetectionEngines
         Included engines. Example: "reputation".
 
         Allowed values:
-        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
     .PARAMETER DetectionEnginesNin
         Excluded engines. Example: "reputation".
 
         Allowed values:
-        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+        'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
     .PARAMETER Classifications
         List of threat classifications to search
@@ -167,16 +167,16 @@ function Get-SentinelOneThreats {
         'unknown', 'desktop', 'laptop', 'server', 'kubernetes node', 'storage', 'kubernetes pod', 'ecs task', 'kubernetes helper'
 
     .PARAMETER OsTypes
-        Included OS types. Example: "linux".
+        Included OS types. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER OsTypesNin
-        Excluded OS types. Example: "linux".
+        Excluded OS types. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER OsArchs
         Included OS Architectures. Example: "32 bit".
@@ -527,19 +527,19 @@ function Get-SentinelOneThreats {
         [string[]]$CollectionIds,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection')]
+        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents')]
         [string[]]$Engines,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection')]
+        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents')]
         [string[]]$EnginesNin,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection')]
+        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents')]
         [string[]]$DetectionEngines,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection')]
+        [ValidateSet('reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents')]
         [string[]]$DetectionEnginesNin,
 
         [Parameter(Mandatory = $false)]
@@ -571,11 +571,11 @@ function Get-SentinelOneThreats {
         [string[]]$AgentMachineTypesNin,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypesNin,
 
         [Parameter(Mandatory = $false)]

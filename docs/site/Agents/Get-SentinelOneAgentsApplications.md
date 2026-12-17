@@ -21,7 +21,7 @@ Applications
 ### __AllParameterSets
 
 ```
-Get-SentinelOneAgentsApplications [-Ids] <string[]> [-Raw]
+Get-SentinelOneAgentsApplications [-Ids] <string[]> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

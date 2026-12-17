@@ -22,6 +22,7 @@ Move to Console
 
 ```
 Set-SentinelOneAgentsActionsMoveToConsole [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

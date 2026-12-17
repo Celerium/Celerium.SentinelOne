@@ -22,7 +22,7 @@ Update Config Override
 
 ```
 Set-SentinelOneConfigOverrideById [-OverrideId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

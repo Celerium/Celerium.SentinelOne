@@ -21,7 +21,7 @@ Test the SentinelOne API token
 ### Test (Default)
 
 ```
-Test-SentinelOneAPIKey [[-BaseUri] <string>]
+Test-SentinelOneAPIKey [[-BaseUri] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

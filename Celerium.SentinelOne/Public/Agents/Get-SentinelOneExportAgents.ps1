@@ -78,16 +78,16 @@ function Get-SentinelOneExportAgents {
         '32 bit', '64 bit', 'ARM64'
 
     .PARAMETER OsTypes
-        Included OS types. Example: "linux".
+        Included OS types. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER OsTypesNin
-        Not included OS types. Example: "linux".
+        Not included OS types. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER ScanStatuses
         Included scan statuses. Example: "started,aborted".
@@ -153,7 +153,7 @@ function Get-SentinelOneExportAgents {
         Included pending user actions. Example: "reboot_needed,upgrade_needed".
 
         Allowed values:
-        'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
+        'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'prompt_security_certificate_missing', 'prompt_security_certificate_expired', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
 
     .PARAMETER MissingPermissions
         Included missing permissions. Example: "user_action_needed_bluetooth_per,user_action_needed_fda_helper".
@@ -165,7 +165,7 @@ function Get-SentinelOneExportAgents {
         Excluded pending user actions. Example: "reboot_needed,upgrade_needed".
 
         Allowed values:
-        'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
+        'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'prompt_security_certificate_missing', 'prompt_security_certificate_expired', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
 
     .PARAMETER MissingPermissionsNin
         Excluded missing permissions. Example: "user_action_needed_bluetooth_per,user_action_needed_fda_helper".
@@ -309,10 +309,10 @@ function Get-SentinelOneExportAgents {
         Include only Agents using PAC file for proxy configuration. Accepts true, false, or none (for not reported).
 
     .PARAMETER ProxyMethod
-        Filter by proxy method: Auto, System, User, Custom, or null (not set/not reported). Example: "null,Auto,System,User,Custom".
+        Filter by proxy method: Auto, System, User, Custom, None, Not Reported. Example: "Not Reported,None,Auto,System,User,Custom".
 
     .PARAMETER ProxyMethodNin
-        Exclude by proxy method: Auto, System, User, Custom, or null (not set/not reported). Example: "null,Auto,System,User,Custom".
+        Exclude by proxy method: Auto, System, User, Custom, None, Not Reported. Example: "Not Reported,None,Auto,System,User,Custom".
 
     .PARAMETER IsMgmtProxyEnabled
         Include only Agents using mgmt proxy. Accepts true, false, or none (for not reported).
@@ -807,11 +807,11 @@ function Get-SentinelOneExportAgents {
         [string[]]$OsArchesNin,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypesNin,
 
         [Parameter(Mandatory = $false)]
@@ -866,7 +866,7 @@ function Get-SentinelOneExportAgents {
         [string]$CpuCountBetween,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights')]
+        [ValidateSet('none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'prompt_security_certificate_missing', 'prompt_security_certificate_expired', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights')]
         [string[]]$UserActionsNeeded,
 
         [Parameter(Mandatory = $false)]
@@ -874,7 +874,7 @@ function Get-SentinelOneExportAgents {
         [string[]]$MissingPermissions,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights')]
+        [ValidateSet('none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'prompt_security_certificate_missing', 'prompt_security_certificate_expired', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights')]
         [string[]]$UserActionsNeededNin,
 
         [Parameter(Mandatory = $false)]

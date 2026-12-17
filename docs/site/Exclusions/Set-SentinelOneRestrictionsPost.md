@@ -21,7 +21,7 @@ Create Blocklist Item
 ### __AllParameterSets
 
 ```
-Set-SentinelOneRestrictionsPost [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneRestrictionsPost [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

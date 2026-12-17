@@ -22,7 +22,7 @@ Approve/decline pending execution
 
 ```
 Set-SentinelOneRemoteScriptsPendingExecutionsById [-PendingExecutionId] <string> [-Data <Object>]
- [-Raw] [-WhatIf] [-Confirm]
+ [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

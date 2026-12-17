@@ -25,7 +25,7 @@ Get-SentinelOneAgentsTagsFiltersCount [[-SiteIds] <string[]>] [[-AccountIds] <st
  [[-GroupIds] <string[]>] [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>] [[-Ids] <string[]>]
  [[-KeyContains] <string[]>] [[-Query] <string>] [[-Key] <string>] [[-Value] <string>]
  [[-Description] <string>] [[-ScopePath] <string>] [[-CreatedBy] <string>] [[-UpdatedBy] <string>]
- [[-ValueContains] <string[]>] [-Raw]
+ [[-ValueContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

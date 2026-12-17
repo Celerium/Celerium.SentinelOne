@@ -22,7 +22,7 @@ Gets a guardrails configuration for a given scope
 
 ```
 Get-SentinelOneRemoteScriptsGuardrailsConfiguration [-ScopeId] <string> [-ScopeLevel] <string>
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

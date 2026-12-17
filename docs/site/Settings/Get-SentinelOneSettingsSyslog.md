@@ -22,6 +22,7 @@ Get Syslog Settings
 
 ```
 Get-SentinelOneSettingsSyslog [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

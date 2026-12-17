@@ -23,6 +23,7 @@ Delete graph query
 ```
 Remove-SentinelOneXdrGraphExplorerQueryManagementQueryById [-QueryId] <string>
  [-AccountIds <string[]>] [-SiteIds <string[]>] [-GroupIds <string[]>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

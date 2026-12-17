@@ -24,13 +24,13 @@ Get Service Users / Get Service User
 Get-SentinelOneServiceUsers [-Skip <long>] [-Limit <long>] [-Cursor <string>] [-CountOnly <bool>]
  [-SkipCount <bool>] [-SortBy <string>] [-SortOrder <string>] [-SiteIds <string[]>]
  [-AccountIds <string[]>] [-Ids <string[]>] [-Query <string>] [-RoleIds <string[]>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Get-SentinelOneServiceUsers [-ServiceUserId] <string> [-Raw]
+Get-SentinelOneServiceUsers [-ServiceUserId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

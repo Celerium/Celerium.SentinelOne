@@ -29,7 +29,7 @@ Get-SentinelOneDeviceControlEvents [[-Skip] <long>] [[-Limit] <long>] [[-Cursor]
  [[-EventIds] <string[]>] [[-Interfaces] <string[]>] [[-DeviceClasses] <string[]>]
  [[-ServiceClasses] <string[]>] [[-VendorIds] <string[]>] [[-ProductIds] <string[]>]
  [[-Uids] <string[]>] [[-EventTypes] <string[]>] [[-AccessPermissions] <string[]>]
- [[-AgentIds] <string[]>] [[-DeviceIds] <string[]>] [-AllResults] [-Raw]
+ [[-AgentIds] <string[]>] [[-DeviceIds] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -460,7 +460,7 @@ List of interfaces to filter by.
 Example: "USB".
 
 Allowed values:
-'USB', 'Bluetooth', 'Thunderbolt', 'SDCard'
+'USB', 'Bluetooth', 'Thunderbolt', 'SDCard', 'DiskDrive'
 
 ```yaml
 Type: System.String[]

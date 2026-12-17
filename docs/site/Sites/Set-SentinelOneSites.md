@@ -21,7 +21,7 @@ Create Site
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSites [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSites [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Detach Policy Inheritance
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceDetachInheritance [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

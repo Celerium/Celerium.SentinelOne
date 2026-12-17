@@ -37,10 +37,10 @@ function Get-SentinelOneDetectionLibraryPlatformRules {
         The Account, Site, or Group ID, depending on the scope. Null if the scope is Global. Example: "225494730938493804".
 
     .PARAMETER ScopeLevel
-        To filter by scope, enter one or more scopes, separated by commas. Example: "group".
+        To filter by scope, enter one or more scopes, separated by commas. Example: "site".
 
         Allowed values:
-        'group', 'global', 'site', 'account'
+        'site', 'account', 'group', 'global'
 
     .PARAMETER Severities
         Severities. Example: "Info".
@@ -59,6 +59,9 @@ function Get-SentinelOneDetectionLibraryPlatformRules {
 
         Allowed values:
         'Activating', 'Active', 'Disabling', 'Disabled'
+
+    .PARAMETER StatusReasons
+        To filter by the rule status reason (matches rules whose status reason is any of the given values).
 
     .PARAMETER MitreTactics
         To filter by sources associated with the rule.
@@ -92,6 +95,12 @@ function Get-SentinelOneDetectionLibraryPlatformRules {
 
     .PARAMETER ActiveResponse
         The active response status for the rule.
+
+    .PARAMETER MdrCoverage
+        To filter by MDR coverage labels associated with the rule.
+
+        Allowed values:
+        'noMdrCoverage', 'vigilanceMdr', 'singularityWayfinderMdr'
 
     .PARAMETER AllResults
         Returns all items from the endpoint by following the pagination cursor
@@ -154,7 +163,7 @@ function Get-SentinelOneDetectionLibraryPlatformRules {
         [string]$ScopeId,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('group', 'global', 'site', 'account')]
+        [ValidateSet('site', 'account', 'group', 'global')]
         [string]$ScopeLevel,
 
         [Parameter(Mandatory = $false)]
@@ -170,6 +179,9 @@ function Get-SentinelOneDetectionLibraryPlatformRules {
         [Parameter(Mandatory = $false)]
         [ValidateSet('Activating', 'Active', 'Disabling', 'Disabled')]
         [string[]]$Statuses,
+
+        [Parameter(Mandatory = $false)]
+        [string[]]$StatusReasons,
 
         [Parameter(Mandatory = $false)]
         [string[]]$MitreTactics,
@@ -201,6 +213,10 @@ function Get-SentinelOneDetectionLibraryPlatformRules {
 
         [Parameter(Mandatory = $false)]
         [bool]$ActiveResponse,
+
+        [Parameter(Mandatory = $false)]
+        [ValidateSet('noMdrCoverage', 'vigilanceMdr', 'singularityWayfinderMdr')]
+        [string[]]$MdrCoverage,
 
         [Parameter(Mandatory = $false)]
         [switch]$AllResults,

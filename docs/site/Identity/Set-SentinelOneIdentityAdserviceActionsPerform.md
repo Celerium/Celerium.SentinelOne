@@ -22,7 +22,7 @@ Perform unified action
 
 ```
 Set-SentinelOneIdentityAdserviceActionsPerform [-Data] <Object> [-ActionType] <string>
- [[-AccountIds] <string>] [[-SiteIds] <string>] [-Raw] [-WhatIf] [-Confirm]
+ [[-AccountIds] <string>] [[-SiteIds] <string>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

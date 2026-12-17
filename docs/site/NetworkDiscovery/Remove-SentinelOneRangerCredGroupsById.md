@@ -22,6 +22,7 @@ Delete Cred Group
 
 ```
 Remove-SentinelOneRangerCredGroupsById [-CredGroupId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

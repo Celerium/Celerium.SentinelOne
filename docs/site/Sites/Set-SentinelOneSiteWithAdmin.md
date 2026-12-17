@@ -21,7 +21,7 @@ Create Site and User
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSiteWithAdmin [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSiteWithAdmin [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

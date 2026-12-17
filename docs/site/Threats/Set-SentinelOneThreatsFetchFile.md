@@ -21,7 +21,7 @@ Fetch Threat File
 ### __AllParameterSets
 
 ```
-Set-SentinelOneThreatsFetchFile [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneThreatsFetchFile [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Reset 2FA
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersReset2fa [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersReset2fa [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

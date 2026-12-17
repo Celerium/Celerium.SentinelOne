@@ -22,6 +22,7 @@ Get Unprotected Endpoints Discovery Settings
 
 ```
 Get-SentinelOneRoguesSettings [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

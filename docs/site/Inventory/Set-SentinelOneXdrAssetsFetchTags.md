@@ -55,7 +55,7 @@ Set-SentinelOneXdrAssetsFetchTags [[-TagsKeyContains] <string[]>]
  [[-CloudTagsKeyContains] <string[]>] [[-TagsKeyValueNin] <string[]>]
  [[-AgentAgentVersion] <string[]>] [[-AllTagsKeyExists] <string[]>] [[-Cursor] <string>]
  [[-InfectionStatusNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>]
- [[-Data] <Object>] [-AllResults] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-AllResults] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

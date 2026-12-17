@@ -30,7 +30,7 @@ Get-SentinelOneApplicationManagementRisksCves [[-SiteIds] <string[]>] [[-SortOrd
  [[-SkipCount] <bool>] [[-PublishedDateLte] <datetime>] [[-ReportConfidence] <string[]>]
  [[-CountOnly] <bool>] [[-ApplicationVersions] <string[]>] [[-CveIdContains] <string[]>]
  [[-GroupIds] <string[]>] [[-AnalystVerdict] <string[]>] [[-ExploitCodeMaturity] <string[]>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -24,7 +24,7 @@ Has Child Scopes
 Get-SentinelOneTasksConfigurationHasExplicitSubscope [-TaskType] <string> [[-Skip] <long>]
  [[-Limit] <long>] [[-Cursor] <string>] [[-CountOnly] <bool>] [[-SkipCount] <bool>]
  [[-SortBy] <string>] [[-SortOrder] <string>] [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [[-Tenant] <bool>] [-AllResults] [-Raw]
+ [[-GroupIds] <string[]>] [[-Tenant] <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

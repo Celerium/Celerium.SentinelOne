@@ -21,7 +21,7 @@ title: Set-SentinelOneDvInitQuery
 ### __AllParameterSets
 
 ```
-Set-SentinelOneDvInitQuery [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneDvInitQuery [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

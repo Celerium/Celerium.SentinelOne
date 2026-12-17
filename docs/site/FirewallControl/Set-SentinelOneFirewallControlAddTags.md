@@ -22,6 +22,7 @@ Add Rule Tags
 
 ```
 Set-SentinelOneFirewallControlAddTags [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

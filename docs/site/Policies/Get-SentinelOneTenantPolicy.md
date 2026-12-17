@@ -21,7 +21,7 @@ Global Policy
 ### __AllParameterSets
 
 ```
-Get-SentinelOneTenantPolicy [-Raw]
+Get-SentinelOneTenantPolicy [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

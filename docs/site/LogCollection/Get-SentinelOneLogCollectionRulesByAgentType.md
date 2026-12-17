@@ -37,7 +37,7 @@ Get-SentinelOneLogCollectionRulesByAgentType [-AgentType] <string> [-Skip <long>
  [-CollectionPathOrChannel <string>] [-CollectionPathsOrChannel <string[]>]
  [-CollectionPathOrChannelContains <string[]>] [-EventIds <string[]>] [-EventIdsContains <string[]>]
  [-WelExcludedIdsContains <string[]>] [-IncludeParents <bool>] [-IncludeChildren <bool>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

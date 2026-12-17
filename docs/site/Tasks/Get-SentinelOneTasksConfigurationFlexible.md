@@ -22,7 +22,7 @@ Get Task Configuration (Flexible MW)
 
 ```
 Get-SentinelOneTasksConfigurationFlexible [-TaskType] <string> [[-AccountIds] <string[]>]
- [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [[-Tenant] <bool>] [-Raw]
+ [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [[-Tenant] <bool>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Start collection of Forensics artifacts according to specified profile
 
 ```
 Set-SentinelOneRemoteOpsForensicsStartCollection [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Test Microsoft Settings
 
 ```
 Set-SentinelOneSettingsMicrosoftTest [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

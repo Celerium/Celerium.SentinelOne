@@ -22,7 +22,7 @@ Assets using POST
 
 ```
 Set-SentinelOneXdrAssets [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [[-GroupIds] <string[]>]
- [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

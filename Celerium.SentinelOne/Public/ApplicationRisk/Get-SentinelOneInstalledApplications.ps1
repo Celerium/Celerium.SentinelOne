@@ -55,16 +55,16 @@ function Get-SentinelOneInstalledApplications {
         Filter by application IDs. Example: "225494730938493804,225494730938493915".
 
     .PARAMETER OsTypes
-        Filter by OS types. Example: "linux".
+        Filter by OS types. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER OsTypesNin
-        Filter not by OS types. Example: "linux".
+        Filter not by OS types. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER AgentMachineTypes
         Filter by endpoint machine types. Example: "unknown".
@@ -201,11 +201,11 @@ function Get-SentinelOneInstalledApplications {
         [string[]]$Ids,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypesNin,
 
         [Parameter(Mandatory = $false)]

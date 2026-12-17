@@ -21,7 +21,7 @@ Delete Filter
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneFiltersById [-FilterId] <string> [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneFiltersById [-FilterId] <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

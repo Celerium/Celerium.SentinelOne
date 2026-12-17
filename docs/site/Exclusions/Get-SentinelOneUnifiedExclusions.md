@@ -33,9 +33,10 @@ Get-SentinelOneUnifiedExclusions [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <
  [[-NotRecommended] <string[]>] [[-Warnings] <string[]>] [[-PathExclusionTypes] <string[]>]
  [[-ThreatType] <string[]>] [[-Engines] <string[]>] [[-InteractionLevel] <string[]>]
  [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>] [[-Imported] <bool>]
- [[-Conditions] <string[]>] [[-ChildProcess] <bool>] [[-InAppInventory] <bool>]
- [[-ExclusionNameContains] <string[]>] [[-ApplicationNameContains] <string[]>]
- [[-ValueContains] <string[]>] [[-PodNameContains] <string[]>] [[-ContainerNameContains] <string[]>]
+ [[-Conditions] <string[]>] [[-ChildProcess] <bool>] [[-ChildProcessIn] <string[]>]
+ [[-InAppInventory] <bool>] [[-ExclusionNameContains] <string[]>]
+ [[-ApplicationNameContains] <string[]>] [[-ValueContains] <string[]>]
+ [[-PodNameContains] <string[]>] [[-ContainerNameContains] <string[]>]
  [[-NamespaceContains] <string[]>] [[-Sha256ImageContains] <string[]>]
  [[-FullImageNameContains] <string[]>] [[-LabelsKeyContains] <string[]>]
  [[-LabelsValueContains] <string[]>] [[-CmdlineValueContains] <string[]>]
@@ -44,7 +45,8 @@ Get-SentinelOneUnifiedExclusions [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <
  [[-HasTags] <bool>] [[-TagIds] <string[]>] [[-CountsFor] <string>] [[-TagsByGroup] <string>]
  [[-HasTagsByGroup] <bool>] [[-LastHitLt] <string>] [[-LastHitLte] <string>]
  [[-LastHitBetween] <string>] [[-Hits30dBetween] <string>] [[-Hits90dBetween] <string>]
- [[-HitsAllTimeBetween] <string>] [-AllResults] [-Raw]
+ [[-HitsAllTimeBetween] <string>] [[-HygieneFindings] <string[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -147,7 +149,7 @@ Aliases:
 - applicationName__contains
 ParameterSets:
 - Name: (All)
-  Position: 42
+  Position: 43
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -161,6 +163,7 @@ HelpMessage: ''
 
 Indicates if the exclusion applies to child processes or not.
 You can filter by this.
+Include "N/A" to also match exclusions this field doesn't apply to.
 
 ```yaml
 Type: System.Boolean
@@ -170,6 +173,34 @@ Aliases: []
 ParameterSets:
 - Name: (All)
   Position: 39
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ChildProcessIn
+
+List of child-process values to filter by, e.g.
+True,False,N/A.
+Prefer this over the singular childProcess param when N/A must be included.
+Example: "True".
+
+Allowed values:
+'True', 'False', 'N/A'
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases:
+- childProcess__in
+ParameterSets:
+- Name: (All)
+  Position: 40
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -191,7 +222,7 @@ Aliases:
 - cmdlineValue__contains
 ParameterSets:
 - Name: (All)
-  Position: 51
+  Position: 52
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -238,7 +269,7 @@ Aliases:
 - containerName__contains
 ParameterSets:
 - Name: (All)
-  Position: 45
+  Position: 46
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -283,7 +314,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 60
+  Position: 61
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -420,7 +451,7 @@ Aliases:
 - creator__contains
 ParameterSets:
 - Name: (All)
-  Position: 55
+  Position: 56
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -465,7 +496,7 @@ Aliases:
 - description__contains
 ParameterSets:
 - Name: (All)
-  Position: 53
+  Position: 54
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -478,10 +509,11 @@ HelpMessage: ''
 ### -Engines
 
 List of engines to filter by.
+Include "N/A" to also match exclusions this field doesn't apply to.
 Example: "suppress".
 
 Allowed values:
-'suppress', 'suppress_dfi_only', 'suppress_dynamic_only', 'suppress_app_control', 'suppress_drift_detection', 'ad_secure_ep'
+'suppress', 'suppress_dfi_only', 'suppress_dynamic_only', 'suppress_app_control', 'suppress_drift_detection', 'ad_secure_ep', 'N/A'
 
 ```yaml
 Type: System.String[]
@@ -533,7 +565,7 @@ Aliases:
 - exclusionName__contains
 ParameterSets:
 - Name: (All)
-  Position: 41
+  Position: 42
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -555,7 +587,7 @@ Aliases:
 - fullImageName__contains
 ParameterSets:
 - Name: (All)
-  Position: 48
+  Position: 49
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -598,7 +630,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 58
+  Position: 59
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -619,7 +651,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 62
+  Position: 63
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -642,7 +674,7 @@ Aliases:
 - hits30d__between
 ParameterSets:
 - Name: (All)
-  Position: 66
+  Position: 67
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -665,7 +697,7 @@ Aliases:
 - hits90d__between
 ParameterSets:
 - Name: (All)
-  Position: 67
+  Position: 68
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -688,7 +720,34 @@ Aliases:
 - hitsAllTime__between
 ParameterSets:
 - Name: (All)
-  Position: 68
+  Position: 69
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -HygieneFindings
+
+List of hygiene findings to filter by.
+Matches exclusions that have ANY (not all) of the given findings.
+In addition to the stored finding values (RISKY, REDUNDANT, STALE), accepts the HEALTHY sentinel, which matches exclusions with an empty hygieneFindings array.
+Example: "RISKY".
+
+Allowed values:
+'RISKY', 'REDUNDANT', 'STALE', 'HEALTHY'
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: 70
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -776,7 +835,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 40
+  Position: 41
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -831,10 +890,11 @@ HelpMessage: ''
 ### -InteractionLevel
 
 List of interaction levels to filter by.
+Include "N/A" to also match exclusions this field doesn't apply to.
 Example: "disable_all_monitors".
 
 Allowed values:
-'disable_all_monitors', 'disable_in_process_monitor', 'identity_only'
+'disable_all_monitors', 'disable_in_process_monitor', 'identity_only', 'N/A'
 
 ```yaml
 Type: System.String[]
@@ -865,7 +925,7 @@ Aliases:
 - labelsKey__contains
 ParameterSets:
 - Name: (All)
-  Position: 49
+  Position: 50
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -887,7 +947,7 @@ Aliases:
 - labelsValue__contains
 ParameterSets:
 - Name: (All)
-  Position: 50
+  Position: 51
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -910,7 +970,7 @@ Aliases:
 - lastHit__between
 ParameterSets:
 - Name: (All)
-  Position: 65
+  Position: 66
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -933,7 +993,7 @@ Aliases:
 - lastHit__lt
 ParameterSets:
 - Name: (All)
-  Position: 63
+  Position: 64
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -956,7 +1016,7 @@ Aliases:
 - lastHit__lte
 ParameterSets:
 - Name: (All)
-  Position: 64
+  Position: 65
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1020,11 +1080,12 @@ HelpMessage: ''
 
 ### -ModeType
 
-List of Exclusion Type to filter by: suppression, agent_interoperability, or binary_vault .
+List of Exclusion Type to filter by: suppression, agent_interoperability, or binary_vault.
+Include "N/A" to also match exclusions this field doesn't apply to.
 Example: "all".
 
 Allowed values:
-'all', 'suppression', 'agent_interoperability', 'binary_vault', 'endpoint'
+'all', 'suppression', 'agent_interoperability', 'binary_vault', 'endpoint', 'N/A'
 
 ```yaml
 Type: System.String[]
@@ -1055,7 +1116,7 @@ Aliases:
 - namespace__contains
 ParameterSets:
 - Name: (All)
-  Position: 46
+  Position: 47
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1093,10 +1154,10 @@ HelpMessage: ''
 ### -OsTypes
 
 List of OS types to filter by.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]
@@ -1119,10 +1180,11 @@ HelpMessage: ''
 
 List of excluded paths in an exclusion to filter by.
 Applies only to EDR exclusions of type path.
+Include "N/A" to also match exclusions this field doesn't apply to.
 Example: "file".
 
 Allowed values:
-'file', 'folder', 'subfolders'
+'file', 'folder', 'subfolders', 'N/A'
 
 ```yaml
 Type: System.String[]
@@ -1153,7 +1215,7 @@ Aliases:
 - pathValue__contains
 ParameterSets:
 - Name: (All)
-  Position: 52
+  Position: 53
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1175,7 +1237,7 @@ Aliases:
 - podName__contains
 ParameterSets:
 - Name: (All)
-  Position: 44
+  Position: 45
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1218,7 +1280,7 @@ Aliases:
 - scopePath__contains
 ParameterSets:
 - Name: (All)
-  Position: 56
+  Position: 57
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1240,7 +1302,7 @@ Aliases:
 - sha256Image__contains
 ParameterSets:
 - Name: (All)
-  Position: 47
+  Position: 48
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1322,7 +1384,7 @@ The column to sort the results by.
 Example: "id".
 
 Allowed values:
-'id', 'createdAt', 'updatedAt', 'source', 'description', 'osType', 'scope', 'userName', 'creatorName', 'scopePath', 'notRecommended', 'interactionLevel', 'childProcess', 'reason', 'user', 'threatType', 'engines', 'exclusionName', 'modeType', 'inAppInventory', 'lastHit', 'hits30d', 'hits90d', 'hitsAllTime'
+'id', 'createdAt', 'updatedAt', 'source', 'description', 'osType', 'scope', 'userName', 'creatorName', 'scopePath', 'notRecommended', 'interactionLevel', 'childProcess', 'reason', 'user', 'threatType', 'engines', 'exclusionName', 'modeType', 'inAppInventory', 'lastHit', 'hits30d', 'hits90d', 'hitsAllTime', 'hygieneFindings'
 
 ```yaml
 Type: System.String
@@ -1403,7 +1465,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 59
+  Position: 60
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1427,7 +1489,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 57
+  Position: 58
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1451,7 +1513,7 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
-  Position: 61
+  Position: 62
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1634,7 +1696,7 @@ Aliases:
 - user__contains
 ParameterSets:
 - Name: (All)
-  Position: 54
+  Position: 55
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false
@@ -1678,7 +1740,7 @@ Aliases:
 - value__contains
 ParameterSets:
 - Name: (All)
-  Position: 43
+  Position: 44
   IsRequired: false
   ValueFromPipeline: false
   ValueFromPipelineByPropertyName: false

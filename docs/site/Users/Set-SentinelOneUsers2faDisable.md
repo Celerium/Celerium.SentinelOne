@@ -21,7 +21,7 @@ Disable 2FA
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsers2faDisable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsers2faDisable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

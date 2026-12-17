@@ -22,6 +22,7 @@ Reorder Policies
 
 ```
 Set-SentinelOneUpgradePolicyReorder [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

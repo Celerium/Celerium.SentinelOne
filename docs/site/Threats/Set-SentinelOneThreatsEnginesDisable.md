@@ -22,6 +22,7 @@ Disable Engines
 
 ```
 Set-SentinelOneThreatsEnginesDisable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

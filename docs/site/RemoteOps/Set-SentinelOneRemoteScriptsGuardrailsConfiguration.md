@@ -22,6 +22,7 @@ Updates or inserts (if record does not exist) a guardrails configuration
 
 ```
 Set-SentinelOneRemoteScriptsGuardrailsConfiguration [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

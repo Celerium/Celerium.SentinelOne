@@ -22,6 +22,7 @@ Get SMS Settings
 
 ```
 Get-SentinelOneSettingsSms [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

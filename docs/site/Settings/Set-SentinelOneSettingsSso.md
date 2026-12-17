@@ -21,7 +21,7 @@ Set SSO Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSettingsSso [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSettingsSso [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

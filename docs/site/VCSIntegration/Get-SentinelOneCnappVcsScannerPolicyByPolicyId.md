@@ -22,7 +22,7 @@ Get a VCS and CICD scanner policy
 
 ```
 Get-SentinelOneCnappVcsScannerPolicyByPolicyId [-PolicyId] <string> -ScopeType <string>
- -ScopeIds <string> [-Raw]
+ -ScopeIds <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

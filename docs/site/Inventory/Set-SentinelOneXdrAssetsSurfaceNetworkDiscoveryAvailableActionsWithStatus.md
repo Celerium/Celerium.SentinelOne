@@ -57,7 +57,7 @@ Set-SentinelOneXdrAssetsSurfaceNetworkDiscoveryAvailableActionsWithStatus
  [[-AssetStatus] <string[]>] [[-EppUnsupportedUnknownNin] <string[]>] [[-DomainNin] <string[]>]
  [[-TagsKeyValueNin] <string[]>] [[-AllTagsKeyExists] <string[]>] [[-Domain] <string[]>]
  [[-OsFamilyNin] <string[]>] [[-InfectionStatusNin] <string[]>] [[-OsNameVersion] <string[]>]
- [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

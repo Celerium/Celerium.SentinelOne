@@ -22,7 +22,7 @@ List Access Tokens
 
 ```
 Get-SentinelOneAgentArtifactsToken [[-ScopeLevel] <string>] [[-ScopeId] <long>] [[-Limit] <long>]
- [[-Offset] <long>] [-Raw]
+ [[-Offset] <long>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

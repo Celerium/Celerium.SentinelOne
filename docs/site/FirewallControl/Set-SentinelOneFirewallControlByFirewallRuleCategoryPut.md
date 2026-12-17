@@ -22,7 +22,7 @@ Update Firewall Rule
 
 ```
 Set-SentinelOneFirewallControlByFirewallRuleCategoryPut [-FirewallRuleCategory] <string>
- [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [-Data <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

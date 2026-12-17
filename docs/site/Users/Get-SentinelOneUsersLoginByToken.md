@@ -22,7 +22,7 @@ Login by Token
 
 ```
 Get-SentinelOneUsersLoginByToken [-Token] <string> [[-RemovedSavedScope] <string>]
- [[-RedirectTo] <string>] [[-RedirectToParams] <string>] [-Raw]
+ [[-RedirectTo] <string>] [[-RedirectToParams] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

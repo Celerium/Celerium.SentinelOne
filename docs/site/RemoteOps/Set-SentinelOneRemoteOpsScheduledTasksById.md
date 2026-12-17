@@ -22,7 +22,7 @@ Update existing Scheduled task
 
 ```
 Set-SentinelOneRemoteOpsScheduledTasksById [-ScheduledTaskId] <string> [-Data <Object>] [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

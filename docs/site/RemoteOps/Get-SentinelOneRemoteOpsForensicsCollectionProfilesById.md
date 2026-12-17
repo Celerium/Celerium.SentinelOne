@@ -22,6 +22,7 @@ Get Collection profile by ID
 
 ```
 Get-SentinelOneRemoteOpsForensicsCollectionProfilesById [-ProfileId] <string> [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

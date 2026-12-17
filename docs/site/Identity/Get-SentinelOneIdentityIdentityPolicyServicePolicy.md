@@ -24,7 +24,7 @@ Get Policy List
 Get-SentinelOneIdentityIdentityPolicyServicePolicy [-Limit] <long> [[-AccountIds] <string>]
  [[-SiteIds] <string>] [[-GroupIds] <string>] [[-Cursor] <string>] [[-SortBy] <string>]
  [[-SortOrder] <string>] [[-Query] <string>] [[-Status] <string>] [[-ApplyOnWindowsServer] <string>]
- [[-Scope] <string[]>] [[-PolicyType] <string>] [-AllResults] [-Raw]
+ [[-Scope] <string[]>] [[-PolicyType] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

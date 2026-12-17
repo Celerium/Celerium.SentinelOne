@@ -149,6 +149,7 @@ Set-SentinelOneXdrAssetsActionsFetchUnifiedActions [[-TagsKeyContains] <string[]
  [[-ScanStatus] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-AgentDiskEncryption] <bool[]>] [[-Enabled] <bool[]>] [[-UserPrincipalNameNin] <string[]>]
  [[-CloudProviderProjectIdContains] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

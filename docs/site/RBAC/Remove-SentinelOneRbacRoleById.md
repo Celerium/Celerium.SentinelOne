@@ -22,6 +22,7 @@ Delete role
 
 ```
 Remove-SentinelOneRbacRoleById [-RoleId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

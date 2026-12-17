@@ -22,7 +22,7 @@ Edit tags for a VCS integration
 
 ```
 Set-SentinelOneCnappVcsIntegrationsEditTags [-Data] <Object> [-ScopeType] <string>
- [-ScopeIds] <string> [-Raw] [-WhatIf] [-Confirm]
+ [-ScopeIds] <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

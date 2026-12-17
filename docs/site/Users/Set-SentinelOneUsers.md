@@ -21,7 +21,7 @@ Create User
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsers [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsers [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

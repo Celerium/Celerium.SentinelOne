@@ -21,7 +21,7 @@ Delete Locations
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneLocations [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneLocations [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

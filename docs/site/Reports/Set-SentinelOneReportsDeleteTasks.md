@@ -22,6 +22,7 @@ Delete Default Report Tasks
 
 ```
 Set-SentinelOneReportsDeleteTasks [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

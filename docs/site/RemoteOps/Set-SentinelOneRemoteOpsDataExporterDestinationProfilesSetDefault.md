@@ -22,7 +22,7 @@ Set profile as default profile of the scope
 
 ```
 Set-SentinelOneRemoteOpsDataExporterDestinationProfilesSetDefault [[-Data] <Object>] [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

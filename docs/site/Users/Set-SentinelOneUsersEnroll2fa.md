@@ -21,7 +21,7 @@ Enroll 2FA
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersEnroll2fa [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersEnroll2fa [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Provision - Provision tenant with admin user
 
 ```
 Set-SentinelOneMobileIntegrationProvisioningTenant [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

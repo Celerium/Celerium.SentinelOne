@@ -23,6 +23,7 @@ Get Policies
 ```
 Get-SentinelOneUpgradePolicyPolicies [-ScopeLevel] <string> [-OsType] <string> [-Limit] <long>
  [-Skip] <long> [-SortBy] <string> [-SortOrder] <string> [[-ScopeId] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

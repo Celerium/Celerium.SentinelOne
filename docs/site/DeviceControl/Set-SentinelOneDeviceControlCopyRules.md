@@ -22,6 +22,7 @@ Copy Rules
 
 ```
 Set-SentinelOneDeviceControlCopyRules [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

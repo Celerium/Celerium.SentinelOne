@@ -22,7 +22,7 @@ Revert Policy
 
 ```
 Set-SentinelOneAccountsRevertPolicy [-AccountId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

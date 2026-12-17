@@ -22,7 +22,7 @@ Poll query
 
 ```
 Get-SentinelOneSdlQueriesById [-Id] <string> -XDatasetQueryForwardTag <string> -LastStepSeen <long>
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

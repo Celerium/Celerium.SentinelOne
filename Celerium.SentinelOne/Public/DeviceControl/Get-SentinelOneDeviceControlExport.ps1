@@ -33,7 +33,7 @@ function Get-SentinelOneDeviceControlExport {
         Return device rules with the filtered interface. Example: "USB".
 
         Allowed values:
-        'USB', 'Bluetooth', 'Thunderbolt', 'SDCard'
+        'USB', 'Bluetooth', 'Thunderbolt', 'SDCard', 'DiskDrive'
 
     .PARAMETER DeviceClasses
         Return device rules with the filtered device class. Example: "02h".
@@ -157,7 +157,7 @@ function Get-SentinelOneDeviceControlExport {
         [string[]]$Scopes,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('USB', 'Bluetooth', 'Thunderbolt', 'SDCard')]
+        [ValidateSet('USB', 'Bluetooth', 'Thunderbolt', 'SDCard', 'DiskDrive')]
         [string[]]$Interfaces,
 
         [Parameter(Mandatory = $false)]

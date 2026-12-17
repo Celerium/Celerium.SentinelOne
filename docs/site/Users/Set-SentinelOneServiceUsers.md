@@ -21,7 +21,7 @@ Create Service User
 ### __AllParameterSets
 
 ```
-Set-SentinelOneServiceUsers [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneServiceUsers [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

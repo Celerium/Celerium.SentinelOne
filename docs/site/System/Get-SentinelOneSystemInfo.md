@@ -21,7 +21,7 @@ System Info
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSystemInfo [-Raw]
+Get-SentinelOneSystemInfo [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

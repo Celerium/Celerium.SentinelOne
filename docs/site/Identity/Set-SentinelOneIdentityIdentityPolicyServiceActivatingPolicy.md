@@ -22,7 +22,7 @@ Activate Policy
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceActivatingPolicy [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

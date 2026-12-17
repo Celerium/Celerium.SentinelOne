@@ -21,7 +21,7 @@ Bulk Delete Users
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersDeleteUsers [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersDeleteUsers [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

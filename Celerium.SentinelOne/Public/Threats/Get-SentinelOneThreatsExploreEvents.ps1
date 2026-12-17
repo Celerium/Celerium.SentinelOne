@@ -46,18 +46,36 @@ function Get-SentinelOneThreatsExploreEvents {
         Filter events by type. Example: "events".
 
         Allowed values:
-        'events', 'file', 'ip', 'url', 'dns', 'process', 'registry', 'scheduled_task', 'logins', 'indicators', 'module'
+        'events', 'file', 'ip', 'url', 'dns', 'process', 'registry', 'scheduled_task', 'logins', 'indicators', 'module', 'ai_agent'
 
     .PARAMETER EventSubTypes
         Filter events by sub-type. Example: "PROCESSCREATION".
 
-        Allowed values: 32 values are accepted, use tab completion to view them
+        Allowed values: 40 values are accepted, use tab completion to view them
 
     .PARAMETER EventId
         Filter by a specific process key and its children
 
     .PARAMETER ProcessNameLike
         Filter by process name (substring)
+
+    .PARAMETER AiSessionId
+        Filter AI agent events by session ID
+
+    .PARAMETER AiPromptId
+        Filter AI agent events by prompt ID (also includes its session and its loaded skills)
+
+    .PARAMETER AiToolCallId
+        Filter AI agent events by tool call ID (also includes its prompt)
+
+    .PARAMETER AiToolName
+        Filter AI agent events by tool name
+
+    .PARAMETER AiVerdict
+        Filter AI agent events by verdict
+
+    .PARAMETER AiSkillIds
+        Filter AI agent events by skill ID, comma-separated (also includes their session)
 
     .PARAMETER AllResults
         Returns all items from the endpoint by following the pagination cursor
@@ -124,11 +142,11 @@ function Get-SentinelOneThreatsExploreEvents {
         [string]$SortOrder,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('events', 'file', 'ip', 'url', 'dns', 'process', 'registry', 'scheduled_task', 'logins', 'indicators', 'module')]
+        [ValidateSet('events', 'file', 'ip', 'url', 'dns', 'process', 'registry', 'scheduled_task', 'logins', 'indicators', 'module', 'ai_agent')]
         [string[]]$EventTypes,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('PROCESSCREATION', 'PROCESSTERMINATION', 'PROCESSMODIFICATION', 'TCPV4', 'TCPV6', 'TCPV4LISTEN', 'TCPV6LISTEN', 'FILEMODIFICATION', 'FILESCAN', 'FILECREATION', 'FILEDELETION', 'FILERENAME', 'LOGIN', 'LOGOUT', 'HTTP', 'DNS', 'SCHEDTASKREGISTER', 'SCHEDTASKSTART', 'SCHEDTASKUPDATE', 'SCHEDTASKTRIGGER', 'SCHEDTASKDELETE', 'REGKEYCREATE', 'REGKEYRENAME', 'REGKEYDELETE', 'REGKEYEXPORT', 'REGKEYSECURITYCHANGED', 'REGKEYIMPORT', 'REGVALUEMODIFIED', 'REGVALUECREATE', 'REGISTRYACTION', 'BEHAVIORALINDICATORS', 'MODULE')]
+        [ValidateSet('PROCESSCREATION', 'PROCESSTERMINATION', 'PROCESSMODIFICATION', 'TCPV4', 'TCPV6', 'TCPV4LISTEN', 'TCPV6LISTEN', 'FILEMODIFICATION', 'FILESCAN', 'FILECREATION', 'FILEDELETION', 'FILERENAME', 'LOGIN', 'LOGOUT', 'HTTP', 'DNS', 'SCHEDTASKREGISTER', 'SCHEDTASKSTART', 'SCHEDTASKUPDATE', 'SCHEDTASKTRIGGER', 'SCHEDTASKDELETE', 'REGKEYCREATE', 'REGKEYRENAME', 'REGKEYDELETE', 'REGKEYEXPORT', 'REGKEYSECURITYCHANGED', 'REGKEYIMPORT', 'REGVALUEMODIFIED', 'REGVALUECREATE', 'REGISTRYACTION', 'BEHAVIORALINDICATORS', 'MODULE', 'AIAGENTSESSIONSTART', 'AIAGENTSESSIONEND', 'AIAGENTPROMPTSUBMIT', 'AIAGENTPROMPTCOMPLETE', 'AIAGENTTOOLCALLINVOKE', 'AIAGENTTOOLCALLCOMPLETE', 'AIAGENTSKILLLOADED', 'AIAGENTTOOLCREATEDPROCESS')]
         [string[]]$EventSubTypes,
 
         [Parameter(Mandatory = $false)]
@@ -137,6 +155,24 @@ function Get-SentinelOneThreatsExploreEvents {
         [Parameter(Mandatory = $false)]
         [Alias('processName__like')]
         [string]$ProcessNameLike,
+
+        [Parameter(Mandatory = $false)]
+        [string]$AiSessionId,
+
+        [Parameter(Mandatory = $false)]
+        [string]$AiPromptId,
+
+        [Parameter(Mandatory = $false)]
+        [string]$AiToolCallId,
+
+        [Parameter(Mandatory = $false)]
+        [string]$AiToolName,
+
+        [Parameter(Mandatory = $false)]
+        [string]$AiVerdict,
+
+        [Parameter(Mandatory = $false)]
+        [string[]]$AiSkillIds,
 
         [Parameter(Mandatory = $false)]
         [switch]$AllResults,

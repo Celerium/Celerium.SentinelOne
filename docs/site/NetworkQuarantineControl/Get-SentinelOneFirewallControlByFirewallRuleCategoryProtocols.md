@@ -24,7 +24,7 @@ Get Protocols
 Get-SentinelOneFirewallControlByFirewallRuleCategoryProtocols [-FirewallRuleCategory] <string>
  [-Skip <long>] [-Limit <long>] [-Cursor <string>] [-CountOnly <bool>] [-SkipCount <bool>]
  [-SortBy <string>] [-SortOrder <string>] [-Query <string>] [-DisablePagination <bool>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Disconnect Container
 
 ```
 Set-SentinelOneThreatsActionsContainerNetworkDisconnect [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

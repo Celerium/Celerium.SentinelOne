@@ -23,7 +23,7 @@ Query the graph based on query builder filters
 ```
 Set-SentinelOneXdrGraphExplorerQueryExplorer [[-Mock] <bool>] [[-GroupIds] <string[]>]
  [[-AccountIds] <string[]>] [[-Limit] <long>] [[-ContinuationToken] <string>]
- [[-SiteIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-SiteIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

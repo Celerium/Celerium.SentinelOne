@@ -21,7 +21,7 @@ Exclusion Options
 ### __AllParameterSets
 
 ```
-Get-SentinelOneThreatsWhiteningOptions [-ThreatId] <string> [-Raw]
+Get-SentinelOneThreatsWhiteningOptions [-ThreatId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

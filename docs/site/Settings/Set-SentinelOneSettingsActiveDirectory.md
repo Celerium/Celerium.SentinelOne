@@ -22,6 +22,7 @@ Set AD Settings
 
 ```
 Set-SentinelOneSettingsActiveDirectory [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

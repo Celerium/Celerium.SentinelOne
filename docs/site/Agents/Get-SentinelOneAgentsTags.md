@@ -29,7 +29,7 @@ Get-SentinelOneAgentsTags [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <string>
  [[-Description] <string>] [[-ScopePath] <string>] [[-CreatedBy] <string>] [[-UpdatedBy] <string>]
  [[-ValueContains] <string[]>] [[-IncludeEndpointCounters] <bool>]
  [[-IncludeExclusionCounters] <bool>] [[-IsDecommissioned] <bool[]>] [[-IsUninstalled] <bool[]>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

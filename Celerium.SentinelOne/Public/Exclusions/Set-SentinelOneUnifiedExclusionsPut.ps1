@@ -24,6 +24,7 @@ function Set-SentinelOneUnifiedExclusionsPut {
     .NOTES
         Endpoint : PUT /web/api/v2.1/unified-exclusions
         Required permissions : Exclusions.edit
+        Optional permissions : Exclusions.create
 
     .LINK
         https://celerium.github.io/Celerium.SentinelOne/site/Exclusions/Set-SentinelOneUnifiedExclusionsPut.html

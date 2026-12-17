@@ -25,6 +25,7 @@ Get-SentinelOneTasksConfigurationExplicitSubscopes [-TaskType] <string> [[-Skip]
  [[-Limit] <long>] [[-Cursor] <string>] [[-CountOnly] <bool>] [[-SkipCount] <bool>]
  [[-SortBy] <string>] [[-SortOrder] <string>] [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
  [[-GroupIds] <string[]>] [[-Tenant] <bool>] [[-Query] <string>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

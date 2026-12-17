@@ -22,7 +22,7 @@ Get Available Packages
 
 ```
 Get-SentinelOneUpgradePolicyAvailablePackages [-ScopeLevel] <string> [-OsType] <string>
- [[-ScopeId] <string>] [[-DisplayNameContains] <string>] [-Raw]
+ [[-ScopeId] <string>] [[-DisplayNameContains] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

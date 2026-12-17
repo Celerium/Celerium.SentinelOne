@@ -22,7 +22,7 @@ Get Configuration
 
 ```
 Get-SentinelOneFirewallControlConfiguration [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [[-Tenant] <bool>] [-Raw]
+ [[-GroupIds] <string[]>] [[-Tenant] <bool>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

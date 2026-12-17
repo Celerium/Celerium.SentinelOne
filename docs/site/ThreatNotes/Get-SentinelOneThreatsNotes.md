@@ -23,7 +23,7 @@ Get Threat Notes
 ```
 Get-SentinelOneThreatsNotes [-ThreatId] <string> [-Skip <long>] [-Limit <long>] [-Cursor <string>]
  [-CountOnly <bool>] [-SkipCount <bool>] [-SortBy <string>] [-SortOrder <string>]
- [-CreatorLike <string>] [-CreatorId <string>] [-AllResults] [-Raw]
+ [-CreatorLike <string>] [-CreatorId <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -50,7 +50,7 @@ Get-SentinelOneXdrAssetsApplicationIntegrationFiltersAutocomplete [-Text] <strin
  [[-CloudTagsKey] <string[]>] [[-Surfaces] <string[]>] [[-SubCategoryNin] <string[]>]
  [[-IdIn] <string[]>] [[-InfectionStatus] <string[]>] [[-ActiveCoverage] <string[]>]
  [[-CountsFor] <string[]>] [[-CloudTagsKeyValueContains] <string[]>]
- [[-CloudProviderProjectIdContains] <string[]>] [-Raw]
+ [[-CloudProviderProjectIdContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

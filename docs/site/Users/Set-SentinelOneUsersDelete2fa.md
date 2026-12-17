@@ -21,7 +21,7 @@ Delete 2FA
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersDelete2fa [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersDelete2fa [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

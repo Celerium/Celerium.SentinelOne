@@ -21,7 +21,7 @@ Processes
 ### __AllParameterSets
 
 ```
-Get-SentinelOneAgentsProcesses [-Ids] <string[]> [-Raw]
+Get-SentinelOneAgentsProcesses [-Ids] <string[]> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

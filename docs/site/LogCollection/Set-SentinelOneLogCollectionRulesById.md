@@ -22,7 +22,7 @@ Update a log collection rule
 
 ```
 Set-SentinelOneLogCollectionRulesById [-RuleId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

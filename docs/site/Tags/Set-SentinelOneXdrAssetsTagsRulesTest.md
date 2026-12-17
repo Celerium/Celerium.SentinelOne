@@ -24,7 +24,7 @@ Check how many assets this tag rule matches
 Set-SentinelOneXdrAssetsTagsRulesTest [[-Skip] <long>] [[-GroupIds] <string[]>]
  [[-SortOrder] <string>] [[-AccountIds] <string[]>] [[-Limit] <long>] [[-CountOnly] <bool>]
  [[-SiteIds] <string[]>] [[-Cursor] <string>] [[-SkipCount] <bool>] [[-SortBy] <string>]
- [[-Data] <Object>] [-AllResults] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-AllResults] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

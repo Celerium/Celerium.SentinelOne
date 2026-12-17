@@ -23,6 +23,7 @@ Get Affected Objects
 ```
 Set-SentinelOneRangerAdGetAffectedObjects [[-Limit] <long>] [[-Skip] <long>]
  [[-AccountIds] <string>] [[-SiteIds] <string>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

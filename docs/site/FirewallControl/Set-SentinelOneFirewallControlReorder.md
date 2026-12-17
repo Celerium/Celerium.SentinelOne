@@ -22,6 +22,7 @@ Reorder Rules
 
 ```
 Set-SentinelOneFirewallControlReorder [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

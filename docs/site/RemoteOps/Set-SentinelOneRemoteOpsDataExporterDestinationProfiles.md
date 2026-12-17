@@ -22,7 +22,7 @@ Create new Destination profile
 
 ```
 Set-SentinelOneRemoteOpsDataExporterDestinationProfiles [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

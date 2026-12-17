@@ -63,7 +63,7 @@ Get-SentinelOneThreats [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <string>] [
  [[-CloudLocationContains] <string[]>] [[-CloudNetworkContains] <string[]>]
  [[-AwsRoleContains] <string[]>] [[-AwsSubnetIdsContains] <string[]>]
  [[-AzureResourceGroupContains] <string[]>] [[-GcpServiceAccountContains] <string[]>] [-AllResults]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -78,6 +78,8 @@ The Get-SentinelOneThreats cmdlet invokes the GET method of the /web/api/v2.1/th
 Get data of threats that match the filter.
 Best Practice: Use the filters.
 Each threat gives a number of data lines that will quickly fill the page limit.
+When response caching is enabled, a nonempty X-Use-Cache header permits cached pagination totals: fresh for 30 seconds, up to 300 seconds old during refresh.
+Rows remain live; countOnly requests remain exact.
 
 ## EXAMPLES
 
@@ -1158,7 +1160,7 @@ Included engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1183,7 +1185,7 @@ Excluded engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1229,7 +1231,7 @@ Included engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1254,7 +1256,7 @@ Excluded engines.
 Example: "reputation".
 
 Allowed values:
-'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection'
+'reputation', 'sentinelone_cloud', 'cloud_detection', 'user_blacklist', 'pre_execution', 'pre_execution_suspicious', 'executables', 'data_files', 'exploits', 'penetration', 'pup', 'lateral_movement', 'remote_shell', 'manual', 'application_control', 'threat_intelligence', 'watchtower_cloud_detection', 'driver_blocking', 'idr', 'drift_detection', 'network_protection', 'application_detection', 'ai_agents'
 
 ```yaml
 Type: System.String[]
@@ -1997,10 +1999,10 @@ HelpMessage: ''
 ### -OsTypes
 
 Included OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]
@@ -2022,10 +2024,10 @@ HelpMessage: ''
 ### -OsTypesNin
 
 Excluded OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]

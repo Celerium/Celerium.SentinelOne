@@ -22,7 +22,7 @@ Get template for new role
 
 ```
 Get-SentinelOneRbacRole [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [[-GroupIds] <string[]>]
- [[-Tenant] <bool>] [-Raw]
+ [[-Tenant] <bool>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

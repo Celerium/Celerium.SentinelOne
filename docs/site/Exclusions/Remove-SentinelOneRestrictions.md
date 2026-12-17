@@ -21,7 +21,7 @@ Delete Blocklist Item
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneRestrictions [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneRestrictions [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

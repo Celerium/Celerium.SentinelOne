@@ -22,6 +22,7 @@ Broadcast Message
 
 ```
 Set-SentinelOneAgentsActionsBroadcast [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

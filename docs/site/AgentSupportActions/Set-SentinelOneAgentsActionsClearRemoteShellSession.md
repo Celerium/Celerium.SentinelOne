@@ -22,6 +22,7 @@ Clear Remote Shell
 
 ```
 Set-SentinelOneAgentsActionsClearRemoteShellSession [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

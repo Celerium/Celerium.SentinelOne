@@ -24,7 +24,7 @@ Get Task Configuration
 Get-SentinelOneTasksConfiguration [-TaskType] <string> [[-Skip] <long>] [[-Limit] <long>]
  [[-Cursor] <string>] [[-CountOnly] <bool>] [[-SkipCount] <bool>] [[-SortBy] <string>]
  [[-SortOrder] <string>] [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [[-GroupIds] <string[]>]
- [[-Tenant] <bool>] [-AllResults] [-Raw]
+ [[-Tenant] <bool>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

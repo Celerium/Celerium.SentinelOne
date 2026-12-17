@@ -21,7 +21,7 @@ Login
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersLogin [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersLogin [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

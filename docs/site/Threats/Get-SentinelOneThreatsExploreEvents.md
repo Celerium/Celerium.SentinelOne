@@ -24,7 +24,9 @@ Get Events
 Get-SentinelOneThreatsExploreEvents [-ThreatId] <string> [-Skip <long>] [-Limit <long>]
  [-Cursor <string>] [-CountOnly <bool>] [-SkipCount <bool>] [-SortBy <string>] [-SortOrder <string>]
  [-EventTypes <string[]>] [-EventSubTypes <string[]>] [-EventId <string>]
- [-ProcessNameLike <string>] [-AllResults] [-Raw]
+ [-ProcessNameLike <string>] [-AiSessionId <string>] [-AiPromptId <string>] [-AiToolCallId <string>]
+ [-AiToolName <string>] [-AiVerdict <string>] [-AiSkillIds <string[]>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -65,6 +67,132 @@ Get-SentinelOneThreatsExploreEvents -ThreatId '1234567890' -AllResults
 Returns every item from the /web/api/v2.1/threats/{threat_id}/explore/events endpoint by following the pagination cursor
 
 ## PARAMETERS
+
+### -AiPromptId
+
+Filter AI agent events by prompt ID (also includes its session and its loaded skills)
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AiSessionId
+
+Filter AI agent events by session ID
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AiSkillIds
+
+Filter AI agent events by skill ID, comma-separated (also includes their session)
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AiToolCallId
+
+Filter AI agent events by tool call ID (also includes its prompt)
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AiToolName
+
+Filter AI agent events by tool name
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AiVerdict
+
+Filter AI agent events by verdict
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
 
 ### -AllResults
 
@@ -161,7 +289,7 @@ HelpMessage: ''
 Filter events by sub-type.
 Example: "PROCESSCREATION".
 
-Allowed values: 32 values are accepted, use tab completion to view them
+Allowed values: 40 values are accepted, use tab completion to view them
 
 ```yaml
 Type: System.String[]
@@ -186,7 +314,7 @@ Filter events by type.
 Example: "events".
 
 Allowed values:
-'events', 'file', 'ip', 'url', 'dns', 'process', 'registry', 'scheduled_task', 'logins', 'indicators', 'module'
+'events', 'file', 'ip', 'url', 'dns', 'process', 'registry', 'scheduled_task', 'logins', 'indicators', 'module', 'ai_agent'
 
 ```yaml
 Type: System.String[]

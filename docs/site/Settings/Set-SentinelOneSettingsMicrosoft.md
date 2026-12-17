@@ -21,7 +21,7 @@ Set Microsoft Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSettingsMicrosoft [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSettingsMicrosoft [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

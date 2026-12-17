@@ -21,7 +21,7 @@ Create Account
 ### __AllParameterSets
 
 ```
-Set-SentinelOneAccounts [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneAccounts [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

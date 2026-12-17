@@ -21,7 +21,7 @@ Logout
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersLogout [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersLogout [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

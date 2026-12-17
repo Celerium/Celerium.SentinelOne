@@ -22,6 +22,7 @@ Update sites add-ons
 
 ```
 Set-SentinelOneLicensesUpdateSitesModules [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

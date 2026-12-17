@@ -22,6 +22,7 @@ Get Microsoft Settings
 
 ```
 Get-SentinelOneSettingsMicrosoft [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Download Package
 
 ```
 Get-SentinelOneUpdateAgentDownloadBySiteIdById [-PackageId] <string> [-SiteId] <string>
- [-OutFile <string>] [-Raw]
+ [-OutFile <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

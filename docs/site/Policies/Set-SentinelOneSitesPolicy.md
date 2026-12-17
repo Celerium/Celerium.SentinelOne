@@ -22,6 +22,7 @@ Update Site Policy
 
 ```
 Set-SentinelOneSitesPolicy [-SiteId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Enable a Managed Detection Rule
 
 ```
 Set-SentinelOneDetectionLibraryPlatformRulesEnable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -84,8 +85,12 @@ Body properties:
 - categories (array) - Categories
 - description__contains (string) - To filter by a substring of the rule description
 - excludeIds (array) - List of entity ids to exclude from select_all
+- exclusionIds (array) - Detection Exclusions to attach to the targeted platform rules, which must all already be enabled at this scope.
+Omitted: attachments unchanged.
+Empty list: d...
 - hideQuery (string) - To filter by hideQuery of the rule params.
 - labels (array) - To filter by labels.
+- mdrCoverage (array) - To filter by MDR coverage labels associated with the rule.
 - mitreTactics (array) - To filter by sources associated with the rule.
 - name__contains (string) - To filter by a substring of the rule name
 - networkQuarantine (boolean) - True if the network quarantine is on.
@@ -99,6 +104,7 @@ Null if the scope is Global.
 - scopeLevel (string) - To filter by scope, enter one or more scopes, separated by commas.
 - severities (array) - Severities
 - sources (array) - To filter by sources associated with the rule.
+- statusReasons (array) - To filter by the rule status reason (matches rules whose status reason is any of the given values).
 - statuses (array) - Statuses
 - tags (array) - To filter by tags associated with the rule.
 - treatAsThreat (string) - Defines the Treat as a threat auto response.
@@ -179,6 +185,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 Endpoint : PUT /web/api/v2.1/detection-library/platform-rules/enable
 Required permissions : Custom Rules.manage
+Optional permissions : Threats.markSuspicious, Threats.markThreat, Endpoints.disconnectFromNetwork
 
 
 ## RELATED LINKS

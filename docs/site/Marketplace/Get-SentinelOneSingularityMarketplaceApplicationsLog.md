@@ -22,6 +22,7 @@ Get application log
 
 ```
 Get-SentinelOneSingularityMarketplaceApplicationsLog [-Id] <string> [-OnlyErrors <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

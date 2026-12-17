@@ -22,7 +22,7 @@ Deactivate Policies
 
 ```
 Set-SentinelOneIdentityIdentityPolicyServiceDeactivatingPolicy [-Data] <Object> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

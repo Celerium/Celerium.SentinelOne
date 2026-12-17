@@ -22,6 +22,7 @@ Reactivate Site
 
 ```
 Set-SentinelOneSitesReactivate [-SiteId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

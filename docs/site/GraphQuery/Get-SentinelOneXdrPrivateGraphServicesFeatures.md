@@ -22,7 +22,7 @@ Get all of the feature toggles for graph services
 
 ```
 Get-SentinelOneXdrPrivateGraphServicesFeatures [[-AccountIds] <string[]>] [[-SiteIds] <string[]>]
- [[-GroupIds] <string[]>] [-Raw]
+ [[-GroupIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

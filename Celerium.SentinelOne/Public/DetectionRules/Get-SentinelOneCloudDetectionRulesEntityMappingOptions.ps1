@@ -6,7 +6,7 @@ function Get-SentinelOneCloudDetectionRulesEntityMappingOptions {
     .DESCRIPTION
         The Get-SentinelOneCloudDetectionRulesEntityMappingOptions cmdlet invokes the GET method of the /web/api/v2.1/cloud-detection/rules/entity-mapping-options endpoint (Get Entity Mapping Options)
 
-        Get available entity mapping options. Returns valid asset surfaces, their properties, and limits.
+        Get available entity mapping options. Returns valid identifier types for asset lookup routing.
 
     .PARAMETER Raw
         Returns the full API response (data, pagination, & errors) instead of only the data

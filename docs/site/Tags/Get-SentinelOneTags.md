@@ -26,6 +26,7 @@ Get-SentinelOneTags [-Type] <string[]> [[-Skip] <long>] [[-Limit] <long>] [[-Cur
  [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [[-Tenant] <bool>]
  [[-Ids] <string[]>] [[-Query] <string>] [[-Scope] <string>] [[-NameContains] <string[]>]
  [[-OnlyParents] <bool>] [[-Kind] <string>] [[-DisablePagination] <bool>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

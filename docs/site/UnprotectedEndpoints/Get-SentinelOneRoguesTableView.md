@@ -33,7 +33,7 @@ Get-SentinelOneRoguesTableView [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <st
  [[-Manufacturer] <string>] [[-Hostnames] <string[]>] [[-ExternalIpContains] <string[]>]
  [[-LocalIpContains] <string[]>] [[-OsVersionContains] <string[]>]
  [[-ManufacturerContains] <string[]>] [[-MacAddressContains] <string[]>]
- [[-HostnamesContains] <string[]>] [[-Query] <string>] [-AllResults] [-Raw]
+ [[-HostnamesContains] <string[]>] [[-Query] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Delete Site
 ### __AllParameterSets
 
 ```
-Remove-SentinelOneSitesById [-SiteId] <string> [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneSitesById [-SiteId] <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

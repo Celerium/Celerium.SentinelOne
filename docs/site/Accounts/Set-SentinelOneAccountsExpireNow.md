@@ -22,6 +22,7 @@ Expire an Account
 
 ```
 Set-SentinelOneAccountsExpireNow [-AccountId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

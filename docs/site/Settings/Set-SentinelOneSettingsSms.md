@@ -21,7 +21,7 @@ Set SMS Settings
 ### __AllParameterSets
 
 ```
-Set-SentinelOneSettingsSms [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneSettingsSms [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

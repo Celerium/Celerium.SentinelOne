@@ -22,7 +22,7 @@ Get Cloudlink Configurations
 
 ```
 Get-SentinelOneIdentityAdserviceCloudlinkConfigurations [[-AccountIds] <string>]
- [[-SiteIds] <string>] [-Raw]
+ [[-SiteIds] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

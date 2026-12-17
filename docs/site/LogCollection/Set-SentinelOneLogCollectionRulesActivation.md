@@ -22,6 +22,7 @@ Change activation status of log collection rules
 
 ```
 Set-SentinelOneLogCollectionRulesActivation [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

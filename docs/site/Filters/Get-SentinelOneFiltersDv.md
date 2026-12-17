@@ -25,7 +25,7 @@ Get-SentinelOneFiltersDv [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <string>]
  [[-CountOnly] <bool>] [[-SkipCount] <bool>] [[-SortBy] <string>] [[-SortOrder] <string>]
  [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [[-GroupIds] <string[]>] [[-Query] <string>]
  [[-IncludeGlobal] <bool>] [[-IncludeParents] <bool>] [[-IncludeChildren] <bool>]
- [[-Ids] <string[]>] [-AllResults] [-Raw]
+ [[-Ids] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

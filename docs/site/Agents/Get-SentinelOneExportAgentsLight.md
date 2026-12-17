@@ -101,7 +101,7 @@ Get-SentinelOneExportAgentsLight [[-SiteIds] <string[]>] [[-AccountIds] <string[
  [[-TotalMemoryGt] <long>] [[-TotalMemoryGte] <long>] [[-MigrationStatus] <string>]
  [[-GatewayIp] <string>] [[-CsvFilterId] <string>] [[-RsoLevel] <string>]
  [[-RemoteOpsForensicsSupported] <bool>] [[-WindowsOsRevisionGte] <long>]
- [[-WindowsOsRevisionLte] <long>] [[-RsoLevels] <string[]>] [-Raw]
+ [[-WindowsOsRevisionLte] <long>] [[-RsoLevels] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -3440,10 +3440,10 @@ HelpMessage: ''
 ### -OsTypes
 
 Included OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]
@@ -3465,10 +3465,10 @@ HelpMessage: ''
 ### -OsTypesNin
 
 Not included OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]
@@ -3534,8 +3534,8 @@ HelpMessage: ''
 
 ### -ProxyMethod
 
-Filter by proxy method: Auto, System, User, Custom, or null (not set/not reported).
-Example: "null,Auto,System,User,Custom".
+Filter by proxy method: Auto, System, User, Custom, None, Not Reported.
+Example: "Not Reported,None,Auto,System,User,Custom".
 
 ```yaml
 Type: System.String[]
@@ -3556,8 +3556,8 @@ HelpMessage: ''
 
 ### -ProxyMethodNin
 
-Exclude by proxy method: Auto, System, User, Custom, or null (not set/not reported).
-Example: "null,Auto,System,User,Custom".
+Exclude by proxy method: Auto, System, User, Custom, None, Not Reported.
+Example: "Not Reported,None,Auto,System,User,Custom".
 
 ```yaml
 Type: System.String[]
@@ -4608,7 +4608,7 @@ Included pending user actions.
 Example: "reboot_needed,upgrade_needed".
 
 Allowed values:
-'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
+'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'prompt_security_certificate_missing', 'prompt_security_certificate_expired', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
 
 ```yaml
 Type: System.String[]
@@ -4633,7 +4633,7 @@ Excluded pending user actions.
 Example: "reboot_needed,upgrade_needed".
 
 Allowed values:
-'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
+'none', 'user_action_needed', 'reboot_needed', 'upgrade_needed', 'incompatible_os', 'unprotected', 'rebootless_without_dynamic_detection', 'extended_exclusions_partially_accepted', 'reboot_required', 'pending_deprecation', 'ne_not_running', 'ne_cf_not_active', 'pending_performance_insights', 'prompt_security_certificate_missing', 'prompt_security_certificate_expired', 'reboot_category', 'missing_permissions_category', 'agent_suppressed_category', 'incompatible_os_category', 'unprotected_category', 'partial_functionality', 'performance_insights'
 
 ```yaml
 Type: System.String[]

@@ -79,10 +79,10 @@ function Get-SentinelOneConfigOverride {
         Match description partially (substring)
 
     .PARAMETER OsTypes
-        Included OS types. Example: "linux".
+        Included OS types. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER AgentVersions
         Included agent versions. Example: "2.5.1.1320".
@@ -202,7 +202,7 @@ function Get-SentinelOneConfigOverride {
         [string]$DescriptionLike,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]

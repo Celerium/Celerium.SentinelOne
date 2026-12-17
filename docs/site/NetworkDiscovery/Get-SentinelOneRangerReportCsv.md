@@ -38,7 +38,7 @@ Get-SentinelOneRangerReportCsv [[-AccountIds] <string[]>] [[-SiteIds] <string[]>
  [[-GatewayMacAddressContains] <string[]>] [[-TcpPortsContains] <long[]>]
  [[-UdpPortsContains] <long[]>] [[-HostnamesContains] <string[]>]
  [[-NetworkNameContains] <string[]>] [[-DeviceFunctionContains] <string[]>]
- [[-TagNameContains] <string[]>] [[-Query] <string>] [-Raw]
+ [[-TagNameContains] <string[]>] [[-Query] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

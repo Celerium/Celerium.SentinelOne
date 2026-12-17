@@ -21,7 +21,7 @@ Check Remote Shell Permissions
 ### __AllParameterSets
 
 ```
-Get-SentinelOneUsersRsAuthCheck [-Raw]
+Get-SentinelOneUsersRsAuthCheck [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

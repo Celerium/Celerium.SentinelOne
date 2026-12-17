@@ -21,7 +21,7 @@ Create a new endpoint tag
 ### __AllParameterSets
 
 ```
-Set-SentinelOneTagManager [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneTagManager [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

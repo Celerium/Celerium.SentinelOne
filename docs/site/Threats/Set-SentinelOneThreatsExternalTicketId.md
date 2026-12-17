@@ -22,6 +22,7 @@ Update Threat External Ticket ID
 
 ```
 Set-SentinelOneThreatsExternalTicketId [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

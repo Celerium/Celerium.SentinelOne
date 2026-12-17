@@ -30,7 +30,7 @@ Get-SentinelOneInstalledApplications [[-Skip] <long>] [[-Limit] <long>] [[-Curso
  [[-SizeBetween] <string>] [[-AgentIsDecommissioned] <bool[]>] [[-NameContains] <string[]>]
  [[-VersionContains] <string[]>] [[-PublisherContains] <string[]>]
  [[-AgentComputerNameContains] <string[]>] [[-AgentUuidContains] <string[]>]
- [[-AgentOsVersionContains] <string[]>] [-AllResults] [-Raw]
+ [[-AgentOsVersionContains] <string[]>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -430,10 +430,10 @@ HelpMessage: ''
 ### -OsTypes
 
 Filter by OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]
@@ -455,10 +455,10 @@ HelpMessage: ''
 ### -OsTypesNin
 
 Filter not by OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]

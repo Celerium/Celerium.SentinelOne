@@ -22,6 +22,7 @@ Enable/Disable Rules
 
 ```
 Set-SentinelOneDeviceControlEnable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

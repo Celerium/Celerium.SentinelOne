@@ -22,6 +22,7 @@ Revoke Uninstall Password
 
 ```
 Set-SentinelOneAccountsUninstallPasswordRevoke [-AccountId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

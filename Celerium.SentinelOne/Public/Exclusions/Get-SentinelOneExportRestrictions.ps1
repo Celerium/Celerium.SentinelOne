@@ -72,10 +72,10 @@ function Get-SentinelOneExportRestrictions {
         'black_hash'
 
     .PARAMETER OsTypes
-        List of Os types to filter by. Example: "linux".
+        List of Os types to filter by. Example: "windows_legacy".
 
         Allowed values:
-        'linux', 'macos', 'windows', 'windows_legacy'
+        'windows_legacy', 'macos', 'linux', 'windows'
 
     .PARAMETER Source
         List sources to filter by. Example: "user".
@@ -209,7 +209,7 @@ function Get-SentinelOneExportRestrictions {
         [string]$Type,
 
         [Parameter(Mandatory = $false)]
-        [ValidateSet('linux', 'macos', 'windows', 'windows_legacy')]
+        [ValidateSet('windows_legacy', 'macos', 'linux', 'windows')]
         [string[]]$OsTypes,
 
         [Parameter(Mandatory = $false)]

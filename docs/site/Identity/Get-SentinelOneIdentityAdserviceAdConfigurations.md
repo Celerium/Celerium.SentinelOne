@@ -22,7 +22,7 @@ Get AD configurations
 
 ```
 Get-SentinelOneIdentityAdserviceAdConfigurations [[-AccountIds] <string>] [[-SiteIds] <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

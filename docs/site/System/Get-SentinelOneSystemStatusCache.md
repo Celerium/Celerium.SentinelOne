@@ -21,7 +21,7 @@ Cache Status
 ### __AllParameterSets
 
 ```
-Get-SentinelOneSystemStatusCache [-Raw]
+Get-SentinelOneSystemStatusCache [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

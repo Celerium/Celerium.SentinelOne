@@ -22,7 +22,7 @@ Get Exposures
 
 ```
 Set-SentinelOneRangerAdGetExposures [[-Limit] <long>] [[-Skip] <long>] [[-AccountIds] <string>]
- [[-SiteIds] <string>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-SiteIds] <string>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

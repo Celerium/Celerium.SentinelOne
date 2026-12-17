@@ -22,6 +22,7 @@ Update User
 
 ```
 Set-SentinelOneUsersById [-UserId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

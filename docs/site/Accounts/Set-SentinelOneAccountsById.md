@@ -22,6 +22,7 @@ Update Account
 
 ```
 Set-SentinelOneAccountsById [-AccountId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

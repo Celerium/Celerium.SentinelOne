@@ -22,6 +22,7 @@ Add to Blocklist (Deep Visibility)
 
 ```
 Set-SentinelOneThreatsDvAddToBlacklist [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

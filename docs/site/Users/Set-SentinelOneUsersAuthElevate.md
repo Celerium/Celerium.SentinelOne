@@ -21,7 +21,7 @@ Auth Elevate
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersAuthElevate [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersAuthElevate [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

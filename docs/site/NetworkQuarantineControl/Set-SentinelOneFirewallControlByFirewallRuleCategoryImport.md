@@ -22,7 +22,7 @@ Import Rules
 
 ```
 Set-SentinelOneFirewallControlByFirewallRuleCategoryImport [-FirewallRuleCategory] <string> [-Raw]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

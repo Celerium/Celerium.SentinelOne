@@ -21,13 +21,13 @@ Delete Tags / Delete Tag by ID
 ### List (Default)
 
 ```
-Remove-SentinelOneTags [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneTags [-Data <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
-Remove-SentinelOneTags [-TagId] <string> [-Raw] [-WhatIf] [-Confirm]
+Remove-SentinelOneTags [-TagId] <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

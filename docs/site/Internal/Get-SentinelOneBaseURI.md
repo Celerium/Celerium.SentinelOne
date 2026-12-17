@@ -21,7 +21,7 @@ Shows the SentinelOne base URI
 ### Index (Default)
 
 ```
-Get-SentinelOneBaseURI [-AndApiUri]
+Get-SentinelOneBaseURI [-AndApiUri] [<CommonParameters>]
 ```
 
 ## ALIASES

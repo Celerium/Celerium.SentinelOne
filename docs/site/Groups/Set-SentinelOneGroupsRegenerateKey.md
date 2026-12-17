@@ -22,6 +22,7 @@ Regenerate Group Token
 
 ```
 Set-SentinelOneGroupsRegenerateKey [-GroupId] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

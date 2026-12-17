@@ -23,6 +23,7 @@ Perform an Action on selected assets/entities
 ```
 Set-SentinelOneXdrActionControllerPerformUnifiedAction [[-AccountIds] <string[]>]
  [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

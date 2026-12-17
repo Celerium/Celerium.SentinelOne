@@ -22,7 +22,7 @@ Application Forensics
 
 ```
 Get-SentinelOneApplicationsForensics [-ApplicationId] <string> [-SiteIds <string[]>]
- [-AccountIds <string[]>] [-GroupIds <string[]>] [-Raw]
+ [-AccountIds <string[]>] [-GroupIds <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

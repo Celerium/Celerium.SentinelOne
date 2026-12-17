@@ -21,7 +21,7 @@ Create Default Report Task
 ### __AllParameterSets
 
 ```
-Set-SentinelOneReportTasks [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneReportTasks [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Enable 2FA App
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUsersEnableApp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUsersEnableApp [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Check Global User
 ### __AllParameterSets
 
 ```
-Get-SentinelOneUsersTenantAdminAuthCheck [-Raw]
+Get-SentinelOneUsersTenantAdminAuthCheck [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

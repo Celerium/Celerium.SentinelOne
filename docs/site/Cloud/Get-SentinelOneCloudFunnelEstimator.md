@@ -21,7 +21,7 @@ Get estimate size of events
 ### __AllParameterSets
 
 ```
-Get-SentinelOneCloudFunnelEstimator [-EstimatorId] <string> [-Raw]
+Get-SentinelOneCloudFunnelEstimator [-EstimatorId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

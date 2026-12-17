@@ -22,6 +22,7 @@ Reset Policy Retry Counter
 
 ```
 Set-SentinelOneUpgradePolicyPolicyResetRetryCounter [-Policyid] <string> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

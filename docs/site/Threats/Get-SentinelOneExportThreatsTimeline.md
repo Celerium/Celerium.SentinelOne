@@ -23,7 +23,7 @@ Export Threat Timeline
 ```
 Get-SentinelOneExportThreatsTimeline [-ThreatId] <string> [-SiteIds <string[]>]
  [-AccountIds <string[]>] [-GroupIds <string[]>] [-Query <string>] [-ActivityTypes <string[]>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -84,7 +84,7 @@ HelpMessage: ''
 Return only these activity codes (comma-separated list).
 Example: "52,53,71,72".
 
-Allowed values: 766 values are accepted, use tab completion to view them
+Allowed values: 810 values are accepted, use tab completion to view them
 
 ```yaml
 Type: System.String[]

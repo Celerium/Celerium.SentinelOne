@@ -22,6 +22,7 @@ Set Notification Recipients
 
 ```
 Set-SentinelOneSettingsRecipients [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

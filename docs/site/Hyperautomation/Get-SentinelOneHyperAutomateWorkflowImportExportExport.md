@@ -26,7 +26,7 @@ Get-SentinelOneHyperAutomateWorkflowImportExportExport [[-WorkflowIds] <string>]
  [[-States] <string>] [[-ScopeIds] <string>] [[-NameContains] <string>]
  [[-DescriptionContains] <string>] [[-NameEq] <string>] [[-Oversight] <bool>] [[-Tags] <string>]
  [[-GroupIds] <string>] [[-SiteIds] <string>] [[-AccountIds] <string>] [[-Cicdschema] <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

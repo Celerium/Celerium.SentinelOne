@@ -22,7 +22,7 @@ Get AD FQDNs
 
 ```
 Get-SentinelOneSettingsActiveDirectoryScopeMapping [[-SiteIds] <string[]>]
- [[-AccountIds] <string[]>] [-Raw]
+ [[-AccountIds] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

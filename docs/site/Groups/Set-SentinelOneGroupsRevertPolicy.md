@@ -22,6 +22,7 @@ Revert Policy
 
 ```
 Set-SentinelOneGroupsRevertPolicy [-GroupId] <string> [-Data <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

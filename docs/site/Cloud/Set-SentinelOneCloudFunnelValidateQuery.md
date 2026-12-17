@@ -22,6 +22,7 @@ Validate Query
 
 ```
 Set-SentinelOneCloudFunnelValidateQuery [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

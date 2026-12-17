@@ -21,7 +21,7 @@ title: Set-SentinelOneDvEventsPq
 ### __AllParameterSets
 
 ```
-Set-SentinelOneDvEventsPq [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneDvEventsPq [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

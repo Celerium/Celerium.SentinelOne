@@ -32,6 +32,7 @@ Get-SentinelOneRoguesReportCsv [[-AccountIds] <string[]>] [[-SiteIds] <string[]>
  [[-ExternalIpContains] <string[]>] [[-LocalIpContains] <string[]>]
  [[-OsVersionContains] <string[]>] [[-ManufacturerContains] <string[]>]
  [[-MacAddressContains] <string[]>] [[-HostnamesContains] <string[]>] [[-Query] <string>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

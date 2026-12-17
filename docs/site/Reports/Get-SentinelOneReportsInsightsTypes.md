@@ -22,7 +22,7 @@ Get Default Insight Reports
 
 ```
 Get-SentinelOneReportsInsightsTypes [[-SiteIds] <string[]>] [[-AccountIds] <string[]>]
- [[-GroupIds] <string[]>] [[-ForceUpdate] <bool>] [-Raw]
+ [[-GroupIds] <string[]>] [[-ForceUpdate] <bool>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

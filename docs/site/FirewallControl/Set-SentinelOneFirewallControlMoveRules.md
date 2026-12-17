@@ -22,6 +22,7 @@ Move Rules
 
 ```
 Set-SentinelOneFirewallControlMoveRules [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

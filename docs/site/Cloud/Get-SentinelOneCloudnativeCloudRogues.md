@@ -28,7 +28,7 @@ Get-SentinelOneCloudnativeCloudRogues [[-CloudProviderAccountName] <string[]>] [
  [[-RegionContains] <string[]>] [[-ConcatenatedTagsContains] <string[]>] [[-IdContains] <string[]>]
  [[-SiteIds] <string[]>] [[-SkipCount] <bool>] [[-CloudProviderAccountIdContains] <string[]>]
  [[-Limit] <long>] [[-CountOnly] <bool>] [[-CloudProviderAccountNameContains] <string[]>]
- [[-Skip] <long>] [-AllResults] [-Raw]
+ [[-Skip] <long>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

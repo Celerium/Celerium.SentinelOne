@@ -27,7 +27,7 @@ Get-SentinelOneMobileIntegrationIncidents [[-SiteIds] <string[]>] [[-AccountIds]
  [[-StatusActionIn] <string[]>] [[-IncidentStatusIn] <string[]>] [[-SeverityIn] <string[]>]
  [[-Skip] <long>] [[-AnalystVerdictIn] <string[]>] [[-SkipCount] <bool>] [[-Limit] <long>]
  [[-StatusIn] <string[]>] [[-KindIn] <string[]>] [[-SortBy] <string>] [[-DeviceIdContains] <string>]
- [-AllResults] [-Raw]
+ [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

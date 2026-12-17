@@ -23,7 +23,7 @@ Export Application
 ```
 Get-SentinelOneApplicationsForensicsExportByExportFormat [-ApplicationId] <string>
  [-ExportFormat] <string> [-SiteIds <string[]>] [-AccountIds <string[]>] [-GroupIds <string[]>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,6 +22,7 @@ Create Estimator ID
 
 ```
 Set-SentinelOneCloudFunnelEstimator [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

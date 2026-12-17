@@ -22,6 +22,7 @@ Create Bulk Unified Exclusion
 
 ```
 Set-SentinelOneUnifiedExclusionsBulk [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

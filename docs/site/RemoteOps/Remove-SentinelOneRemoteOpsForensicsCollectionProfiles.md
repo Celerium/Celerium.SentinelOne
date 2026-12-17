@@ -22,7 +22,7 @@ Delete Collection profiles
 
 ```
 Remove-SentinelOneRemoteOpsForensicsCollectionProfiles [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

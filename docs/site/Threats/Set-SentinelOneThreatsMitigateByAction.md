@@ -22,7 +22,7 @@ Mitigate Threats
 
 ```
 Set-SentinelOneThreatsMitigateByAction [-Action] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

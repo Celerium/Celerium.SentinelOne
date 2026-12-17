@@ -23,7 +23,7 @@ Batch export custom custom integrations
 ```
 Get-SentinelOneHyperAutomateCustomIntegrationImportExportExport [-CustomIntegrationIds] <string>
  [[-GroupIds] <string>] [[-SiteIds] <string>] [[-AccountIds] <string>] [[-Cicdschema] <string>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

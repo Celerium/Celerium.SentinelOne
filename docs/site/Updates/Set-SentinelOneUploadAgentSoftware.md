@@ -21,7 +21,7 @@ Upload Agent Package
 ### __AllParameterSets
 
 ```
-Set-SentinelOneUploadAgentSoftware [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneUploadAgentSoftware [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -23,7 +23,7 @@ Export Maintenance Windows as CSV
 ```
 Get-SentinelOneTasksConfigurationMaintenanceWindowsExport [-TaskType] <string>
  [[-AccountIds] <string[]>] [[-SiteIds] <string[]>] [[-GroupIds] <string[]>] [[-Tenant] <bool>]
- [-Raw]
+ [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

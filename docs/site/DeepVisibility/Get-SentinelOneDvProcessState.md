@@ -23,6 +23,7 @@ title: Get-SentinelOneDvProcessState
 ```
 Get-SentinelOneDvProcessState [-QueryId] <string> [[-Skip] <long>] [[-Limit] <long>]
  [[-Cursor] <string>] [[-SortBy] <string>] [[-SortOrder] <string>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

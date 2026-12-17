@@ -21,7 +21,7 @@ Export JSON Raw Data
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRangerJsonExport [-InventoryId] <string> [-Raw]
+Get-SentinelOneRangerJsonExport [-InventoryId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

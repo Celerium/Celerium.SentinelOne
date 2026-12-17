@@ -26,6 +26,7 @@ Get-SentinelOneApplicationManagementInventoryExportCsv [[-SiteIds] <string[]>]
  [[-OsVersions] <string[]>] [[-Vendors] <string[]>] [[-OsVersionContains] <string[]>]
  [[-EndpointNameContains] <string[]>] [[-NameContains] <string[]>] [[-VendorContains] <string[]>]
  [[-OsArchitectures] <string[]>] [[-GroupIds] <string[]>] [[-OsTypes] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

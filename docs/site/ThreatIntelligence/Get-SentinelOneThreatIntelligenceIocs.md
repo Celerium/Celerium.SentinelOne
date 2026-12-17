@@ -33,7 +33,7 @@ Get-SentinelOneThreatIntelligenceIocs [[-CreatorContains] <string[]>] [[-Creatio
  [[-Limit] <long>] [[-Source] <string[]>] [[-DescriptionContains] <string[]>]
  [[-UploadTimeGt] <datetime>] [[-CountOnly] <bool>] [[-Skip] <long>] [[-Tenant] <bool>]
  [[-SiteIds] <string[]>] [[-SortOrder] <string>] [[-CategoryIn] <string>] [[-ExternalId] <string>]
- [[-Value] <string>] [-AllResults] [-Raw]
+ [[-Value] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -22,7 +22,7 @@ Latest Packages by OS
 
 ```
 Get-SentinelOneUpdateAgentLatestPackages [[-SiteIds] <string[]>] [[-AccountIds] <string[]>]
- [[-PackageType] <string>] [-Raw]
+ [[-PackageType] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

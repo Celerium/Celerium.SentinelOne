@@ -21,7 +21,7 @@ Create Location
 ### __AllParameterSets
 
 ```
-Set-SentinelOneLocations [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneLocations [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

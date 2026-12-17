@@ -22,6 +22,7 @@ Download SSO Service Provider Certificate
 
 ```
 Get-SentinelOneSettingsSsoSpCertDownload [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

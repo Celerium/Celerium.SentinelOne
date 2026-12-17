@@ -22,7 +22,7 @@ Application Connections
 
 ```
 Get-SentinelOneApplicationsForensicsConnections [-ApplicationId] <string> [-SiteIds <string[]>]
- [-AccountIds <string[]>] [-GroupIds <string[]>] [-CountryCode <string>] [-Raw]
+ [-AccountIds <string[]>] [-GroupIds <string[]>] [-CountryCode <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

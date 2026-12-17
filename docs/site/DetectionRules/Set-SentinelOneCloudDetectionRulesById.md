@@ -22,7 +22,7 @@ Update Rule
 
 ```
 Set-SentinelOneCloudDetectionRulesById [-RuleId] <string> [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -83,7 +83,7 @@ Accepts a hashtable, an object, or a JSON string
 
 Body properties:
 - data (object) - Data
-    Properties: coolOffSettings, correlationParams, description, entityMappings, expiration, expirationMode, hideLogic, id, name, networkQuarantine, queryLang, queryType, s1ql, scheduledParams, severity, status, templateRuleId, treatAsThreat
+    Properties: coolOffSettings, correlationParams, description, entityMappings, exclusionIds, expiration, expirationMode, hideLogic, id, name, networkQuarantine, queryLang, queryType, s1ql, scheduledParams, severity, status, templateRuleId, treatAsThreat, uebaParams
 - filter (object) - Filter
     Properties: accountIds, groupIds, siteIds, tenant
 

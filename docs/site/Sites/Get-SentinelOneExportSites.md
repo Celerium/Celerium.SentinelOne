@@ -29,7 +29,7 @@ Get-SentinelOneExportSites [[-SiteIds] <string[]>] [[-AccountIds] <string[]>] [[
  [[-Features] <string[]>] [[-Sku] <string>] [[-Module] <string>] [[-AccountId] <string>]
  [[-AdminOnly] <bool>] [[-AvailableMoveSites] <bool>] [[-RegistrationToken] <string>]
  [[-AccountNameContains] <string[]>] [[-NameContains] <string[]>]
- [[-DescriptionContains] <string[]>] [-Raw]
+ [[-DescriptionContains] <string[]>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

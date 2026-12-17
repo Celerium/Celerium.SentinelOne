@@ -22,6 +22,7 @@ Move between Sites
 
 ```
 Set-SentinelOneAgentsActionsMoveToSite [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

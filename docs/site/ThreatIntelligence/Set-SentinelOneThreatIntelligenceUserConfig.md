@@ -22,6 +22,7 @@ Create Threat Intelligence user config
 
 ```
 Set-SentinelOneThreatIntelligenceUserConfig [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -28,6 +28,7 @@ Get-SentinelOneConfigOverride [[-Skip] <long>] [[-Limit] <long>] [[-Cursor] <str
  [[-CreatedAtGt] <string>] [[-CreatedAtGte] <string>] [[-CreatedAtBetween] <string>]
  [[-NameLike] <string>] [[-DescriptionLike] <string>] [[-OsTypes] <string[]>]
  [[-AgentVersions] <string[]>] [[-VersionOption] <string>] [[-Query] <string>] [-AllResults] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -435,10 +436,10 @@ HelpMessage: ''
 ### -OsTypes
 
 Included OS types.
-Example: "linux".
+Example: "windows_legacy".
 
 Allowed values:
-'linux', 'macos', 'windows', 'windows_legacy'
+'windows_legacy', 'macos', 'linux', 'windows'
 
 ```yaml
 Type: System.String[]

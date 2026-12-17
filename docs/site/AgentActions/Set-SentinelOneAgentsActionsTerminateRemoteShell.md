@@ -22,6 +22,7 @@ Terminate Remote Shell
 
 ```
 Set-SentinelOneAgentsActionsTerminateRemoteShell [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

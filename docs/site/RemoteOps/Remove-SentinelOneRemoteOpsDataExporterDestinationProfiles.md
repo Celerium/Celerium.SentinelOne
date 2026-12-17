@@ -22,14 +22,14 @@ Delete multiple Destination profiles by ID / Delete Destination profile by ID
 
 ```
 Remove-SentinelOneRemoteOpsDataExporterDestinationProfiles [-Data <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ### ById
 
 ```
 Remove-SentinelOneRemoteOpsDataExporterDestinationProfiles [-ProfileId] <string> [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

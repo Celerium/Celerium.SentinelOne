@@ -21,7 +21,7 @@ Get local upgrade/downgrade Agent authorization
 ### __AllParameterSets
 
 ```
-Get-SentinelOneAgentsLocalUpgradeAuthorization [-AgentId] <string> [-Raw]
+Get-SentinelOneAgentsLocalUpgradeAuthorization [-AgentId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

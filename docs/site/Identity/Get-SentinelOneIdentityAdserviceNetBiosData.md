@@ -22,7 +22,7 @@ Fetch NetBIOS data
 
 ```
 Get-SentinelOneIdentityAdserviceNetBiosData [-Data] <Object> [[-AccountIds] <string>]
- [[-SiteIds] <string>] [-Raw]
+ [[-SiteIds] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

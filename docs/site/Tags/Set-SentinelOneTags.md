@@ -21,7 +21,7 @@ Create Tags
 ### __AllParameterSets
 
 ```
-Set-SentinelOneTags [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneTags [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

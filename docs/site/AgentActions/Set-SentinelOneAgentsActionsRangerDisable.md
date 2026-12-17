@@ -22,6 +22,7 @@ Disable Network Discovery
 
 ```
 Set-SentinelOneAgentsActionsRangerDisable [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

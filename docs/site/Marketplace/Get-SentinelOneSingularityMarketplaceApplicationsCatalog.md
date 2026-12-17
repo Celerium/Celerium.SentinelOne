@@ -24,7 +24,7 @@ Get Applications Catalog
 Get-SentinelOneSingularityMarketplaceApplicationsCatalog [[-Id] <string>]
  [[-CategoryContains] <string>] [[-NameContains] <string>] [[-DescriptionContains] <string>]
  [[-Query] <string>] [[-CategoryIds] <string>] [[-Cursor] <string>] [[-Limit] <string>]
- [[-SortBy] <string>] [[-SortOrder] <string>] [-AllResults] [-Raw]
+ [[-SortBy] <string>] [[-SortOrder] <string>] [-AllResults] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

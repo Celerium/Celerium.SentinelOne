@@ -22,6 +22,7 @@ Has Policy
 
 ```
 Set-SentinelOneUpgradePolicyHasPolicy [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

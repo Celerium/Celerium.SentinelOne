@@ -21,7 +21,7 @@ JSON Raw Data
 ### __AllParameterSets
 
 ```
-Get-SentinelOneRangerJson [-InventoryId] <string> [-Raw]
+Get-SentinelOneRangerJson [-InventoryId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Updated Threat Incident
 ### __AllParameterSets
 
 ```
-Set-SentinelOneThreatsIncident [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneThreatsIncident [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -21,7 +21,7 @@ Create Access Token
 ### __AllParameterSets
 
 ```
-Set-SentinelOneAgentArtifactsToken [-Data] <Object> [-Raw] [-WhatIf] [-Confirm]
+Set-SentinelOneAgentArtifactsToken [-Data] <Object> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

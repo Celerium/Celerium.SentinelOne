@@ -88,6 +88,7 @@ Get-SentinelOneXdrAssetsSurfaceEndpointFiltersCount [[-TagsKeyContains] <string[
  [[-AgentDiskMetricsFreePercentageGte] <double>] [[-AgentAgentVersionContains] <string[]>]
  [[-Domain] <string[]>] [[-AgentVssVolumesDiffAreaFreePercentageBetween] <string>]
  [[-OsFamilyNin] <string[]>] [[-InfectionStatusNin] <string[]>] [[-OsNameVersion] <string[]>] [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

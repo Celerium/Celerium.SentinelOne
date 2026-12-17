@@ -22,7 +22,7 @@ Disable scanning for repositories in a VCS integration
 
 ```
 Set-SentinelOneCnappVcsIntegrationReposDisableScan [-IntegrationId] <string> -Data <Object>
- -ScopeType <string> -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm]
+ -ScopeType <string> -ScopeIds <string> [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

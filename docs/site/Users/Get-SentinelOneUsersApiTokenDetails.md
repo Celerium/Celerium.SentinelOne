@@ -21,7 +21,7 @@ API Token by User ID
 ### __AllParameterSets
 
 ```
-Get-SentinelOneUsersApiTokenDetails [-UserId] <string> [-Raw]
+Get-SentinelOneUsersApiTokenDetails [-UserId] <string> [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

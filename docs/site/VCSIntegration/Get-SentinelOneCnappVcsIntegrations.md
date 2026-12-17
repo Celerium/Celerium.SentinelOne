@@ -22,7 +22,7 @@ List VCS integrations
 
 ```
 Get-SentinelOneCnappVcsIntegrations [[-ScopeType] <string>] [[-ScopeIds] <string>]
- [[-Limit] <string>] [[-Skip] <string>] [-Raw]
+ [[-Limit] <string>] [[-Skip] <string>] [-Raw] [<CommonParameters>]
 ```
 
 ## ALIASES

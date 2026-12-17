@@ -22,6 +22,7 @@ Download Default Report
 
 ```
 Get-SentinelOneReportsByReportFormat [-ReportId] <string> [-ReportFormat] <string> [-Raw]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

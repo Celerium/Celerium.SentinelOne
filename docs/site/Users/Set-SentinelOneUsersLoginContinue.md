@@ -22,6 +22,7 @@ Continue with login due to upcoming password expiration or SSO 2FA setup
 
 ```
 Set-SentinelOneUsersLoginContinue [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

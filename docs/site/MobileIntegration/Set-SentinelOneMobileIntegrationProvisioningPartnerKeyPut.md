@@ -22,7 +22,7 @@ Provision - Update MSSP partner key
 
 ```
 Set-SentinelOneMobileIntegrationProvisioningPartnerKeyPut [[-Data] <Object>] [-Raw] [-WhatIf]
- [-Confirm]
+ [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

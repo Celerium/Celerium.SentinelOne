@@ -69,7 +69,7 @@ Set-SentinelOneXdrAssetsSurfaceIdentityAvailableActionsWithStatus [[-TagsKeyCont
  [[-UserAccountControlNin] <long[]>] [[-Domain] <string[]>]
  [[-UserPasswordExpiryTimeComputedBetween] <string>] [[-Enabled] <bool[]>]
  [[-UserPrincipalNameNin] <string[]>] [[-CloudProviderProjectIdContains] <string[]>]
- [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

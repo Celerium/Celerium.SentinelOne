@@ -22,6 +22,7 @@ Update settings for Managed Detection Rules
 
 ```
 Set-SentinelOneDetectionLibraryPlatformRulesSettings [[-Data] <Object>] [-Raw] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
