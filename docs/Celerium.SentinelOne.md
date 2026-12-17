@@ -1,9 +1,9 @@
 ---
 document type: module
 Help Version: 1.0.0.0
-HelpInfoUri: ''
+HelpInfoUri: 
 Locale: en-US
-Module Guid: 00000000-0000-0000-0000-000000000000
+Module Guid: c12f2a20-3350-46d5-ae20-68db5d56dcf2
 Module Name: Celerium.SentinelOne
 PlatyPS schema version: 2024-05-01
 title: Celerium.SentinelOne Module
@@ -14,7 +14,7 @@ parent: Home
 
 ## Description
 
-{{ Add module description here. }}
+This module provides a PowerShell wrapper for the SentinelOne Management Console REST API (v2.1). Every endpoint has a function: GET = Get-SentinelOne*, POST, PUT, & PATCH = Set-SentinelOne*, DELETE = Remove-SentinelOne*, & every function has a short S1 alias (Get-S1*). Read (GET) requests work as normal. Write (POST, PUT, PATCH, DELETE) functions support -WhatIf & ask for confirmation before a request is sent
 
 ## Celerium.SentinelOne
 
@@ -494,10 +494,6 @@ Get AD configuration features
 
 Get AD configurations
 
-### [Get-SentinelOneIdentityAdserviceAdDomains](site/_Unique/Get-SentinelOneIdentityAdserviceAdDomains.md)
-
-Get AD domains
-
 ### [Get-SentinelOneIdentityAdserviceAvailableFeatures](site/Identity/Get-SentinelOneIdentityAdserviceAvailableFeatures.md)
 
 Get available features
@@ -617,38 +613,6 @@ Provision - Get tenant with users
 ### [Get-SentinelOneModuleSettings](site/Internal/Get-SentinelOneModuleSettings.md)
 
 Gets the saved SentinelOne configuration settings
-
-### [Get-SentinelOneNacConfigNacCsvExportSample](site/_Unique/Get-SentinelOneNacConfigNacCsvExportSample.md)
-
-Download sample CSV file
-
-### [Get-SentinelOneNacConfigNacCsvExportStatusByFileOperationId](site/_Unique/Get-SentinelOneNacConfigNacCsvExportStatusByFileOperationId.md)
-
-Get CSV export status
-
-### [Get-SentinelOneNacConfigNacCsvStatusByFileOperationId](site/_Unique/Get-SentinelOneNacConfigNacCsvStatusByFileOperationId.md)
-
-Get CSV processing status
-
-### [Get-SentinelOneNacConfigNacLabels](site/_Unique/Get-SentinelOneNacConfigNacLabels.md)
-
-Get all NAC labels
-
-### [Get-SentinelOneNacConfigNacRulesById](site/_Unique/Get-SentinelOneNacConfigNacRulesById.md)
-
-Get a single NAC rule
-
-### [Get-SentinelOneNacConfigNacRulesChangelog](site/_Unique/Get-SentinelOneNacConfigNacRulesChangelog.md)
-
-Get rule change log
-
-### [Get-SentinelOneNacConfigNacRulesMetadataColumns](site/_Unique/Get-SentinelOneNacConfigNacRulesMetadataColumns.md)
-
-Get column metadata
-
-### [Get-SentinelOneNacConfigNacSettings](site/_Unique/Get-SentinelOneNacConfigNacSettings.md)
-
-Get NAC settings
 
 ### [Get-SentinelOneRangerAdAssessmentStatus](site/ISPM/Get-SentinelOneRangerAdAssessmentStatus.md)
 
@@ -1690,10 +1654,6 @@ Deletes MSSP partner key by client ID
 
 Removes the stored SentinelOne configuration folder
 
-### [Remove-SentinelOneNacConfigNacRules](site/_Unique/Remove-SentinelOneNacConfigNacRules.md)
-
-Delete NAC rules
-
 ### [Remove-SentinelOneRangerCredGroupsById](site/NetworkDiscovery/Remove-SentinelOneRangerCredGroupsById.md)
 
 Delete Cred Group
@@ -2374,10 +2334,6 @@ Enable websocket on agent
 
 Check if IDR is enabled on endpoint
 
-### [Set-SentinelOneIdentityAdserviceReplaceAdConnector](site/_Unique/Set-SentinelOneIdentityAdserviceReplaceAdConnector.md)
-
-Replace AD Connector
-
 ### [Set-SentinelOneIdentityIdentityPolicyServiceActivatingPolicy](site/Identity/Set-SentinelOneIdentityIdentityPolicyServiceActivatingPolicy.md)
 
 Activate Policy
@@ -2449,34 +2405,6 @@ Provision - Update MSSP partner key
 ### [Set-SentinelOneMobileIntegrationProvisioningTenant](site/MobileIntegration/Set-SentinelOneMobileIntegrationProvisioningTenant.md)
 
 Provision - Provision tenant with admin user
-
-### [Set-SentinelOneNacConfigNacCsvExport](site/_Unique/Set-SentinelOneNacConfigNacCsvExport.md)
-
-Export NAC rules to CSV
-
-### [Set-SentinelOneNacConfigNacCsvImport](site/_Unique/Set-SentinelOneNacConfigNacCsvImport.md)
-
-Import CSV file uploaded
-
-### [Set-SentinelOneNacConfigNacCsvUploadUrl](site/_Unique/Set-SentinelOneNacConfigNacCsvUploadUrl.md)
-
-Create presigned CSV upload URL
-
-### [Set-SentinelOneNacConfigNacRules](site/_Unique/Set-SentinelOneNacConfigNacRules.md)
-
-Create or update NAC rule
-
-### [Set-SentinelOneNacConfigNacRulesById](site/_Unique/Set-SentinelOneNacConfigNacRulesById.md)
-
-Update NAC rule
-
-### [Set-SentinelOneNacConfigNacRulesQuery](site/_Unique/Set-SentinelOneNacConfigNacRulesQuery.md)
-
-Get paginated NAC rules
-
-### [Set-SentinelOneNacConfigNacSettings](site/_Unique/Set-SentinelOneNacConfigNacSettings.md)
-
-Update NAC settings
 
 ### [Set-SentinelOneRangerAdGetAffectedObjects](site/ISPM/Set-SentinelOneRangerAdGetAffectedObjects.md)
 
